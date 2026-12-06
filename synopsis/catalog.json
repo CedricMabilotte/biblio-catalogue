@@ -5494,8 +5494,8 @@
       "versions": [],
       "score_initial": 5,
       "score_final": 0,
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "lang": "en",
       "download_status": "already_present",
       "enrichment": {
@@ -13996,8 +13996,8 @@
       "doi": "",
       "isbn": "",
       "hal_id": "",
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "archive_url": "http://web.archive.org/web/20250509031045/https://infokiosques.net/IMG/pdf/la-maison-du-peuple-toulouse-mai-2023-cahier.pdf",
       "title": "La Maison du Peuple, Toulouse, mai 2023"
     },
@@ -14193,8 +14193,8 @@
       "doi": "",
       "isbn": "",
       "hal_id": "",
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "dead",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Racisme à la française — version cahier"
     },
     "cf647afe": {
@@ -18405,8 +18405,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Entretien avec une militante antispéciste anarchiste brésilienne — version page par page",
       "download_status": "ok",
       "enrich_abandon": {
@@ -18666,8 +18666,8 @@
         }
       ],
       "download_status": "ok",
-      "link_status": "unchecked",
-      "link_checked": "2026-11-15T10:46:01Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "archive_url": "http://web.archive.org/web/20240513030507/https://infokiosques.net/IMG/pdf/Agricultures_libertaires_DIY-cahier.pdf",
       "title": "Agricultures libertaires et révolutions"
     },
@@ -18948,8 +18948,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Petit guide de panification 2 — Recettes",
       "cover": "covers/85dd4fae.jpg",
       "meta": {
@@ -19284,8 +19284,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Petit guide de panification 1 — l’intégrale en dessin",
       "download_status": "failed_network",
       "enrich_abandon": {
@@ -19529,8 +19529,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Transgender Warriors — version page par page",
       "download_status": "failed_network",
       "enrich_abandon": {
@@ -19603,8 +19603,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Pied à terre — version cahier",
       "cover": "covers/308cf469.jpg",
       "meta": {
@@ -19677,8 +19677,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Pied à terre — version page par page",
       "cover": "covers/3731bf2e.jpg",
       "meta": {
@@ -19927,8 +19927,8 @@
         "prompt_version": "d1df303f4d"
       },
       "download_status": "ok",
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "archive_url": "https://web.archive.org/web/20260625102137/https://infokiosques.net/IMG/pdf/Notre_ble_est_politique-24p-fil-juil2019-2.pdf",
       "title": "Notre blé est politique",
       "summary": "Ce document offre une introduction pratique et historique aux semences paysannes et à leur gestion collective en France. Il articule pourquoi « le blé est politique » en documentant quarante années de lutte paysanne organisée autour du contrôle de la chaîne semences-mouture-boulangerie.\n\nLes semences paysannes sont définies comme « commun » selon le Réseau Semences Paysannes : il s'agit de « semences librement échangeables dans le respect des droits d'usage définis par les collectifs qui les font vivre ». Cette définition est cruciale car elle dissocie l'accès aux semences de la propriété brevetée industrielle et place au centre les droits d'usage collectifs.\n\nLe Groupe blé (fondé en 2004) en est l'expression concrète : un collectif réunissant paysans, meuniers et boulangers pour sélectionner, conserver et échanger des semences à petite échelle. Il s'inscrit dans la continuité du mouvement paysan français des années 1970 (Paysans-Travailleurs) et de la création de la Confédération paysanne (1987). L'infrastructure organisationnelle est précise : les Ardear/Addear (Associations régionales et départementales pour le développement de l'emploi agricole et rural) créées depuis 1984 accompagnent l'installation en agriculture paysanne et la transmission de ferme. En 2018, ce réseau couvre 50 départements et 11 régions.\n\nLe texte soulève un clivage technique qui est profondément politique : « variétés pures » (sélection industrielle, homogènes, stables, brevetables) versus « blés populations » (hétérogènes, dynamiques, renouvelables par le paysan lui-même). La pratique du « mélange dynamique » est révélatrice : au lieu de cultiver une variété unique, les paysans du Groupe blé sèment ensemble jusqu'à 80 populations différentes, les récoltent ensemble, les trient et ressèment. Le mélange s'adapte naturellement : les variétés les moins adaptées disparaissent, d'autres prennent le dessus. C'est un système de gestion collective et évolutif où la sélection n'est pas imposée d'en haut mais émerge de pratiques annuelles situées."
@@ -20238,8 +20238,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "La baguette magique de l’agro-industrie — version cahier.",
       "download_status": "failed_network",
       "enrich_abandon": {
@@ -28267,8 +28267,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-07-29T06:10:40Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Mario_barbier_de_Bussoleno-24p-A5-livret",
       "cover": "covers/01336ad4.jpg",
       "meta": {
@@ -29131,8 +29131,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-10-07T14:55:21Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "\"Mes brebis comme des machines\"",
       "cover": "covers/51240b12.jpg",
       "meta": {
@@ -33164,8 +33164,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-08-03T06:40:30Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "download_status": "ok",
       "enrichment": {
         "summary": "Le document analyse le projet d'écoquartier Flaubert à Rouen, zone de reconversion urbaine de 90 hectares située aux abords de l'usine pétrochimique Lubrizol. L'article expose comment ce projet de « transformation écologique » a été légalisé malgré la proximité immédiate d'installations industrielles classées Seveso (sites à risques majeurs). L'auteur décrit le mécanisme de blanchiment écologique et légal : l'adoption d'un Plan de prévention des risques technologiques (PPRT) qui, par des calculs probabilistes contestables, établit un périmètre de « sécurité » excluant de facto l'écoquartier des zones dangereuses officiellement cartographiées. Le texte montre comment l'industrie chimique traîne à produire ce plan, comment les pouvoirs publics finissent par l'approuver avec une consultation minimale (quasi aucune participation citoyenne lors de l'enquête publique), et comment cette conjonction entre élites politiques locales, aménageurs immobiliers et industriels crée une connivence qui permet de relabéliser une terre contaminée et à risques en « quartier vert » attractif. La photographe Marie-Hélène Labat capture symboliquement cette absurdité lors de l'incendie de Lubrizol en 2013 : le panache de fumée surplombant le futur paradis urbain. Le document dénonce le cynisme du greenwashing territorial, où l'écologie devient un argument marketing pour justifier la gentrification et l'enrichissement foncier aux dépens de la sécurité réelle des futurs habitants.",
@@ -35933,8 +35933,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "download_status": "already_present",
       "enrichment": {
         "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:10am (Europe/Paris)\n stderr=",
@@ -37669,8 +37669,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-01T10:16:17Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "download_status": "already_present",
       "enrichment": {
         "summary": "Ce texte constitue l'introduction historique de « 500 Years of Indigenous Resistance », chronique documentant 500 années de colonisation et de résistance autochtone dans les Amériques depuis 1492. Écrit par Gord Hill, artiste autochtone et ancien membre du journal révolutionnaire OH-TOH-KIN, il démonte les célébrations officielles du « 500e anniversaire de la Découverte » (1992) en les requalifiant comme célébration d'un holocauste. Le texte établit d'emblée un cadre politique : contre la narration coloniale présentant la colonisation comme mutuellement bénéfique, l'auteur affirme qu'il s'agit d'un processus systématique de génocide et de dépossession. À l'appui, il corrige les chiffres : contre les 10-15 millions d'Autochtones acceptés par l'historiographie dominante, les études démographiques récentes situent la population pré-colombienne entre 70 et 100 millions (10 millions en Amérique du Nord, 30 millions en Mésoamérique, 50-70 millions en Amérique du Sud). Malgré 500 années de colonisation génocidaire, environ 40 millions de personnes autochtones vivent toujours dans les Amériques, bien que privées de contrôle effectif sur leurs terres — en Guatemala, les Mayas composent 60,3 % de la population ; en Bolivie, plus de 70 %. Le texte brosse ensuite un tableau détaillé du monde pré-colombien : au nord, des peuples de chasseurs-pêcheurs et agriculteurs diversifiés (Inuits, Cree, Tlingit, Haudenosaunee, Lakota, Muskogee) organisés en sociétés sans classes et matrilinéales ; en Mésoamérique, des empires agricoles complexes (Aztèques, Mayas) avec villes, écriture, astronomie ; en Amérique du Sud, les empires inca, les nations amazoniennes. Cette archéologie du monde perdu sert un argument politique central : les Autochtones n'étaient pas des « sauvages » dépourvus d'organisation, mais des peuples complexes et organisés, dont on a volé les terres et dont on doit reconnaître les droits politiques et territoriaux inaliénables. Le texte évoque les luttes contemporaines (Lubicons, Mohawks) et mentionne l'insurrection zapatiste de 1994 comme précédent historique.",
@@ -37805,8 +37805,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-01T10:16:17Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "download_status": "already_present",
       "enrichment": {
         "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:10am (Europe/Paris)\n stderr=",
@@ -66063,8 +66063,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "dead",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Reunión Extraordinaria Junio 2006"
     },
     "83e1eb6a": {
@@ -67389,8 +67389,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Acta Comité Directivo Nº 103",
       "enrichment": {
         "summary": "Ce document est le procès-verbal (acta) de la 103e réunion extraordinaire du Comité Directif de CLACSO (Conseil Latino-Américain de Sciences Sociales), tenue le 10 février 2021 par vidéoconférence. Y ont participé les représentants des pays membres (Argentine, Uruguay, Paraguay, Bolivie, Brésil, Mexique, Chili, Pérou, Amérique centrale, Équateur, Colombie, Venezuela et Caraïbes), ainsi que les membres de la Secrétaire Exécutive. La réunion s'est concentrée sur les effets de la pandémie de COVID-19 en Amérique latine et dans les Caraïbes : inégalités sanitaires, disparités d'accès aux vaccins et fracture numérique. Par unanimité, le Comité a décidé de reporter l'Assemblée Ordinaire, l'Assemblée Extraordinaire et la IX Conférence Latino-Américaine et Caribéenne, initialement prévues à l'UNAM au Mexique, au premier semestre 2022. Aucune autre résolution ou débat substantiel n'est documenté dans ce texte.",
@@ -70744,8 +70744,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Informe de Gestión (2013-2018)"
     },
     "e6c10bf6": {
@@ -71553,8 +71553,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-17T11:41:19Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Informe de Gestión Trianual (2010-2012)",
       "enrichment": {
         "summary": "Ce document est un rapport de gestion triennale (2010-2012) de CLACSO (Conseil latino-américain des sciences sociales), institution de coopération académique créée en 1967. Le rapport expose la croissance institutionnelle du réseau : passage de 313 à 324 centres associés, expansion des programmes de bourses, augmentation des doctorants via une Réseau de Posgrados (650+ masters et doctorats dans 25 pays), doublement des formations virtuelles, et croissance massive de la Bibliothèque virtuelle (1 million de téléchargements mensuels). Le texte souligne l'acquisition d'une sede (siège) à Buenos Aires financée par les cotisations des centres membres, et reconnaît les défis de financement international face à une crise économique mondiale. L'institution affiche un mandat généraliste en sciences sociales et humanités — recherche, enseignement de posgrado, coopération académique — sans spécification de domaines thématiques. Les objectifs énoncés sont le développement durable, les droits humains et la consolidation démocratique, formulés en langage institutionnel standard.",
@@ -73003,8 +73003,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-09T11:00:27Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "objetivos y se estableció la dinámica de trabajo",
       "enrichment": {
         "summary": "Ce document est un annonce administrative du Conseil latino-américain des sciences sociales (CLACSO) concernant la révision de ses statuts internes. Il décrit un processus de gouvernance institutionnelle : mise en place d'une commission multirégionale, méthodologie participative de révision, objectifs de clarification des rôles et de procédures. Le texte ne contient aucun enjeu relatif au foncier, aux communs, à la paysannerie, à l'agroécologie, aux luttes pour la terre, ou à toute autre dimension de la thématique de veille. Il s'agit d'un document purement administratif et institutionnel sans lien avec les thématiques des sciences sociales engagées auprès des mouvements fonciers, agraires ou d'habitat collectif.",
@@ -195293,8 +195293,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-17T11:41:19Z"
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "3cb250f1": {
       "id": "3cb250f1",
@@ -208633,8 +208633,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "dead",
+      "link_checked": "2026-12-06T01:28:59Z",
       "title": "Descargar Libro [PDF]"
     },
     "b2181245": {
@@ -227141,8 +227141,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z"
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "acc25d39": {
       "id": "acc25d39",
@@ -263656,7 +263656,8 @@
           "title": "Commons, co-ops, and corporations: assembling Indonesia’s twenty-first century land reform J",
           "page": 12
         }
-      ]
+      ],
+      "link_status": "unchecked"
     },
     "1e70bd7f": {
       "id": "1e70bd7f",
@@ -264031,7 +264032,9 @@
           "title": null,
           "page": 21
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "1f17c345": {
       "id": "1f17c345",
@@ -264411,7 +264414,9 @@
           "page": 19
         }
       ],
-      "bulle": "bulles/1f17c345.json"
+      "bulle": "bulles/1f17c345.json",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "f3569146": {
       "id": "f3569146",
@@ -264794,7 +264799,9 @@
           "page": 12
         }
       ],
-      "bulle": "bulles/f3569146.json"
+      "bulle": "bulles/f3569146.json",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "5eab2b55": {
       "id": "5eab2b55",
@@ -265252,7 +265259,9 @@
           "title": null,
           "page": 115
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "82588325": {
       "id": "82588325",
@@ -265655,7 +265664,9 @@
           "title": "Cooperative enterprise and organization theory",
           "page": 25
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "a3f647f7": {
       "id": "a3f647f7",
@@ -265821,7 +265832,9 @@
         "pdf_author": "Silvina Andrea Mondragón",
         "pdf_creator": "Adobe InDesign CS6 (Windows)"
       },
-      "content_hash": "6866673d3136cc8e350b3c460eea057c1ebb399df193e911899dd83095c81bef"
+      "content_hash": "6866673d3136cc8e350b3c460eea057c1ebb399df193e911899dd83095c81bef",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "001bb1a7": {
       "id": "001bb1a7",
@@ -266227,7 +266240,9 @@
           "title": null,
           "page": 21
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "65d97bff": {
       "id": "65d97bff",
@@ -266424,7 +266439,9 @@
           "title": null,
           "page": 26
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "14700581": {
       "id": "14700581",
@@ -266778,7 +266795,9 @@
           "title": "Informe sobre los jóvenes y mercado de trabajo, pp. 1-46",
           "page": 15
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "53ffef51": {
       "id": "53ffef51",
@@ -267137,7 +267156,9 @@
           "title": "Le développement des groupes coopératifs agricoles depuis un demi-siècle, à la recherche d’un nouveau paradigme, Revue internationale de l’économie sociale RECMA 287, 14-40",
           "page": 25
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "41d7bd6e": {
       "id": "41d7bd6e",
@@ -267331,7 +267352,9 @@
           "title": "« L’état des terres agricoles en France »",
           "page": 8
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "6f650149": {
       "id": "6f650149",
@@ -267509,7 +267532,9 @@
           "title": null,
           "page": 5
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "d31f216a": {
       "id": "d31f216a",
@@ -267656,7 +267681,9 @@
         "pdf_author": "",
         "pdf_creator": "Adobe InDesign CS3 (5.0)"
       },
-      "content_hash": "60ac845e9e526b971d1fb2d679ea765103ce3841b333d428490cef98de7f2d41"
+      "content_hash": "60ac845e9e526b971d1fb2d679ea765103ce3841b333d428490cef98de7f2d41",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "31825e3f": {
       "id": "31825e3f",
@@ -268022,7 +268049,9 @@
           "title": null,
           "page": 21
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "d6b04fc7": {
       "id": "d6b04fc7",
@@ -268395,7 +268424,9 @@
           "title": "Economic justification",
           "page": 23
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "21b48d3a": {
       "id": "21b48d3a",
@@ -268879,7 +268910,9 @@
           "title": null,
           "page": 91
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "24a0c84b": {
       "id": "24a0c84b",
@@ -269245,7 +269278,9 @@
           "title": null,
           "page": 22
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "28363a4c": {
       "id": "28363a4c",
@@ -269540,7 +269575,9 @@
           "title": null,
           "page": 28
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "664396ff": {
       "id": "664396ff",
@@ -269748,7 +269785,9 @@
           "title": "Weedemergence from two soils at various moistures, temperatures and depths",
           "page": 14
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "516df9d1": {
       "id": "516df9d1",
@@ -269947,7 +269986,9 @@
           "title": null,
           "page": 13
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "55506440": {
       "id": "55506440",
@@ -270224,7 +270265,9 @@
         "ancien": "en",
         "date": "2026-12-05",
         "source": "langdetect sur les citations"
-      }
+      },
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "ab977839": {
       "id": "ab977839",
@@ -270541,7 +270584,9 @@
           "title": null,
           "page": 12
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "6a3f276c": {
       "id": "6a3f276c",
@@ -270580,7 +270625,9 @@
           "model": "claude-haiku-4-5",
           "prompt_version": "044cf4909d"
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     },
     "3ea5ccb4": {
       "id": "3ea5ccb4",
@@ -270619,14 +270666,16 @@
           "model": "claude-haiku-4-5",
           "prompt_version": "bcf461ca97"
         }
-      ]
+      ],
+      "link_status": "ok",
+      "link_checked": "2026-12-06T01:28:59Z"
     }
   },
   "meta": {
-    "last_updated": "2026-12-05T11:39:18+00:00",
-    "total_docs": 2502,
-    "total_downloaded": 1620,
-    "total_published": 1041,
+    "last_updated": "2026-12-06T01:32:40+00:00",
+    "total_docs": 2527,
+    "total_downloaded": 1645,
+    "total_published": 1076,
     "score_distribution": {
       "0": 964,
       "1": 201,
@@ -270634,26 +270683,26 @@
       "3": 96,
       "4": 54,
       "5": 47,
-      "6": 15,
-      "7": 25,
-      "8": 856,
-      "9": 81,
-      "10": 5
+      "6": 19,
+      "7": 28,
+      "8": 860,
+      "9": 93,
+      "10": 7
     },
     "score_final_distribution": {
-      "0": 40,
-      "1": 123,
-      "2": 132,
-      "3": 62,
-      "4": 86,
+      "0": 41,
+      "1": 128,
+      "2": 135,
+      "3": 61,
+      "4": 80,
       "5": 116,
-      "6": 223,
-      "7": 150,
-      "8": 223,
-      "9": 201,
+      "6": 228,
+      "7": 165,
+      "8": 237,
+      "9": 202,
       "10": 1
     },
-    "last_archive_run": "2026-12-05T11:39:18+00:00",
+    "last_archive_run": "2026-12-06T01:32:40+00:00",
     "archived_total": 990
   }
 }

@@ -1692,7 +1692,7 @@
       "robots_txt_cached_at": "2026-11-13T10:35:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-05T11:32:30Z",
+      "robots_unavailable_at": "2026-12-06T01:25:35Z",
       "robots_unavailable_reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>"
     },
     "www.sinpermiso.info": {
@@ -1849,7 +1849,7 @@
       "robots_txt_cached_at": "2026-11-13T10:35:59Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-05T11:32:30Z",
+      "robots_unavailable_at": "2026-12-06T01:25:36Z",
       "robots_unavailable_reason": "HTTP 502"
     },
     "www.kpa.or.id": {
