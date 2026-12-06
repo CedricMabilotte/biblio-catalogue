@@ -1,0 +1,9 @@
+# Régénérés à chaque reconstruction (rebuild_site.py) : jamais versionnés (L76)
+synopsis/fulltext_index.json
+synopsis/corpus_stats.json
+synopsis/dossiers.json
+synopsis/featured.json
+synopsis/sitemap_lastmod.json
+synopsis/*.tmp
+discovery/.ingest.lock
+.git-index-cleanup
