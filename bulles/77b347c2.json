@@ -1,0 +1,96 @@
+{
+  "titre_accroche": "Communs fonciers : comment l'Afrique légalise l'usage collectif",
+  "teaser": "Au Sénégal et en Côte d'Ivoire, des communautés inventent des régimes fonciers collectifs pour reprendre le contrôle de ressources essentielles. Mais comment légaliser ces communs sans les étouffer dans le droit étatique ?",
+  "abstract_editorial": "Au Sénégal et en Côte d'Ivoire, des communautés d'usagers créent leurs propres régimes fonciers collectifs pour maîtriser l'accès aux ressources qui sustentent leurs économies. Face aux impasses jumelles du droit coutumier fragmenté et de l'État postcolonial, ce mouvement silencieux redessine les frontières du pouvoir foncier.\n\nÉlodie Duhamel analyse quatre territoires : la pêcherie de Kawawana en Casamance (350 km² gérés par huit villages), la forêt communautaire de Djilor Djidjiack, la zone de pêche protégée de Ngaparou et les Marais Tanoé-Éhy. Ce ne sont pas des nostalgies pour des régimes « authentiques », mais des inventions juridiques face à un système qui refuse de les accueillir.\n\nLa force du travail réside dans sa généalogie critique : comment la colonisation a imposé l'individualisme foncier par appropriation domaniale, immatriculation coercitive et négation des régimes coutumiers collectifs. L'État postcolonial a poursuivi cette dynamique, forçant les univers communautaires à la modernité juridique privatiste.\n\nOr l'enjeu se complexifie. Les biens coutumiers communs se privatisent de l'intérieur tandis que d'autres se désagrègent faute d'encadrement juridique. Comment légaliser ces communs sans les dénaturer ? Comment les inscrire dans un droit étatique historiquement hostile au collectif, sans les réduire à des quasi-propriétés privées supervisées par l'État ? Ces quatre cas ne sont pas des solutions généralisables : ce sont des preuves de faisabilité.",
+  "citations_phares": [
+    {
+      "page": 2,
+      "quote": "Régime foncier reconnaissant à une collectivité usagère dûment identifiée un droit exclusif de gestion sur des ressources territorialisées essentielles à sa subsistance"
+    },
+    {
+      "page": 2,
+      "quote": "Certains demeurent particulièrement dynamiques, comme la pêcherie de Kawawana (de 350 km², gérée par huit villages) en Basse-Casamance"
+    },
+    {
+      "page": 3,
+      "quote": "Le droit colonial a officiellement affirmé la propriété foncière comme droit subjectif, en opposition avec les coutumes foncières ouest-africaines, intrinsèquement collectives"
+    }
+  ],
+  "categorisation": [
+    "communs fonciers",
+    "propriété collective",
+    "Afrique de l'Ouest",
+    "droit coutumier",
+    "autonomie territoriale",
+    "paysannerie"
+  ],
+  "slug": "communs-fonciers-legaliser-sans-denature",
+  "en_clair": "Ce texte explique comment, au Sénégal et en Côte d'Ivoire, des villages créent des terres gérées ensemble (pêches, forêts) pour refuser la privatisation imposée depuis la colonisation. C'est utile pour apprendre comment d'autres régions pourraient faire pareil, et pour savoir comment écrire dans la loi que la terre appartient au collectif et non aux riches.",
+  "acteurs": [],
+  "controverse": "Le texte soulève la tension entre trois régimes fonciers en conflit : les régimes coutumiers (qu'on supposait collectifs mais qui se privatisent de l'intérieur), les communs vraiment exclus du marché, et l'État qui ne parvient ni à imposer son droit privatiste ni à reconnaître légalement les communs. Question centrale non résolue : comment légaliser un commun sans qu'il soit dénaturé et absorbé par le droit étatique hostile ?",
+  "angle_journalistique": "Au Sénégal et en Côte d'Ivoire, comment les villages parviennent-ils à tenir bon avec leurs forêts et pêches communes face aux tentatives d'accaparement de l'État et du marché ?",
+  "citations_verifiees": [
+    {
+      "quote": "Régime foncier reconnaissant à une collectivité usagère dûment identifiée un droit exclusif de gestion sur des ressources territorialisées essentielles à sa subsistance",
+      "page": 2,
+      "page_physical": 2,
+      "verified": true
+    },
+    {
+      "quote": "Ce régime d'appropriation foncière collective, qui exclut par définition tout droit de disposition, revêt une importance écologique majeure",
+      "page": 2,
+      "page_physical": 2,
+      "verified": true
+    },
+    {
+      "quote": "Certains demeurent particulièrement dynamiques, comme la pêcherie de Kawawana (de 350 km², gérée par huit villages) en Basse-Casamance",
+      "page": 2,
+      "page_physical": 2,
+      "verified": true
+    },
+    {
+      "quote": "La période coloniale fut à l'origine d'un lent et irrémédiable mouvement vers l'individualisme foncier",
+      "page": 3,
+      "page_physical": 3,
+      "verified": true
+    },
+    {
+      "quote": "Le droit colonial a officiellement affirmé la propriété foncière comme droit subjectif, en opposition avec les coutumes foncières ouest-africaines, intrinsèquement collectives",
+      "page": 3,
+      "page_physical": 3,
+      "verified": true
+    },
+    {
+      "quote": "L'État colonial effaça les biens coutumiers par leur appropriation domaniale",
+      "page": 3,
+      "page_physical": 3,
+      "verified": true
+    },
+    {
+      "quote": "Suite à cet accaparement domanial, les populations colonisées furent « invitées » à accéder à la propriété individuelle via l'immatriculation foncière, mais cette politique échoua en pratique",
+      "page": 3,
+      "page_physical": 3,
+      "verified": true
+    },
+    {
+      "quote": "Aux Indépendances, les législations domaniales et foncières ont poursuivi le changement de paradigme imposé par l'État colonial sur les territoires sénégalais et ivoirien",
+      "page": 3,
+      "page_physical": 3,
+      "verified": true
+    },
+    {
+      "quote": "Les biens communautaires communs, ressources naturelles ne pouvant être divisées (forêts, pêcheries, chemins pastoraux, etc.)",
+      "page": 4,
+      "page_physical": 4,
+      "verified": true
+    },
+    {
+      "quote": "Cette apparition s'est accompagnée d'un régime « communautaire » favorisant la circulation juridique de ces nouveaux biens fonciers en dehors des cadres coutumier et étatique",
+      "page": 4,
+      "page_physical": 4,
+      "verified": true
+    }
+  ],
+  "model": "claude-haiku-4-5",
+  "prompt_version": "224f6c04ed"
+}

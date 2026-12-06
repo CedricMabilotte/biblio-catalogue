@@ -11669,8 +11669,8 @@
       "versions": [],
       "score_initial": 0,
       "score_final": 2,
-      "link_status": "unchecked",
-      "link_checked": "2026-10-17T07:50:06Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "archive_url": "http://web.archive.org/web/20240415164234/https://www.tierra.org/wp-content/uploads/2023/12/ProtocoloPGV.pdf",
       "lang": "es",
       "enrichment": {
@@ -11782,8 +11782,8 @@
       "versions": [],
       "score_initial": 1,
       "score_final": null,
-      "link_status": "unchecked",
-      "link_checked": "2026-10-17T07:50:06Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "archive_url": "http://web.archive.org/web/20230806112734/https://www.tierra.org/wp-content/uploads/2022/11/codigo_conducta_coordinadoraongd.pdf",
       "lang": "es",
       "title": "Código de conducta de la Coordinadora de ONGD"
@@ -11812,8 +11812,8 @@
       "versions": [],
       "score_initial": 1,
       "score_final": null,
-      "link_status": "unchecked",
-      "link_checked": "2026-10-17T07:50:06Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "archive_url": "http://web.archive.org/web/20240216164239/https://www.tierra.org/wp-content/uploads/2023/10/Politica-de-Gestion-del-Canal-Escucha.pdf",
       "lang": "es",
       "title": "Política de gestión del Canal Escucha."
@@ -16270,42 +16270,48 @@
             "quote": "Red nacional de Agricultura Familiar (RENAF)",
             "why_relevant": "Mentionne l'agriculture familiale, concept central de la thématique",
             "verified": true,
-            "page_physical": 1
+            "page_physical": 1,
+            "quote_fr": "Réseau national d'Agriculture familiale (RENAF)"
           },
           {
             "page": 1,
             "quote": "Confederación de Federaciones de la Reforma Agraria Salvadoreña (CONFRAS)",
             "why_relevant": "Référence explicite à la réforme agraire, thématique centrale",
             "verified": false,
-            "page_physical": null
+            "page_physical": null,
+            "quote_fr": "Confédération des Fédérations de la Réforme agraire salvadorienne (CONFRAS)"
           },
           {
             "page": 1,
             "quote": "Red Centro Americana de Mujeres Rurales, Indigenas y Campesinas (RECMURIC)",
             "why_relevant": "Articule femmes, paysannerie et peuples autochtones — croisement de trois axes thématiques clés",
             "verified": true,
-            "page_physical": 1
+            "page_physical": 1,
+            "quote_fr": "Réseau centre-américain des femmes rurales, indigènes et paysannes (RECMURIC)"
           },
           {
             "page": 1,
             "quote": "Asociación de Mujeres Campesinas de Colosó (AMUCOL)",
             "why_relevant": "Organisation spécifique de femmes paysannes, touchant féminisme agraire",
             "verified": true,
-            "page_physical": 1
+            "page_physical": 1,
+            "quote_fr": "Association des femmes paysannes de Colosó (AMUCOL)"
           },
           {
             "page": 1,
             "quote": "National Land Rights Forum (NLRF)",
             "why_relevant": "Mention explicite des droits fonciers, enjeu central de la thématique",
             "verified": true,
-            "page_physical": 1
+            "page_physical": 1,
+            "quote_fr": "Forum national des droits fonciers (NLRF)"
           },
           {
             "page": 1,
             "quote": "Consortium for Agrarian Reform (KPA)",
             "why_relevant": "Référence à la réforme agraire en contexte indonésien",
             "verified": true,
-            "page_physical": 1
+            "page_physical": 1,
+            "quote_fr": "Consortium pour la réforme agraire (KPA)"
           },
           {
             "page": 1,
@@ -16320,7 +16326,8 @@
             "quote": "Mau Community Forestry Association (MACOFA)",
             "why_relevant": "Organisation de foresterie communautaire au Kenya, touchant aux communs naturels et droits collectifs",
             "verified": true,
-            "page_physical": 1
+            "page_physical": 1,
+            "quote_fr": "Association communautaire de foresterie de Mau (MACOFA)"
           },
           {
             "page": 1,
@@ -17469,8 +17476,8 @@
       "doi": "",
       "isbn": "0000512060",
       "hal_id": "",
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "archive_url": "http://web.archive.org/web/20221025053531/https://www.clacso.org/wp-content/uploads/2020/08/caracterizacion-centros-clacso-colombia.pdf",
       "title": "Descargar archivo [PDF]",
       "enrichment": {
@@ -20302,8 +20309,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "summary": "Brochure militante du Climate Collective (Danemark), traduite par les Brigades d'Actions Paysannes (Belgique), qui dénonce le rôle de l'agriculture industrielle dans la crise climatique (44-57 % des GES). Le texte critique la dépossession des terres paysannes par les méga-plantations en monoculture, la brevetabilité des semences, et la domination des décisions politiques par quelques multinationales. Il défend la souveraineté alimentaire et l'agroécologie comme alternatives.",
       "citations": [
         "« Le système agricole industriel dépossède les paysan·ne·s de leurs terres et crée des méga-plantations en monoculture, produisant pour le marché mondial des bio-carburants. »",
@@ -20810,8 +20817,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-21T10:46:49Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "summary": "English version of the Climate Collective booklet (« Smash Industrial Agriculture for Climate Justice »). Covers land dispossession of small-scale farmers, monocultures, patented seeds, food sovereignty and agroecology as alternatives. More accessible than Scandinavian versions for international use.",
       "citations": [
         "« The industrial agricultural system dispossesses small-scale farmers of their land and creates monocultural production on mega-plantations. »",
@@ -22141,8 +22148,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "archive_url": "https://web.archive.org/web/20260524191755/https://infokiosques.net/IMG/pdf/zadissidences3-26p-A4-cahier.pdf",
       "cover": "covers/258bddb2.jpg",
       "meta": {
@@ -24431,8 +24438,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "Le mouvement est mort, vive la réforme !",
       "cover": "covers/f261e0ef.jpg",
       "meta": {
@@ -24722,8 +24729,8 @@
         "prompt_version": "93cbcacc87"
       },
       "download_status": "ok",
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "archive_url": "http://web.archive.org/web/20260110161043/https://infokiosques.net/IMG/pdf/recuperation_de_terres-bejuco-pageparpage.pdf",
       "title": "Récupération de terres — Bejuco"
     },
@@ -26520,8 +26527,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-08-02T06:15:46Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "Mimmo_Nucleo_Pintoni_Attivi-36p-A5-fil",
       "cover": "covers/823c6b14.jpg",
       "meta": {
@@ -26868,8 +26875,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-15T10:46:01Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "Shoyu_occupant_mélomane-60p-A5-fil",
       "cover": "covers/14f45ea3.jpg",
       "meta": {
@@ -27235,8 +27242,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-07-27T15:12:54Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "alice-36p-A5-fil",
       "download_status": "ok",
       "enrichment": {
@@ -27559,8 +27566,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-09-29T09:33:34Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "Rolande_et_Anne-Claude_du_comité_de_Blain-40p-A5-livret",
       "cover": "covers/1fbea3f9.jpg",
       "meta": {
@@ -27922,8 +27929,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-09T11:00:27Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "Emilio_le_poissonnier-36p-A5-fil",
       "download_status": "ok",
       "enrichment": {
@@ -28421,8 +28428,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-09-23T08:23:33Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "Mario_barbier_de_Bussoleno-24p-A5-fil",
       "download_status": "ok",
       "enrich_abandon": {
@@ -34902,7 +34909,8 @@
             "quote": "Uma ocupa nos dias de hoje não pode viver sozinha. Não pode aguentar sozinha. [...] é também necessariamente uma história de bules, subsídios, autorizações de residência, vida de bairro, comida, festa.",
             "why_relevant": "Définit l'occupation comme rapport politique intégral à l'espace urbain et au collectif, dépassant la question du simple logement",
             "verified": false,
-            "page_physical": null
+            "page_physical": null,
+            "quote_fr": "Une occupation d'aujourd'hui ne peut pas vivre seule. Elle ne peut pas s'en sortir seule. [...] c'est aussi nécessairement une histoire d'affaires, de subventions, d'autorisations de résidence, de vie de quartier, de nourriture, de fête."
           },
           {
             "page": 3,
@@ -34925,7 +34933,8 @@
             "quote": "Tu pagas aonde te dizem de pagar. Tu creches aonde te dizem de habitar. Cada um no seu canto. Todos bem dispersos, bem isolados, bem vigiados, bem controlados.",
             "why_relevant": "Diagnostic de la fragmentation urbaine capitaliste et du contrôle spatial systématique du prolétariat",
             "verified": true,
-            "page_physical": 4
+            "page_physical": 4,
+            "quote_fr": "Tu paies où on te dit de payer. Tu habites où on te dit d'habiter. Chacun dans son coin. Tous bien dispersés, bien isolés, bien surveillés, bien contrôlés."
           }
         ],
         "matched_keywords": [],
@@ -37680,35 +37689,40 @@
             "quote": "That was no \"Discovery\"—it was an American Indian Holocaust!",
             "why_relevant": "Requalification politique de la colonisation en tant que génocide systématique, critiquant les célébrations officielles du Cinquième Centenaire",
             "verified": true,
-            "page_physical": 6
+            "page_physical": 6,
+            "quote_fr": "Ce n'était pas une « Découverte »—c'était un holocauste amérindien !"
           },
           {
             "page": 6,
             "quote": "Despite this, these Indigenous peoples lack any control over their own lands and comprise the most exploited and oppressed layers of the population",
             "why_relevant": "Énoncé direct de la dépossession foncière comme élément structurant de l'oppression autochtone contemporaine",
             "verified": false,
-            "page_physical": null
+            "page_physical": null,
+            "quote_fr": "Malgré cela, ces peuples autochtones n'ont aucun contrôle sur leurs propres terres et constituent les couches les plus exploitées et opprimées de la population"
           },
           {
             "page": 4,
             "quote": "500 Years of Indigenous Resistance remains an important and relevent history of the colonization of the Americas and the resistance to it",
             "why_relevant": "Posture historiographique plaçant la résistance autochtone au cœur de 500 ans d'histoire continentale",
             "verified": true,
-            "page_physical": 4
+            "page_physical": 4,
+            "quote_fr": "500 Years of Indigenous Resistance reste une histoire importante et pertinente de la colonisation des Amériques et de la résistance à celle-ci"
           },
           {
             "page": 10,
             "quote": "With a few exceptions, the First Nations were classless and communitarian societies, with strong matrilineal features",
             "why_relevant": "Documentation des formes collectives et communautaires d'organisation sociale pré-coloniale, y compris le pouvoir politique des femmes",
             "verified": false,
-            "page_physical": null
+            "page_physical": null,
+            "quote_fr": "À quelques exceptions près, les Premières Nations étaient des sociétés sans classes et communautaires, avec de fortes caractéristiques matrilinéaires"
           },
           {
             "page": 6,
             "quote": "The main thrust of this interpretation is that the colonization process—a process of genocide—has, with a few 'bad spots', been overall a mutually beneficial process",
             "why_relevant": "Critique de la narration coloniale officielle qui masque le génocide et l'accaparement des terres",
             "verified": true,
-            "page_physical": 6
+            "page_physical": 6,
+            "quote_fr": "L'idée principale de cette interprétation est que le processus de colonisation—un processus de génocide—a, malgré quelques « mauvais côtés », été globalement un processus mutuellement bénéfique"
           }
         ],
         "matched_keywords": [
@@ -64343,8 +64357,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-19T11:26:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "Acta Comité Directivo Nº 100",
       "enrichment": {
         "summary": "Le document est le procès-verbal de la 100e session ordinaire du Comité Directivo de CLACSO (Conseil latino-américain des sciences sociales), tenue à La Havane les 19-20 octobre 2019. Il s'agit d'un rapport administratif et de gestion d'une organisation académique qui fédère des centres de recherche en sciences sociales et humaines en Amérique latine et aux Caraïbes. Le texte porte sur : la présentation du rapport de gestion 2019 de la Secrétairerie exécutive ; la mise à jour des statuts de CLACSO ; la présentation d'un plan de formation 2020 ; les résultats des appels à projets de groupes de travail ; les échanges sur les plans régionaux. Parmi les éléments mentionnés : l'importance stratégique accordée à l'Amérique centrale et aux Caraïbes (sessions tenues à San Salvador et La Havane) ; l'intégration d'une perspective féministe dans la gestion institutionnelle, matérialisée par une convocatoria de recherche intitulée « Les nœuds critiques des inégalités de genre » qui a reçu plus de 150 propositions et six bourses au lieu des quatre prévues ; les travaux en cours pour repenser l'évaluation scientifique en tenant compte des particularités de la région latino-américaine et des sciences sociales-humaines, avec un Forum latino-américain d'évaluation scientifique programmé à Mexico les 26-27 novembre 2019. Le document est essentiellement administratif et n'aborde pas les thématiques centrales de la veille (foncier, communs, paysannerie, agrarian feminism, land rights, etc.).",
@@ -65070,8 +65084,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-17T11:41:19Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "Acta Comité Directivo Nº 88",
       "enrichment": {
         "summary": "Document administratif : minutes du 88e comité directeur du Conseil latino-américain des sciences sociales (CLACSO), réuni à Caracas les 5-7 novembre 2013. Le Comité a approuvé le rapport annuel 2013, examiné les nouvelles orientations du programme de bourses (incluant l'accès inclusif aux pays prioritaires), approuvé la création d'une université latino-américaine pour l'évaluation et l'accréditation, discuté de nouvelles initiatives numériques (Librairie latino-américaine et caribéenne, CLACSO TV, revue Critique et Émancipation, Cahiers de pensée critique), examiné l'état d'une école de troisième cycle à Haïti, approuvé la situation financière et les nouveaux processus administratifs, traité de questions de bailleurs de fonds (ASDI, NORAD, ENGOV), affiliations institutionnelles, et préparé l'Assemblée générale 2015 à Medellín. Aucune mention de politique foncière, de communs, d'enjeux agraires, de paysannerie, d'agroécologie ou d'accès à la terre.",
@@ -65318,8 +65332,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-17T11:41:19Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "Acta Comité Directivo Nº 84",
       "enrichment": {
         "summary": "Ce document est le procès-verbal du 84e période de sessions du Comité Directivo de CLACSO, réuni à Managua en juin 2011. Il s'agit d'un document administratif interne portant sur l'état financier et institutionnel de CLACSO (Consejo Latinoamericano de Ciencias Sociales), centre de recherche regroupant institutions académiques d'Amérique latine et des Caraïbes. La substance de la réunion concerne principalement : (1) la crise financière structurelle de CLACSO, due à la réduction drastique du financement suédois (ASDI) qui représentait 80% des ressources ; (2) la recherche de nouvelles sources de financements, notamment auprès d'organisations nationales (CONACYT au Mexique) ; (3) l'achat d'un bâtiment à Buenos Aires pour réduire les coûts fixes ; (4) la préparation d'une Assemblée générale en 2012 au Mexique. Un projet de recherche « Conocimiento para un mundo sustentable » (2013-2016) est mentionné comme future stratégie de présentation à ASDI, censée valoriser la recherche sociale latino-américaine en soulignant ses « initiatives liées à des thèmes écologiques ». Cependant, le document ne détaille pas le contenu de ce projet et demeure entièrement centré sur les enjeux de gouvernance institutionnelle et de viabilité budgétaire. Aucune discussion substantielle n'est menée sur les orientations scientifiques, les agendas de recherche ou les contenus concrets des initiatives évoquées.",
@@ -69266,8 +69280,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-17T11:41:19Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "title": "Acta Comité Directivo Nº 73",
       "enrichment": {
         "summary": "Ce document est un procès-verbal administratif des travaux du Comité Directivo de CLACSO (Conseil latino-américain des sciences sociales) lors de sa 73e session en août 2006 à Rio de Janeiro. Il s'agit principalement de résolutions internes concernant : l'approbation des actes précédents, un rapport triennal d'activités couvrant octobre 2003–juin 2006, des questions relatives au Programme régional de bourses (prorogation de délais, désaffiliations et sanctions disciplinaires envers des boursiers), des aspects administratifs et électoraux relatifs à l'Assemblée générale et la Conférence latino-américaine et caribéenne des sciences sociales (prévues pour cette même année), et des rapports économiques-financiers. Le document traite exclusivement d'enjeux de gouvernance institutionnelle et de gestion administrative d'une organisation savante. Aucun sujet lié aux thématiques de veille (communs fonciers, libération des terres, paysannerie, agroécologie, mouvements sociaux agraires) n'y est abordé.",
@@ -104852,8 +104866,8 @@
       "score_final": 6,
       "cover": "covers/360fd55b.png",
       "versions": [],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-17T11:41:19Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "doc_date": "2019-01-08",
       "archive_url": "https://web.archive.org/web/20260927090548/https://brill.com/downloadpdf/journals/bjgs/2/1/article-p1_15.pdf"
     },
@@ -106728,8 +106742,8 @@
       },
       "cover": "covers/684ffd64.jpg",
       "versions": [],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-17T11:41:19Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "doc_date": "2021-12-27",
       "archive_url": "http://web.archive.org/web/20220706130621/https://revistas.icanh.gov.co/index.php/rca/article/download/2130/1807"
     },
@@ -106870,8 +106884,8 @@
       },
       "cover": "covers/217fb88d.jpg",
       "versions": [],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-17T11:41:19Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z",
       "doc_date": "2018-06-12",
       "archive_url": "http://web.archive.org/web/20260609064831/https://revistas.icanh.gov.co/index.php/rca/article/download/464/392"
     },
@@ -107659,10 +107673,10 @@
       "versions": [],
       "score_initial": 5,
       "score_final": 4,
-      "link_status": "unchecked",
+      "link_status": "ok",
       "archive_url": "http://web.archive.org/web/20260309185330/https://www.scielo.br/j/ss/a/rPqVfvrWLcc6hS33rYSmbSd/?format=pdf&lang=es",
       "doc_date": "2009-06-08",
-      "link_checked": "2026-11-21T10:46:49Z"
+      "link_checked": "2026-12-06T16:40:04Z"
     },
     "f036ef85": {
       "id": "f036ef85",
@@ -111611,10 +111625,10 @@
       },
       "cover": "covers/10c92b7a.jpg",
       "versions": [],
-      "link_status": "unchecked",
+      "link_status": "ok",
       "archive_url": "http://web.archive.org/web/20260307183514/https://www.scielo.br/j/urbe/a/JXRCCkXyDn4Y43F54Gmkpsp/?lang=es&format=pdf",
       "doc_date": "2021-06-08",
-      "link_checked": "2026-10-07T14:55:21Z"
+      "link_checked": "2026-12-06T16:40:04Z"
     },
     "3469a3aa": {
       "id": "3469a3aa",
@@ -170618,42 +170632,48 @@
             "quote": "Landless Peoples Movement",
             "why_relevant": "Organisation sud-africaine nommée explicitement pour désigner le mouvement de paysans sans terre — cœur de la thématique libération des terres",
             "verified": true,
-            "page_physical": 1
+            "page_physical": 1,
+            "quote_fr": "Mouvement des peuples sans terre"
           },
           {
             "page": 1,
             "quote": "Agrarian Reform for Food Sovereignty Campaign",
             "why_relevant": "Articulation explicite de deux concepts centraux du corpus : réforme agraire et souveraineté alimentaire",
             "verified": true,
-            "page_physical": 1
+            "page_physical": 1,
+            "quote_fr": "Campagne de réforme agraire pour la souveraineté alimentaire"
           },
           {
             "page": 2,
             "quote": "Movimento dos Trabalhadores sem Terra",
             "why_relevant": "Le MST brésilien, mouvement emblématique du corpus, manifeste l'intersection des luttes sans-terre et de la paysannerie",
             "verified": true,
-            "page_physical": 2
+            "page_physical": 2,
+            "quote_fr": "Mouvement des travailleurs sans terre"
           },
           {
             "page": 2,
             "quote": "Movimento de Mulheres Camponesas",
             "why_relevant": "Organisation féministe paysanne, incarnant le concept de féminisme agraire intégré aux mouvements de libération des terres",
             "verified": true,
-            "page_physical": 2
+            "page_physical": 2,
+            "quote_fr": "Mouvement des femmes paysannes"
           },
           {
             "page": 2,
             "quote": "Confederación Sindical de Mujeres Interculturales de Bolivia",
             "why_relevant": "Croisement de féminisme paysan, syndicalisme agricole et interculturalité autochtone — trois axes de la thématique",
             "verified": true,
-            "page_physical": 2
+            "page_physical": 2,
+            "quote_fr": "Confédération syndicale des femmes interculturelles de Bolivie"
           },
           {
             "page": 2,
             "quote": "Federación Nacional de Cooperativas Agropecuarias",
             "why_relevant": "Structure coopérative d'accès collectif à la terre et aux moyens de production agricoles — forme organisationnelle du mutualisme foncier",
             "verified": true,
-            "page_physical": 2
+            "page_physical": 2,
+            "quote_fr": "Fédération nationale des coopératives agropecuaires"
           }
         ],
         "matched_keywords": [
@@ -217321,49 +217341,56 @@
             "quote": "UNDROP provides a framework for strengthening peasants' rights, food sovereignty, and democratic control over rural development.",
             "why_relevant": "Énoncé fondateur : l'UNDROP comme instrument de libération des terres et de souveraineté alimentaire paysanne.",
             "verified": true,
-            "page_physical": 1
+            "page_physical": 1,
+            "quote_fr": "UNDROP fournit un cadre pour renforcer les droits des paysans, la souveraineté alimentaire et le contrôle démocratique du développement rural."
           },
           {
             "page": 2,
             "quote": "dominant economic actors - transnational corporations, the agribusiness sector and financial agents - are pursuing strategies aimed at consolidating their influence and control over food chains.",
             "why_relevant": "Diagnostic critique de l'accaparement foncier et de la concentration corporatiste des systèmes alimentaires.",
             "verified": false,
-            "page_physical": null
+            "page_physical": null,
+            "quote_fr": "les acteurs économiques dominants — les sociétés transnationales, le secteur de l'agro-industrie et les acteurs financiers — poursuivent des stratégies visant à consolider leur influence et leur contrôle sur les chaînes alimentaires."
           },
           {
             "page": 2,
             "quote": "UNDROP offers a strategic opportunity to strengthen food and agricultural sovereignty, support agroecological pathways, protect biodiversity and traditional practices, and reduce dependence on concentrated global markets.",
             "why_relevant": "Articulation explicite : agroécologie + souveraineté alimentaire + autonomie face aux marchés globalisés.",
             "verified": true,
-            "page_physical": 1
+            "page_physical": 1,
+            "quote_fr": "UNDROP offre une opportunité stratégique pour renforcer la souveraineté alimentaire et agricole, soutenir les trajectoires agroécologiques, protéger la biodiversité et les pratiques traditionnelles, et réduire la dépendance aux marchés mondiaux concentrés."
           },
           {
             "page": 3,
             "quote": "UNDROP is actively used by peasant communities and rural organizations as a normative framework to structure their demands and strategies.",
             "why_relevant": "Appropriation par la base : la Déclaration devient arme politique des organisations paysannes contre l'accaparement.",
             "verified": true,
-            "page_physical": 3
+            "page_physical": 3,
+            "quote_fr": "UNDROP est activement utilisé par les communautés paysannes et les organisations rurales comme un cadre normatif pour structurer leurs revendications et leurs stratégies."
           },
           {
             "page": 3,
             "quote": "human rights cease to be abstract notions and instead become practical tools for action, grounded in the lived realities, knowledge, and collective forms of organization of communities.",
             "why_relevant": "Transformation des droits fonciers abstraits en pratiques concrètes ancrées dans les luttes collectives.",
             "verified": true,
-            "page_physical": 3
+            "page_physical": 3,
+            "quote_fr": "les droits humains cessent d'être des notions abstraites et deviennent au lieu de cela des outils pratiques d'action, ancrés dans les réalités vécues, les connaissances et les formes collectives d'organisation des communautés."
           },
           {
             "page": 3,
             "quote": "the Special Rapporteur on human rights and the environment has highlighted the relevance of UNDROP in the context of climate change and environmental protection, reinforcing the role of peasants, small-scale fishers, pastoralists, nomadic communities and Indigenous Peoples as stewards of natural resources.",
             "why_relevant": "Reconnaissance institutionnelle du rôle écologique et politique des paysanneries dans la préservation des ressources.",
             "verified": true,
-            "page_physical": 3
+            "page_physical": 3,
+            "quote_fr": "le Rapporteur spécial sur les droits humains et l'environnement a souligné la pertinence d'UNDROP dans le contexte du changement climatique et de la protection de l'environnement, renforçant le rôle des paysans, des petits pêcheurs, des pasteurs, des communautés nomades et des peuples autochtones en tant que gardiens des ressources naturelles."
           },
           {
             "page": 2,
             "quote": "UNDROP is becoming a crucial anchor point for decisions, laws, public policies, debates, and even negotiations across various multilateral mechanisms and spaces.",
             "why_relevant": "Institutionnalisation progressive de la Déclaration comme levier de réforme agraire et de transformation des systèmes agricoles.",
             "verified": true,
-            "page_physical": 2
+            "page_physical": 2,
+            "quote_fr": "UNDROP devient un point d'ancrage crucial pour les décisions, les lois, les politiques publiques, les débats et même les négociations dans divers mécanismes et espaces multilatéraux."
           }
         ],
         "matched_keywords": [
@@ -252477,70 +252504,80 @@
             "quote": "Las comunidades afectadas tienen la soberanía primaria para decidir si desean que las actividades mineras se lleven a cabo dentro de sus localidades",
             "why_relevant": "Affirme la souveraineté des communautés sur l'usage de leurs terres.",
             "verified": true,
-            "page_physical": 5
+            "page_physical": 5,
+            "quote_fr": "Les communautés affectées détiennent la souveraineté primaire pour décider si elles souhaitent que les activités minières se déroulent dans leurs localités"
           },
           {
             "page": 17,
             "quote": "La concepción de la gestión agraria en el ámbito nacional es una concepción colonial. Es una concepción incorrecta utilizada por las autoridades según lo que les convenga.",
             "why_relevant": "Critique paysanne du régime foncier étatique comme héritage colonial.",
             "verified": true,
-            "page_physical": 17
+            "page_physical": 17,
+            "quote_fr": "La conception de la gestion agraire au niveau national est une conception coloniale. C'est une conception incorrecte utilisée par les autorités selon ce qui leur convient."
           },
           {
             "page": 18,
             "quote": "El gran problema es que el 99 % de la tierra en Pambal se considera que pertenece a la zona minera y está bajo dominio minero.",
             "why_relevant": "Le maire de Pambal décrit la confiscation de la compétence foncière locale.",
             "verified": true,
-            "page_physical": 18
+            "page_physical": 18,
+            "quote_fr": "Le grand problème est que 99 % des terres à Pambal sont considérées comme appartenant à la zone minière et sont sous domination minière."
           },
           {
             "page": 33,
             "quote": "Hoy, GCO ha plantado árboles en la superficie rehabilitada y ha cedido estas tierras al ‘Service des Eaux et Forêts’.",
             "why_relevant": "Les terres restaurées ne reviennent pas aux paysans mais à l'État.",
             "verified": true,
-            "page_physical": 33
+            "page_physical": 33,
+            "quote_fr": "Aujourd'hui, GCO a planté des arbres sur la surface réhabilitée et a cédé ces terres au 'Service des Eaux et Forêts'."
           },
           {
             "page": 36,
             "quote": "Las mujeres no heredan la tierra, pero tan pronto como se casan, reciben una tierra [campo] de su marido.",
             "why_relevant": "Accès des femmes à la terre dépendant du mariage.",
             "verified": true,
-            "page_physical": 36
+            "page_physical": 36,
+            "quote_fr": "Les femmes n'héritent pas la terre, mais dès qu'elles se marient, elles reçoivent une terre [champ] de leur mari."
           },
           {
             "page": 47,
             "quote": "El Estado ha sustituido a los jefes de tierra tradicionales. Se convierte en el «dueño de la tierra», sustituyendo así a los antiguos lamanes",
             "why_relevant": "Analyse de l'IPAR sur l'effacement des droits coutumiers par la loi de 1964.",
             "verified": true,
-            "page_physical": 47
+            "page_physical": 47,
+            "quote_fr": "L'État a remplacé les chefs de terre traditionnels. Il devient le « propriétaire de la terre », remplaçant ainsi les anciens lamanes"
           },
           {
             "page": 49,
             "quote": "garantizar que las tierras se rehabiliten adecuada y completamente después de las actividades mineras de SEPHOS y GCO y que reviertan a su antigua titularidad, en manos de las comunidades afectadas.",
             "why_relevant": "Recommandation de restitution des terres aux communautés.",
             "verified": true,
-            "page_physical": 49
+            "page_physical": 49,
+            "quote_fr": "garantir que les terres soient réhabilitées adéquatement et complètement après les activités minières de SEPHOS et GCO et qu'elles reviennent à leur ancienne propriété, aux mains des communautés affectées."
           },
           {
             "page": 60,
             "quote": "Estas personas piden ante todo al Estado senegalés que recupere las tierras confiscadas o, en su defecto, que les garantice una indemnización adecuada",
             "why_relevant": "La restitution des terres passe avant l'indemnisation dans les revendications.",
             "verified": true,
-            "page_physical": 60
+            "page_physical": 60,
+            "quote_fr": "Ces personnes demandent avant tout à l'État sénégalais de récupérer les terres confisquées ou, à défaut, de leur garantir une indemnisation adéquate"
           },
           {
             "page": 62,
             "quote": "Los campesinos y otras personas que trabajan en las zonas rurales tienen derecho a no ser desalojados por la fuerza de sus hogares y a ser protegidos del acoso y otras amenazas",
             "why_relevant": "UNDROP art. 24 contre les expulsions forcées.",
             "verified": true,
-            "page_physical": 62
+            "page_physical": 62,
+            "quote_fr": "Les paysans et les autres personnes qui travaillent dans les zones rurales ont le droit de ne pas être expulsés de force de leurs foyers et d'être protégés du harcèlement et d'autres menaces"
           },
           {
             "page": 66,
             "quote": "es preciso eliminar las normas y estructuras tradicionales sobre la tierra que las discriminan. Ello podría lograrse si se combinan los sistemas de gestión territorial tradicionales y modernos",
             "why_relevant": "Nuance la reconnaissance du droit coutumier au nom de l'égalité des femmes.",
             "verified": true,
-            "page_physical": 66
+            "page_physical": 66,
+            "quote_fr": "il est nécessaire d'éliminer les normes et structures traditionnelles concernant la terre qui les discriminent. Ceci pourrait être réalisé si on combine les systèmes de gestion territoriale traditionnels et modernes"
           }
         ],
         "matched_keywords": [
@@ -263665,7 +263702,8 @@
           "page": 12
         }
       ],
-      "link_status": "unchecked"
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z"
     },
     "1e70bd7f": {
       "id": "1e70bd7f",
@@ -270677,13 +270715,561 @@
       ],
       "link_status": "ok",
       "link_checked": "2026-12-06T01:28:59Z"
+    },
+    "77b347c2": {
+      "id": "77b347c2",
+      "url": "https://hal.science/hal-05835726/document",
+      "filename": "hal_hal-05835726v1.pdf",
+      "format": "pdf",
+      "source": "HAL — communs fonciers",
+      "first_seen": "2026-12-06_16-24",
+      "latest_run": "2026-12-06_16-24",
+      "collected_date": "2026-12-06_16-24",
+      "score_initial": 8,
+      "score_final": 9,
+      "latest_score": 8,
+      "doc_type": "autre",
+      "recit_de_lutte": false,
+      "doc_date": "2026-11-29",
+      "lang": "fr",
+      "editeur": "",
+      "doi": "",
+      "isbn": "",
+      "hal_id": "hal-05835726v1",
+      "versions": [],
+      "downloaded": true,
+      "saved_as": "docs/77b347c2_hal_hal-05835726v1.pdf",
+      "runs": [
+        {
+          "date": "2026-12-06_16-24",
+          "score": 8,
+          "raison": "auto_download (source fiable)",
+          "context_seen": "Élodie Duhamel — Au Sénégal et en Côte d’Ivoire, nous avons fait le constat de l’apparition de nouveaux communs fonciers. D’un point de vue juridique, ces derniers correspondent à un régime foncier reconnaissant à une collectivité usagère dûment identifiée un droit exclusif de gestion sur des ressources territorialisées essentielles à sa subsistance. Ce régime d’appropriation foncière collective,.",
+          "link_text": "Conférence à l'Académie des sciences d'outre-mer « La création de communs fonciers au Sénégal et en Côte d’Ivoire, Étude de leur apparition et de leur légalisation »",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
+        }
+      ],
+      "cover": "covers/77b347c2.jpg",
+      "bulle": "bulles/77b347c2.json",
+      "meta": {
+        "page_count": 6,
+        "pdf_title": "Conférence à l'Académie des sciences d'outre-mer `` La création de communs fonciers au Sénégal et en Côte d'Ivoire, Étude de leur apparition et de leur légalisation ''",
+        "pdf_author": "Élodie Duhamel",
+        "pdf_creator": "HAL"
+      },
+      "enrichment": {
+        "summary": "Élodie Duhamel présente une étude de cas sur l'émergence contemporaine de communs fonciers au Sénégal et en Côte d'Ivoire. Le document analyse comment, face à l'échec dual des systèmes coutumier et étatique, des communautés d'usagers ont créé des régimes fonciers collectifs spécifiquement dédiés à la gestion de ressources essentielles à leur subsistance. Ces communs sont définis juridiquement comme un régime reconnaissant à une collectivité identifiée un droit exclusif de gestion territorialisée, qui exclut par définition tout droit de disposition marchande. L'auteure examine quatre études de cas : la pêcherie de Kawawana (350 km², huit villages, Casamance), la forêt communautaire de Djilor Djidjiack (47 ha, depuis 2000), la zone de pêche protégée de Ngaparou (21 km², 2007-2013), et les Marais Tanoé-Éhy en Côte d'Ivoire (10 800 ha, 2006-2015). Le cœur de l'analyse repose sur une généalogie critique du droit foncier : comment la période coloniale a imposé l'individualisme foncier par l'appropriation domaniale, l'immatriculation coercitive et la négation des régimes coutumiers intrinsèquement collectifs. L'auteure démontre que l'État post-colonial a poursuivi cette dynamique, forçant les univers communautaires au passage à la modernité juridique privatiste. Parallèlement, elle identifie une 'individualisation foncière communautaire' : les biens coutumiers communs (forêts, pêcheries, chemins pastoraux) se privatisent de l'intérieur, tandis que d'autres se désagrègent faute d'encadrement juridique. L'enjeu central soulevé est celui de la légalisation difficile de ces communs sans leur dénaturalisation par un droit étatique historiquement hostile au collectif.",
+        "citations": [
+          {
+            "page": 2,
+            "quote": "Régime foncier reconnaissant à une collectivité usagère dûment identifiée un droit exclusif de gestion sur des ressources territorialisées essentielles à sa subsistance",
+            "why_relevant": "Définition juridique centrale du commun foncier dans la recherche, combinant exclusivité de gestion et ancrage territorial",
+            "verified": true,
+            "page_physical": 2
+          },
+          {
+            "page": 2,
+            "quote": "Ce régime d'appropriation foncière collective, qui exclut par définition tout droit de disposition, revêt une importance écologique majeure",
+            "why_relevant": "Articule clairement propriété d'usage (gestion sans disposition marchande) et ancrage écologique des communs",
+            "verified": true,
+            "page_physical": 2
+          },
+          {
+            "page": 2,
+            "quote": "Certains demeurent particulièrement dynamiques, comme la pêcherie de Kawawana (de 350 km², gérée par huit villages) en Basse-Casamance",
+            "why_relevant": "Exemple concret de commun foncier fonctionnel en Afrique de l'Ouest, échelle à la fois villageoise et paysagère",
+            "verified": true,
+            "page_physical": 2
+          },
+          {
+            "page": 3,
+            "quote": "La période coloniale fut à l'origine d'un lent et irrémédiable mouvement vers l'individualisme foncier",
+            "why_relevant": "Localise historiquement l'enclosure coloniale comme source de la crise foncière contemporaine",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 3,
+            "quote": "Le droit colonial a officiellement affirmé la propriété foncière comme droit subjectif, en opposition avec les coutumes foncières ouest-africaines, intrinsèquement collectives",
+            "why_relevant": "Critique explicite du droit colonial et de sa rupture avec les régimes collectifs existants",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 3,
+            "quote": "L'État colonial effaça les biens coutumiers par leur appropriation domaniale",
+            "why_relevant": "Nomme directement l'accaparement domanial colonial comme mécanisme de destruction des communs",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 3,
+            "quote": "Suite à cet accaparement domanial, les populations colonisées furent « invitées » à accéder à la propriété individuelle via l'immatriculation foncière, mais cette politique échoua en pratique",
+            "why_relevant": "Montre l'immatriculation comme outil de privatisation forcée et son échec pratique",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 3,
+            "quote": "Aux Indépendances, les législations domaniales et foncières ont poursuivi le changement de paradigme imposé par l'État colonial sur les territoires sénégalais et ivoirien",
+            "why_relevant": "Établit la continuité entre colonialisme et néocolonialisme dans la destruction légale des communs",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 4,
+            "quote": "Les biens communautaires communs, ressources naturelles ne pouvant être divisées (forêts, pêcheries, chemins pastoraux, etc.)",
+            "why_relevant": "Typologie des ressources collectives indivisibles, fondement écologique des communs",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "Cette apparition s'est accompagnée d'un régime « communautaire » favorisant la circulation juridique de ces nouveaux biens fonciers en dehors des cadres coutumier et étatique",
+            "why_relevant": "Montre comment les communs contemporains se constituent en dehors des deux ordres juridiques existants",
+            "verified": true,
+            "page_physical": 4
+          }
+        ],
+        "matched_keywords": [
+          "communs fonciers",
+          "propriété collective",
+          "foncier coutumier",
+          "droit coutumier",
+          "biens communs",
+          "terres collectives",
+          "accaparement",
+          "individualisation foncière",
+          "régimes fonciers",
+          "gestion collective",
+          "ressources territorialisées",
+          "enclosure",
+          "terre",
+          "propriété d'usage",
+          "droit de gestion",
+          "collectivité usagère"
+        ],
+        "relevance_score": 9,
+        "relevance_notes": "Document d'excellente pertinence. Étudie frontalement l'émergence de communs fonciers en Afrique de l'Ouest comme réaction aux enclosures coloniales et étatiques ; articule propriété d'usage, foncier coutumier, et généalogie critique du droit privatiste. Seule limitation : peu d'ancrage dans les mouvements sociaux paysans et organisations collectives (MST, Via Campesina, etc.).",
+        "en_clair": "Ce texte explique comment, au Sénégal et en Côte d'Ivoire, des villages créent des terres gérées ensemble (pêches, forêts) pour refuser la privatisation imposée depuis la colonisation. C'est utile pour apprendre comment d'autres régions pourraient faire pareil, et pour savoir comment écrire dans la loi que la terre appartient au collectif et non aux riches.",
+        "acteurs": [],
+        "controverse": "Le texte soulève la tension entre trois régimes fonciers en conflit : les régimes coutumiers (qu'on supposait collectifs mais qui se privatisent de l'intérieur), les communs vraiment exclus du marché, et l'État qui ne parvient ni à imposer son droit privatiste ni à reconnaître légalement les communs. Question centrale non résolue : comment légaliser un commun sans qu'il soit dénaturé et absorbé par le droit étatique hostile ?",
+        "angle_journalistique": "Au Sénégal et en Côte d'Ivoire, comment les villages parviennent-ils à tenir bon avec leurs forêts et pêches communes face aux tentatives d'accaparement de l'État et du marché ?",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "d7b46b888f"
+      },
+      "download_status": "ok",
+      "archive_url": "https://web.archive.org/web/20261201143247/https://hal.science/hal-05835726/document",
+      "title": "Conférence à l'Académie des sciences d'outre-mer `` La création de communs fonciers au Sénégal et en Côte d'Ivoire, Étude de leur apparition et de leur légalisation ''",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z"
+    },
+    "ec84fe27": {
+      "id": "ec84fe27",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-03193463/document",
+      "filename": "hal_dumas-03193463v1.pdf",
+      "format": "pdf",
+      "source": "HAL — paysannerie / agriculture vivrière",
+      "first_seen": "2026-12-06_16-24",
+      "latest_run": "2026-12-06_16-24",
+      "collected_date": "2026-12-06_16-24",
+      "score_initial": 6,
+      "score_final": 5,
+      "latest_score": 6,
+      "doc_type": "autre",
+      "recit_de_lutte": false,
+      "doc_date": "2026-11-24",
+      "lang": "fr",
+      "editeur": "",
+      "doi": "",
+      "isbn": "",
+      "hal_id": "dumas-03193463v1",
+      "versions": [],
+      "downloaded": true,
+      "saved_as": "docs/ec84fe27_hal_dumas-03193463v1.pdf",
+      "runs": [
+        {
+          "date": "2026-12-06_16-24",
+          "score": 6,
+          "raison": "Contexte mentionne explicitement 'agriculture vivrière' ; étude ethnoécologique d'une pratique rurale ancienne, non sur propriété foncière, communs ou accès à la terre",
+          "context_seen": "Doria Bellache — Cette recherche consiste en l’étude d’un socio écosystème rural en déprise agricole, les châtaigneraies de la vallée d’Orezza (Castagniccia, Corse). La vallée présentait jusqu’au milieu du XIXe siècle de fortes densités de population. Auparavant piliers de l’agriculture vivrière, le produit principal des châtaigniers, la farine de châtaigne, était essentiel à l’alimentation humain",
+          "link_text": "« Un verger qui se dénature » : approche ethnoécologique des châtaigneraies de la vallée d’Orezza (Castagniccia, Corse)",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
+        }
+      ],
+      "cover": "covers/ec84fe27.jpg",
+      "meta": {
+        "page_count": 135,
+        "pdf_title": "`` Un verger qui se dénature '': approche ethnoécologique des châtaigneraies de la vallée d'Orezza (Castagniccia, Corse)",
+        "pdf_author": "Doria Bellache",
+        "pdf_creator": "HAL"
+      },
+      "enrichment": {
+        "summary": "Ce mémoire d'anthropologie éco-sociale étudie les châtaigneraies de la vallée d'Orezza (Castagniccia, Corse) comme socio-écosystème en transformation. Jusqu'au milieu du XIXe siècle, ces châtaigneraies constituaient le pilier de l'agriculture vivrière locale : la farine de châtaigne était essentiel à l'alimentation humaine et animale. Aujourd'hui, seuls quelques producteurs continuent la récolte et la transformation ; la majorité des arbres sont à l'abandon. Par une approche ethnoécologique, Bellache analyse comment les relations entre les acteurs locaux et les châtaigneraies se récomposent face à la progression de la végétation, aux mutations de l'élevage et à la dépopulation. Elle met en lumière l'importance des savoirs castanéicoles—savoirs locaux, paysans, situés—et leur difficile transmission, perçue comme perte d'une tradition. Le document souligne le rôle du passé comme ressource mobilisée par les acteurs pour interpréter l'évolution observable de la vallée. Les catégories locales (castagnu bastardu vs. castagnu leghjittimù) révèlent les tensions entre domestication et ensauvagement, entre ordre cultivé et friche envahissante. Bien que le document ne traite pas explicitement de luttes pour la propriété ou de communs fonciers, il documente une forme de déprise agricole et d'érosion de savoirs paysans ancrés dans une agriculture de subsistence.",
+        "citations": [
+          {
+            "page": 4,
+            "quote": "Auparavant piliers de l'agriculture vivrière, le produit principal des châtaigniers, la farine de châtaigne, était essentiel à l'alimentation humaine et animale.",
+            "why_relevant": "Cible agriculture vivrière / subsistence farming : le document situe les châtaigneraies comme système d'alimentation autonome (core concept)",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "la difficile transmission des savoirs castanéicoles est vécue comme la perte d'une tradition",
+            "why_relevant": "Savoirs paysans locaux et leur transmission : dimension culturelle-paysanne de la déprise agricole",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "l'étude d'un socio écosystème rural en déprise agricole",
+            "why_relevant": "Déprise agricole : processus historique d'abandon des terres et changement des rapports humains-écosystème",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "Chestnut flour was an essential staple in the subsistence farming system.",
+            "why_relevant": "Subsistence farming explicité dans l'abstract anglais : agriculture de subsistence, non marchande",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 8,
+            "quote": "Ni verger, ni forêt : la difficile description des châtaigneraies par les catégories étiques et émiques",
+            "why_relevant": "Catégories locales vs. scientifiques : révèle la spécificité des savoirs paysans, leur incommensurabilité avec les classifications modernes",
+            "verified": true,
+            "page_physical": 8
+          }
+        ],
+        "matched_keywords": [
+          "agriculture vivrière",
+          "subsistence farming",
+          "savoirs paysans",
+          "transmission des savoirs",
+          "déprise agricole",
+          "socio-écosystème rural"
+        ],
+        "relevance_score": 5,
+        "relevance_notes": "Score 5/10 : Le document documente une agriculture vivrière historique et l'érosion de savoirs castanéicoles locaux, ce qui touche deux concepts apparentés du corpus (subsistence farming, peasant knowledge). Cependant, il est absent toute dimension politique explicite (propriété d'usage, communs fonciers, luttes contre l'accaparement, mouvements collectifs de revendication territoriale). C'est une ethnoécologie du changement et de l'abandon, non une théorie politique de la libération des terres.",
+        "en_clair": "Ce texte raconte comment les châtaigneraies corses, qui nourrissaient les gens depuis des siècles avec leur farine, ont été abandonnées progressivement et disparaissent sous la végétation sauvage. C'est important pour comprendre qu'on peut perdre nos ressources alimentaires locales et les savoirs qui vont avec si on ne les maintient pas et qu'on n'en parle plus.",
+        "acteurs": [
+          "Doria Bellache",
+          "Vincent Battesti",
+          "Francis Pomponi",
+          "François Ireton",
+          "Parc naturel régional de Corse",
+          "Société des Sciences Historiques et Naturelles de la Corse",
+          "Centre INRAE de Corte"
+        ],
+        "controverse": "Tension entre l'ordre passé (châtaigneraies « domestiquées ») et l'état présent d'« ensauvagement » (maquis envahissant, châtaigniers « bâtardisés »). Débat implicite sur le statut ambigu de ce qu'on appelle « friche » et sur les catégories qui en dépendent (castagnu bastardu vs. castagnu leghjittimù). Pas de controverse politico-foncière explicite.",
+        "angle_journalistique": "Enquête sur l'abandon des ressources alimentaires traditionnelles en Corse rurale et la rupture intergénérationnelle des savoirs castanéicoles face à l'urbanisation et à la dévalorisation des agricultures vivrières.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "8d509a6b46"
+      },
+      "download_status": "ok",
+      "archive_url": "https://web.archive.org/web/20261206162646/https://dumas.ccsd.cnrs.fr/dumas-03193463/document",
+      "title": "`` Un verger qui se dénature '' : approche ethnoécologique des châtaigneraies de la vallée d'Orezza (Castagniccia, Corse)",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z"
+    },
+    "cc104ef1": {
+      "id": "cc104ef1",
+      "url": "https://hal.science/hal-01152431/document",
+      "filename": "hal_hal-01152431v1.pdf",
+      "format": "pdf",
+      "source": "HAL — paysannerie / agriculture vivrière",
+      "first_seen": "2026-12-06_16-24",
+      "latest_run": "2026-12-06_16-24",
+      "collected_date": "2026-12-06_16-24",
+      "score_initial": 6,
+      "score_final": 6,
+      "latest_score": 6,
+      "doc_type": "autre",
+      "recit_de_lutte": false,
+      "doc_date": "2026-11-20",
+      "lang": "fr",
+      "editeur": "",
+      "doi": "",
+      "isbn": "",
+      "hal_id": "hal-01152431v1",
+      "versions": [],
+      "downloaded": true,
+      "saved_as": "docs/cc104ef1_hal_hal-01152431v1.pdf",
+      "runs": [
+        {
+          "date": "2026-12-06_16-24",
+          "score": 6,
+          "raison": "Contexte cite 'cultures vivrières' et analyse post-coloniale ; sujet principal est l'écologie/économie agricole et monoculture de rente, non propriété collective, communs ou réforme agraire",
+          "context_seen": "Ababacar Fall — A l'instar des autres états sahéliens issus de la colonisation française, le Sénégal a souvent pérennisé, au lendemain de son indépendance, les anciennes logiques coloniales qui faisaient souvent abstraction des spécificités locales. En témoigne la persistance du choix de la monoculture arachidière de rente, partout où elle est possible, au détriment des cultures vivrières qui perm",
+          "link_text": "L'utilisation de l'espace et ses conséquences socioenvironnementales dans le Sénégal intérieur : le poids de l'histoire coloniale et post-coloniale",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
+        }
+      ],
+      "cover": "covers/cc104ef1.jpg",
+      "meta": {
+        "page_count": 12,
+        "pdf_title": "L'utilisation de l'espace et ses conséquences socioenvironnementales dans le Sénégal intérieur: le poids de l'histoire coloniale et post-coloniale",
+        "pdf_author": "Ababacar Fall",
+        "pdf_creator": "HAL"
+      },
+      "enrichment": {
+        "summary": "Cet article de géographie historique analyse les transformations de l'occupation et de l'utilisation de l'espace au Sénégal sous l'effet des politiques coloniales et post-coloniales. L'auteur montre comment l'imposition d'une économie arachidière de rente (introduite au XIXe siècle) a restructuré profondément l'espace rural sénégalais et les rapports sociaux pré-coloniaux. La mobilisation des meilleures terres pour l'arachide a entraîné des défrichements massifs, notamment dans le Saloum (futur cœur du bassin arachidier), tandis que le Ferlo a été marginalisé et préservé comme zone pastorale. L'introduction d'une économie monétaire a désagrégé le tissu social pré-colonial fondé sur l'échange et la réciprocité (troc de céréales, bétail, outils), remplaçant les hiérarchies sociales par des hiérarchies économiques. Les Peuls, group pastoral dominant du Ferlo, ont dû s'adapter en maintenant transhumance et petite agriculture vivrière pour l'autosubsistance. Les forages pastoraux installés dans les années 1950 visaient officiellement à aider l'élevage, mais aussi et surtout à sédentariser et contrôler politiquement ces populations. L'auteur souligne le rôle des Mourides, confrérie religieuse musulmane, dans la colonisation des terres arachidières via le travail gratuit des adeptes. Le texte fournit une généalogie critique des régimes fonciers coloniaux en Afrique de l'Ouest, montrant comment l'enclosure capitaliste s'est imposée au dépens des formes pré-coloniales d'accès communautaire et de partage des ressources.",
+        "citations": [
+          {
+            "page": 2,
+            "quote": "monoculture arachidière de rente, partout où elle est possible, au détriment des cultures vivrières qui permettent aux masses paysannes de subvenir à leurs besoins alimentaires",
+            "why_relevant": "Opposition centrale entre agriculture de rente capitaliste et cultures vivrières, enjeu de souveraineté alimentaire paysanne",
+            "verified": true,
+            "page_physical": 2
+          },
+          {
+            "page": 3,
+            "quote": "avec l'objectif de sédentariser – et de contrôler politiquement - les sociétés Peules autour de ces aménagements hydrauliques",
+            "why_relevant": "Révèle le rôle des forages comme outils de contrôle territorial et politique, instrumentalisation du développement hydraulique",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 3,
+            "quote": "La politique coloniale avait réussi à mobiliser les meilleures terres pour des cultures de rente et d'exportation.",
+            "why_relevant": "Accaparement colonial explicite des ressources foncières pour l'extraction économique",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 4,
+            "quote": "la mise en place de cette économie de rente a contribué à désagréger le tissu social pré-colonial avec une nouvelle division du travail induite par l'introduction d'une économie monétaire",
+            "why_relevant": "Critique de la transformation des rapports sociaux et fonciers par la monétarisation capitaliste",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "La valeur du « travail » avait une forte symbolique sociale dans la mesure où elle permettait de relier les différents groupes sociaux [...] par le biais d'un échange (en l'occurrence le troc) en cas de besoin alimentaire (céréales, bétails)",
+            "why_relevant": "Description détaillée des économies pré-coloniales de réciprocité, d'échange et d'accès commun aux ressources",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 5,
+            "quote": "Cette confrérie religieuse musulmane [...] est très active dans l'exploitation agricole de la terre assurée gratuitement par les adeptes ou talibés en quête du salut divin.",
+            "why_relevant": "Forme collective de travail agricole motivée par l'économie morale religieuse, non marchande",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 3,
+            "quote": "le développement d'une petite agriculture vivrière en hivernage permet de subvenir aux besoins alimentaires",
+            "why_relevant": "Persistance de pratiques d'agriculture vivrière et d'autosuffisance dans le contexte pastoral",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 5,
+            "quote": "le Ferlo, entité régionale qui émerge donc par défaut, a été « épargné » dans la mesure où son environnement a été jugé pauvre, peu fertile",
+            "why_relevant": "Marginalisation paradoxale qui a préservé les formes pastorales et vivrières en les excluant de l'intensification capitaliste",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 5,
+            "quote": "Le groupe social wolof [...] s'est rapidement approprié cette spéculation arachidière. Le rapport qu'il avait avec l'espace et à la terre a ainsi beaucoup évolué",
+            "why_relevant": "Transformation différenciée des rapports à la terre selon les groupes sociaux face à la nouvelle économie extractiviste",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 4,
+            "quote": "L'urbanisation s'est orientée vers le littoral au détriment de l'intérieur et a surtout été facilitée par la mise en place [...] de grandes voies et axes de communication",
+            "why_relevant": "Restructuration coloniale de l'espace créant une hiérarchie entre côte exportatrice et intérieur marginalisé",
+            "verified": true,
+            "page_physical": 4
+          }
+        ],
+        "matched_keywords": [
+          "agriculture vivrière",
+          "cultures vivrières",
+          "monoculture arachidière de rente",
+          "accaparement des terres",
+          "défrichements massifs",
+          "élevage transhumant",
+          "transhumance",
+          "petite agriculture",
+          "paysannerie",
+          "paysannes (masses paysannes)",
+          "travail de la terre",
+          "confrérie religieuse",
+          "travail gratuit collectif",
+          "économie monétaire",
+          "rapports sociaux pré-coloniaux",
+          "troc",
+          "échange",
+          "besoins alimentaires",
+          "occupation de l'espace",
+          "utilisation de l'espace",
+          "control territorial",
+          "enclosure (implicite)"
+        ],
+        "relevance_score": 6,
+        "relevance_notes": "Le texte est historiquement riche pour comprendre les généalogies coloniales de l'accaparement foncier en Afrique de l'Ouest et les formes pré-coloniales d'accès communautaire à la terre. Il offre une critique implicite du régime foncier capitaliste hérité de la colonisation. Cependant, il n'examine pas directement les luttes foncières contemporaines, les communs comme modèle alternatif institutionnalisé, les réformes agraires, ou les mouvements de restitution/land back, ce qui limite sa pertinence pour l'action militante actuelle.",
+        "en_clair": "Ce texte explique comment la colonisation a imposé la propriété privée capitaliste au Sénégal, remplaçant le partage et l'échange pré-coloniaux par l'argent et l'accaparement des terres pour l'export. À quoi ça sert ? À comprendre que la propriété privée marchande n'est pas naturelle en Afrique — c'est une imposition coloniale, et avant ça les gens vivaient et partageaient la terre autrement.",
+        "acteurs": [
+          "Cheikh Ahmadou Bamba (fondateur de la confrérie Mouride)",
+          "Peuls (groupe pastoraux dominant du Ferlo)",
+          "Wolofs (groupe de la région du Cayor)",
+          "Mourides (confrérie religieuse musulmane)"
+        ],
+        "controverse": "Le texte soulève une tension implicite : la marginalisation politique du Ferlo par l'État colonial et post-colonial a paradoxalement *préservé* l'élevage transhumant et l'agriculture vivrière en l'excluant de l'intensification capitaliste. Cela pose la question : l'exclusion des logiques de rente peut-elle protéger les pratiques paysannes, ou demeure-t-elle une forme d'oppression avec des conséquences socio-économiques négatives ?",
+        "angle_journalistique": "Enquête : Comment les forages coloniaux des années 1950 au Sénégal ont-ils transformé les rapports à la terre des bergers peuls, et quels conflits fonciers contemporains en héritent ?",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "74ef8c2ff4"
+      },
+      "download_status": "ok",
+      "archive_url": "https://web.archive.org/web/20261206162742/https://hal.science/hal-01152431/document",
+      "title": "L'utilisation de l'espace et ses conséquences socioenvironnementales dans le Sénégal intérieur : le poids de l'histoire coloniale et post-coloniale",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z"
+    },
+    "010443f9": {
+      "id": "010443f9",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-04226952/document",
+      "filename": "hal_dumas-04226952v1.pdf",
+      "format": "pdf",
+      "source": "HAL — paysannerie / agriculture vivrière",
+      "first_seen": "2026-12-06_16-24",
+      "latest_run": "2026-12-06_16-24",
+      "collected_date": "2026-12-06_16-24",
+      "score_initial": 6,
+      "score_final": 4,
+      "latest_score": 6,
+      "doc_type": "autre",
+      "recit_de_lutte": false,
+      "doc_date": "2026-12-05",
+      "lang": "fr",
+      "editeur": "",
+      "doi": "",
+      "isbn": "",
+      "hal_id": "dumas-04226952v1",
+      "versions": [],
+      "downloaded": true,
+      "saved_as": "docs/010443f9_hal_dumas-04226952v1.pdf",
+      "runs": [
+        {
+          "date": "2026-12-06_16-24",
+          "score": 6,
+          "raison": "Titre cite 'agriculture vivrière' ; étude d'une transition vers cultures d'exportation et filière biologique, non sur propriété, communs fonciers ou mouvements paysans",
+          "context_seen": "Alexia Dayet — Localisée à Preah Vihear dans les hautes terres cambodgiennes, la commune de Rik Rey est partagée entre casiers rizicoles dans les bas-fonds, et cultures de hautes terres sur les pentes. D’une agriculture vivrière, basée sur la riziculture inondée de bas-fond, les exploitations agricoles se progressivement diversifiées vers des cultures de hautes terres, à savoir le manioc et l’anac",
+          "link_text": "D‘une agriculture vivrière aux cultures d’exportation : quel avenir pour la filière rizicole biologique de Rik Rey ?",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
+        }
+      ],
+      "cover": "covers/010443f9.jpg",
+      "meta": {
+        "page_count": 113,
+        "pdf_title": "D‘une agriculture vivrière aux cultures d'exportation: quel avenir pour la filière rizicole biologique de Rik Rey?",
+        "pdf_author": "Alexia Dayet",
+        "pdf_creator": "HAL"
+      },
+      "enrichment": {
+        "summary": "Ce mémoire d'ingénierie agronomique analyse la transition agricole dans la commune cambodgienne de Rik Rey, où les exploitations familiales diversifient progressivement leurs productions de base (riz biologique inondé) vers des cultures de hautes terres commerciales (manioc, anacardier). Depuis 2012, le riz est certifié biologique et cultivé sans intrants chimiques — historiquement une pratique de subsistance. L'autrice évalue l'intérêt des agriculteurs pour cette filière en comparant les résultats technico-économiques entre le riz biologique et les autres systèmes. Les résultats révèlent un attrait croissant pour les cultures d'exportation, adoptées graduellement dans tous les systèmes de production, car elles offrent une productivité du travail et par hectare bien supérieures au riz biologique. Paradoxalement, ces cultures reposent sur l'usage d'engrais et d'herbicides, réduisant leur dimension agroécologique. La tension centrale du mémoire porte sur le maintien des pratiques agricoles vivrieres : les exploitations fondées uniquement sur la riziculture biologique génèrent un revenu par actif familial très faible, tandis que la diversification permet aux paysans de quasi doubler leur revenu agricole. Face au manque de rentabilité du riz repiqué (très chronophage), les paysans l'abandonnent au profit du riz semé directement, nécessitant des herbicides. D'autres systèmes de type patronal, basés uniquement sur l'anacardier et le manioc, cohabitent dans la zone. L'étude conclut que seul le riz peut être cultivé dans les bas-fonds, rendant la question davantage celle du maintien des pratiques biologiques que de leur expansion. Les perspectives d'évolution de la zone soulèvent des enjeux de durabilité entre vivrierisme agroécologique et logiques commerciales de productivité.",
+        "citations": [
+          {
+            "page": 6,
+            "quote": "D'une agriculture vivrière, basée sur la riziculture inondée de bas-fond, les exploitations agricoles se sont progressivement diversifiées vers des cultures de hautes terres, en l'occurrence le manioc et l'anacardier.",
+            "why_relevant": "Description du basculement central : transition d'une agriculture de subsistance vers les cultures d'exportation, cœur de la thématique vivrierisme.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "Historiquement repiqué et cultivé sans intrant, le riz fait l'objet d'une certification biologique depuis 2012.",
+            "why_relevant": "Le riz biologique comme pratique historique vivriière devenue certifiée — ancrage agroécologique.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "Ces cultures sont loin d'être agroécologiques, car reposant sur l'usage d'engrais et herbicides, mais leurs productivités du travail et à l'hectare sont bien supérieures au riz biologique.",
+            "why_relevant": "Contradiction centrale : productivité vs agroécologie — illustre la pression économique qui pousse à l'intensification.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "Les systèmes de production reposant uniquement sur la riziculture biologique génèrent un revenu par actif familial très faible.",
+            "why_relevant": "Économie du vivrierisme : revenus insuffisants qui forcent la diversification — enjeu matériel réel des paysans.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "En se diversifiant, les agriculteurs peuvent quasiment doubler leur revenu agricole.",
+            "why_relevant": "Incitation économique à abandonner la subsistance biologique — logique marchande dominante.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "Pour diminuer le temps de travail associé au repiquage, les paysans abandonnent le riz repiqué au profit d'un riz semé directement, qui nécessite l'utilisation d'herbicides.",
+            "why_relevant": "Mécanisme concret de transition vers l'intensification chimique : réduction de la charge de travail motive l'adoption d'herbicides.",
+            "verified": true,
+            "page_physical": 6
+          }
+        ],
+        "matched_keywords": [
+          "agriculture vivrière",
+          "vivrier",
+          "subsistence farming",
+          "agroécologie",
+          "paysans",
+          "systèmes de production agricole",
+          "riz",
+          "diversification agricole"
+        ],
+        "relevance_score": 4,
+        "relevance_notes": "Le titre promet une analyse de la tension vivrierisme/exportation, mais le contenu est essentiellement une étude technico-économique agronomique. Aucune mobilisation collective, aucun enjeu de propriété foncière, d'accès à la terre, de réforme agraire ou de droit coutumier. L'agroécologie est abordée sous angle technique, pas politique. Concepts related uniquement (agriculture vivrière, agroécologie), mais sans ancrage dans la thématique foncière, paysanne ou de libération des terres.",
+        "en_clair": "Ce mémoire montre comment des paysans cambodgiens, même avec du riz biologique certifié, sont poussés par l'économie à cultiver d'autres produits beaucoup plus polluants mais plus rentables — parce que vivre du riz bio seul ne rapporte pas assez. C'est un exemple concret du piège : la certification bio n'aide pas les paysans à rester en subsistance, elle les acclère vers l'agriculture chimique commerciale.",
+        "acteurs": [
+          "Alexia Dayet",
+          "Sébastien Bainville",
+          "Julien Demenois",
+          "Olivier Ducourtieux",
+          "Marie-Jeanne Valony",
+          "Florent Tivet",
+          "Rada Kong",
+          "Jean-Christophe Diépart",
+          "Kunthel",
+          "Meng",
+          "Sreymom Sieng",
+          "Rama Sry",
+          "Vira Leng"
+        ],
+        "controverse": "Tension entre le maintien d'une agriculture vivrière agroécologiquement durable (riz biologique sans intrants) et la pression économique qui pousse les paysans à diversifier vers des cultures d'exportation intensives en chimie, offrant bien meilleure productivité et revenu — révélant l'insuffisance économique du modèle de subsistance écologique face à la logique marchande.",
+        "angle_journalistique": "Enquête : comment les certifications biologiques et les projets d'agriculture durable, même réussis techniquement, restent inaccessibles économiquement aux paysans, qui les abandonnent pour des cultures polluantes plus rentables — le paradoxe de l'agroécologie sans souveraineté alimentaire.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "d48904b877"
+      },
+      "download_status": "ok",
+      "title": "D‘une agriculture vivrière aux cultures d'exportation : quel avenir pour la filière rizicole biologique de Rik Rey?",
+      "link_status": "ok",
+      "link_checked": "2026-12-06T16:40:04Z"
     }
   },
   "meta": {
-    "last_updated": "2026-12-06T01:32:40+00:00",
-    "total_docs": 2527,
-    "total_downloaded": 1645,
-    "total_published": 1076,
+    "last_updated": "2026-12-06T16:46:17+00:00",
+    "total_docs": 2531,
+    "total_downloaded": 1649,
+    "total_published": 1078,
     "score_distribution": {
       "0": 964,
       "1": 201,
@@ -270691,9 +271277,9 @@
       "3": 96,
       "4": 54,
       "5": 47,
-      "6": 19,
+      "6": 22,
       "7": 28,
-      "8": 860,
+      "8": 861,
       "9": 93,
       "10": 7
     },
@@ -270702,15 +271288,15 @@
       "1": 128,
       "2": 135,
       "3": 61,
-      "4": 80,
-      "5": 116,
-      "6": 228,
+      "4": 81,
+      "5": 117,
+      "6": 229,
       "7": 165,
       "8": 237,
-      "9": 202,
+      "9": 203,
       "10": 1
     },
-    "last_archive_run": "2026-12-06T01:32:40+00:00",
+    "last_archive_run": "2026-12-06T16:46:17+00:00",
     "archived_total": 990
   }
 }

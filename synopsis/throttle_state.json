@@ -439,19 +439,19 @@
     "GRAIN — entries RSS": {
       "url": "https://grain.org/home/entries.rss",
       "domain": "grain.org",
-      "last_fetch": null,
-      "last_fetch_attempts": 39,
-      "last_doc_count": 0,
+      "last_fetch": "2026-12-06T16:31:08Z",
+      "last_fetch_attempts": 40,
+      "last_doc_count": 50,
       "consecutive_low_yield": 0,
       "current_interval_days": 7,
-      "last_status_code": 204,
-      "last_http_error": "HTTP 204",
+      "last_status_code": 200,
+      "last_http_error": null,
       "last_html_fingerprint": null,
       "last_etag": null,
       "last_modified": null,
       "cooldown_until": null,
-      "consecutive_failures": 4,
-      "last_failure_at": "2026-11-03T10:34:00Z"
+      "consecutive_failures": 0,
+      "last_failure_at": null
     },
     "JSTOR Daily — topic land": {
       "url": "https://daily.jstor.org/topic/land/",
@@ -993,7 +993,7 @@
       "url": "https://focusweb.org/category/publications/",
       "domain": "focusweb.org",
       "last_fetch": null,
-      "last_fetch_attempts": 32,
+      "last_fetch_attempts": 33,
       "last_doc_count": 0,
       "consecutive_low_yield": 0,
       "current_interval_days": 30,
@@ -1003,8 +1003,8 @@
       "last_etag": null,
       "last_modified": null,
       "cooldown_until": null,
-      "consecutive_failures": 4,
-      "last_failure_at": "2026-11-03T10:46:01Z"
+      "consecutive_failures": 5,
+      "last_failure_at": "2026-12-06T16:31:30Z"
     },
     "CLACSO — búsqueda tierra y communs": {
       "url": "https://www.clacso.org/?s=tierra+communs&post_type=publication",
@@ -1254,9 +1254,9 @@
     "HAL — communs fonciers": {
       "url": "https://api.archives-ouvertes.fr/search/?q=communs+fonciers&fl=title_s,uri_s,fileMain_s,language_s,authFullName_s,abstract_s&wt=json&rows=50",
       "domain": "api.archives-ouvertes.fr",
-      "last_fetch": "2026-10-07T14:23:50Z",
-      "last_fetch_attempts": 1,
-      "last_doc_count": 21,
+      "last_fetch": "2026-12-06T16:26:19Z",
+      "last_fetch_attempts": 2,
+      "last_doc_count": 22,
       "consecutive_low_yield": 0,
       "current_interval_days": 14,
       "last_status_code": 200,
@@ -1271,8 +1271,8 @@
     "HAL — paysannerie / agriculture vivrière": {
       "url": "https://api.archives-ouvertes.fr/search/?q=paysannerie+OR+%22agriculture+vivri%C3%A8re%22&fl=title_s,uri_s,fileMain_s,language_s,authFullName_s,abstract_s&wt=json&rows=50",
       "domain": "api.archives-ouvertes.fr",
-      "last_fetch": "2026-10-07T14:45:24Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-06T16:30:42Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 27,
       "consecutive_low_yield": 0,
       "current_interval_days": 14,
@@ -1288,8 +1288,8 @@
     "HAL — propriété d'usage / fonds de dotation": {
       "url": "https://api.archives-ouvertes.fr/search/?q=%22propri%C3%A9t%C3%A9+d%27usage%22+OR+%22fonds+de+dotation%22&fl=title_s,uri_s,fileMain_s,language_s,authFullName_s,abstract_s&wt=json&rows=50",
       "domain": "api.archives-ouvertes.fr",
-      "last_fetch": "2026-10-07T14:46:18Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-06T16:30:42Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 7,
       "consecutive_low_yield": 0,
       "current_interval_days": 14,
@@ -1305,10 +1305,10 @@
     "HAL Science — 15M / indignados": {
       "url": "https://api.archives-ouvertes.fr/search/?q=15M+indignados&fq=language_s:es&fl=halId_s,title_s,authFullName_s,fileMain_s&rows=50&wt=json",
       "domain": "api.archives-ouvertes.fr",
-      "last_fetch": "2026-10-07T14:48:23Z",
-      "last_fetch_attempts": 1,
+      "last_fetch": "2026-12-06T16:31:31Z",
+      "last_fetch_attempts": 2,
       "last_doc_count": 2,
-      "consecutive_low_yield": 1,
+      "consecutive_low_yield": 2,
       "current_interval_days": 30,
       "last_status_code": 200,
       "last_http_error": null,
@@ -1607,9 +1607,11 @@
     "grain.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-11-13T10:35:46Z",
+      "robots_txt_cached_at": "2026-12-06T16:30:42Z",
       "robots_disallow": [],
-      "robots_crawl_delay": null
+      "robots_crawl_delay": null,
+      "robots_unavailable_at": null,
+      "robots_unavailable_reason": null
     },
     "daily.jstor.org": {
       "last_request_at": null,
@@ -1933,9 +1935,11 @@
     "focusweb.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-11-13T10:36:34Z",
+      "robots_txt_cached_at": "2026-12-06T16:31:08Z",
       "robots_disallow": [],
-      "robots_crawl_delay": null
+      "robots_crawl_delay": null,
+      "robots_unavailable_at": null,
+      "robots_unavailable_reason": null
     },
     "nyeleni.org": {
       "last_request_at": null,

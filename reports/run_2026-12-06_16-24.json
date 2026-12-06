@@ -1,0 +1,936 @@
+{
+  "date": "2026-12-06_16-24",
+  "sources_scanned": 2,
+  "documents_found": 4,
+  "documents_scored": 4,
+  "documents_downloaded": 4,
+  "results": [
+    {
+      "url": "https://hal.science/hal-05835726/document",
+      "filename": "hal_hal-05835726v1.pdf",
+      "format": "pdf",
+      "source": "HAL — communs fonciers",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/77b347c2_hal_hal-05835726v1.pdf",
+      "link_text": "Conférence à l'Académie des sciences d'outre-mer « La création de communs fonciers au Sénégal et en Côte d’Ivoire, Étude de leur apparition et de leur légalisation »",
+      "context_seen": "Élodie Duhamel — Au Sénégal et en Côte d’Ivoire, nous avons fait le constat de l’apparition de nouveaux communs fonciers. D’un point de vue juridique, ces derniers correspondent à un régime foncier reconnaissant à une collectivité usagère dûment identifiée un droit exclusif de gestion sur des ressources territorialisées essentielles à sa subsistance. Ce régime d’appropriation foncière collective,.",
+      "bib": {
+        "doc_date": "2026-11-29",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": "hal-05835726v1"
+      },
+      "download_status": "ok",
+      "content_hash": "c59c55764c720b1ccd9d75979cbd0a22dc1538757b8b25de689158c5fc9aa886",
+      "meta": {
+        "page_count": 6,
+        "pdf_title": "Conférence à l'Académie des sciences d'outre-mer `` La création de communs fonciers au Sénégal et en Côte d'Ivoire, Étude de leur apparition et de leur légalisation ''",
+        "pdf_author": "Élodie Duhamel",
+        "pdf_creator": "HAL"
+      },
+      "cover": "covers/77b347c2.jpg",
+      "archive_url": "https://web.archive.org/web/20261201143247/https://hal.science/hal-05835726/document",
+      "references": [
+        {
+          "raw": "DUHAMEL, E., De l’individualisation foncière au développement de communs. Étude à partir de cas situés au Sénégal et en Côte d’Ivoire, Thèse pour le doctorat en droit, Université Paris 1 Panthéon- Sorbonne, 2025, 525 p. KOUASSIGAN, G-A., L’Homme et la terre, Droits fonciers coutumiers et droit de propriété en Afrique occidentale, Paris, ORSTOM/Berge-Levrault, 1966, 283 p. LAVIGNE DELVILLE, P. (dir",
+          "author": "Sorbonne",
+          "year": 2025,
+          "title": "525 p",
+          "page": 6
+        }
+      ],
+      "enrichment": {
+        "summary": "Élodie Duhamel présente une étude de cas sur l'émergence contemporaine de communs fonciers au Sénégal et en Côte d'Ivoire. Le document analyse comment, face à l'échec dual des systèmes coutumier et étatique, des communautés d'usagers ont créé des régimes fonciers collectifs spécifiquement dédiés à la gestion de ressources essentielles à leur subsistance. Ces communs sont définis juridiquement comme un régime reconnaissant à une collectivité identifiée un droit exclusif de gestion territorialisée, qui exclut par définition tout droit de disposition marchande. L'auteure examine quatre études de cas : la pêcherie de Kawawana (350 km², huit villages, Casamance), la forêt communautaire de Djilor Djidjiack (47 ha, depuis 2000), la zone de pêche protégée de Ngaparou (21 km², 2007-2013), et les Marais Tanoé-Éhy en Côte d'Ivoire (10 800 ha, 2006-2015). Le cœur de l'analyse repose sur une généalogie critique du droit foncier : comment la période coloniale a imposé l'individualisme foncier par l'appropriation domaniale, l'immatriculation coercitive et la négation des régimes coutumiers intrinsèquement collectifs. L'auteure démontre que l'État post-colonial a poursuivi cette dynamique, forçant les univers communautaires au passage à la modernité juridique privatiste. Parallèlement, elle identifie une 'individualisation foncière communautaire' : les biens coutumiers communs (forêts, pêcheries, chemins pastoraux) se privatisent de l'intérieur, tandis que d'autres se désagrègent faute d'encadrement juridique. L'enjeu central soulevé est celui de la légalisation difficile de ces communs sans leur dénaturalisation par un droit étatique historiquement hostile au collectif.",
+        "citations": [
+          {
+            "page": 2,
+            "quote": "Régime foncier reconnaissant à une collectivité usagère dûment identifiée un droit exclusif de gestion sur des ressources territorialisées essentielles à sa subsistance",
+            "why_relevant": "Définition juridique centrale du commun foncier dans la recherche, combinant exclusivité de gestion et ancrage territorial",
+            "verified": true,
+            "page_physical": 2
+          },
+          {
+            "page": 2,
+            "quote": "Ce régime d'appropriation foncière collective, qui exclut par définition tout droit de disposition, revêt une importance écologique majeure",
+            "why_relevant": "Articule clairement propriété d'usage (gestion sans disposition marchande) et ancrage écologique des communs",
+            "verified": true,
+            "page_physical": 2
+          },
+          {
+            "page": 2,
+            "quote": "Certains demeurent particulièrement dynamiques, comme la pêcherie de Kawawana (de 350 km², gérée par huit villages) en Basse-Casamance",
+            "why_relevant": "Exemple concret de commun foncier fonctionnel en Afrique de l'Ouest, échelle à la fois villageoise et paysagère",
+            "verified": true,
+            "page_physical": 2
+          },
+          {
+            "page": 3,
+            "quote": "La période coloniale fut à l'origine d'un lent et irrémédiable mouvement vers l'individualisme foncier",
+            "why_relevant": "Localise historiquement l'enclosure coloniale comme source de la crise foncière contemporaine",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 3,
+            "quote": "Le droit colonial a officiellement affirmé la propriété foncière comme droit subjectif, en opposition avec les coutumes foncières ouest-africaines, intrinsèquement collectives",
+            "why_relevant": "Critique explicite du droit colonial et de sa rupture avec les régimes collectifs existants",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 3,
+            "quote": "L'État colonial effaça les biens coutumiers par leur appropriation domaniale",
+            "why_relevant": "Nomme directement l'accaparement domanial colonial comme mécanisme de destruction des communs",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 3,
+            "quote": "Suite à cet accaparement domanial, les populations colonisées furent « invitées » à accéder à la propriété individuelle via l'immatriculation foncière, mais cette politique échoua en pratique",
+            "why_relevant": "Montre l'immatriculation comme outil de privatisation forcée et son échec pratique",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 3,
+            "quote": "Aux Indépendances, les législations domaniales et foncières ont poursuivi le changement de paradigme imposé par l'État colonial sur les territoires sénégalais et ivoirien",
+            "why_relevant": "Établit la continuité entre colonialisme et néocolonialisme dans la destruction légale des communs",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 4,
+            "quote": "Les biens communautaires communs, ressources naturelles ne pouvant être divisées (forêts, pêcheries, chemins pastoraux, etc.)",
+            "why_relevant": "Typologie des ressources collectives indivisibles, fondement écologique des communs",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "Cette apparition s'est accompagnée d'un régime « communautaire » favorisant la circulation juridique de ces nouveaux biens fonciers en dehors des cadres coutumier et étatique",
+            "why_relevant": "Montre comment les communs contemporains se constituent en dehors des deux ordres juridiques existants",
+            "verified": true,
+            "page_physical": 4
+          }
+        ],
+        "matched_keywords": [
+          "communs fonciers",
+          "propriété collective",
+          "foncier coutumier",
+          "droit coutumier",
+          "biens communs",
+          "terres collectives",
+          "accaparement",
+          "individualisation foncière",
+          "régimes fonciers",
+          "gestion collective",
+          "ressources territorialisées",
+          "enclosure",
+          "terre",
+          "propriété d'usage",
+          "droit de gestion",
+          "collectivité usagère"
+        ],
+        "relevance_score": 9,
+        "relevance_notes": "Document d'excellente pertinence. Étudie frontalement l'émergence de communs fonciers en Afrique de l'Ouest comme réaction aux enclosures coloniales et étatiques ; articule propriété d'usage, foncier coutumier, et généalogie critique du droit privatiste. Seule limitation : peu d'ancrage dans les mouvements sociaux paysans et organisations collectives (MST, Via Campesina, etc.).",
+        "en_clair": "Ce texte explique comment, au Sénégal et en Côte d'Ivoire, des villages créent des terres gérées ensemble (pêches, forêts) pour refuser la privatisation imposée depuis la colonisation. C'est utile pour apprendre comment d'autres régions pourraient faire pareil, et pour savoir comment écrire dans la loi que la terre appartient au collectif et non aux riches.",
+        "acteurs": [],
+        "controverse": "Le texte soulève la tension entre trois régimes fonciers en conflit : les régimes coutumiers (qu'on supposait collectifs mais qui se privatisent de l'intérieur), les communs vraiment exclus du marché, et l'État qui ne parvient ni à imposer son droit privatiste ni à reconnaître légalement les communs. Question centrale non résolue : comment légaliser un commun sans qu'il soit dénaturé et absorbé par le droit étatique hostile ?",
+        "angle_journalistique": "Au Sénégal et en Côte d'Ivoire, comment les villages parviennent-ils à tenir bon avec leurs forêts et pêches communes face aux tentatives d'accaparement de l'État et du marché ?",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "d7b46b888f"
+      },
+      "bulle": "bulles/77b347c2.json"
+    },
+    {
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-03193463/document",
+      "filename": "hal_dumas-03193463v1.pdf",
+      "format": "pdf",
+      "source": "HAL — paysannerie / agriculture vivrière",
+      "score": 6,
+      "raison": "Contexte mentionne explicitement 'agriculture vivrière' ; étude ethnoécologique d'une pratique rurale ancienne, non sur propriété foncière, communs ou accès à la terre",
+      "downloaded": true,
+      "saved_as": "docs/ec84fe27_hal_dumas-03193463v1.pdf",
+      "link_text": "« Un verger qui se dénature » : approche ethnoécologique des châtaigneraies de la vallée d’Orezza (Castagniccia, Corse)",
+      "context_seen": "Doria Bellache — Cette recherche consiste en l’étude d’un socio écosystème rural en déprise agricole, les châtaigneraies de la vallée d’Orezza (Castagniccia, Corse). La vallée présentait jusqu’au milieu du XIXe siècle de fortes densités de population. Auparavant piliers de l’agriculture vivrière, le produit principal des châtaigniers, la farine de châtaigne, était essentiel à l’alimentation humain",
+      "bib": {
+        "doc_date": "2026-11-24",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": "dumas-03193463v1"
+      },
+      "download_status": "ok",
+      "content_hash": "c523a17c1e68f033aa1eadd34b918aad3216d0617e9e07222850648ff704bda3",
+      "meta": {
+        "page_count": 135,
+        "pdf_title": "`` Un verger qui se dénature '': approche ethnoécologique des châtaigneraies de la vallée d'Orezza (Castagniccia, Corse)",
+        "pdf_author": "Doria Bellache",
+        "pdf_creator": "HAL"
+      },
+      "cover": "covers/ec84fe27.jpg",
+      "archive_url": "https://web.archive.org/web/20261206162646/https://dumas.ccsd.cnrs.fr/dumas-03193463/document",
+      "references": [
+        {
+          "raw": "Adell, Nicolas. 2011. Anthropologie Des Savoirs. Paris : Armand Colin. Agreste. Recensements Agricoles par communes (1988, 2000 et 2010). Consulté le 16 octobre 2020. https://www.data.gouv.fr/fr/datasets/recensements-agricoles-par-communes-1988-2000- et-2010/",
+          "author": null,
+          "year": 2011,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Albitreccia, Antoine. 1981. La Corse, son évolution au XIXe siècle et au début du XXe siècle - Le",
+          "author": null,
+          "year": 1981,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Auclair, Laurent, et Geneviève Michon. 2009. « La forêt rurale méditerranéenne entre deux paradigmes : étude comparée des constructions patrimoniales de l’arganeraie marocaine et de la châtaigneraie corse ». Forêt méditerranéenne 30 (2): 123-33. Aumeeruddy-Thomas, Yildiz. 2010. « Domestication des a",
+          "author": null,
+          "year": 2009,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Azema, Jean-Pierre Henri. 2009. « Les moulins à farine de châtaigne en Corse ». Monde des Moulins, no 28",
+          "author": null,
+          "year": 2009,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Barrau, Jacques. 1978. « Domesticamento ». In Enciclopedia Einaudi, édité par R. Romano, 5:49-71. Turin : Einaudi",
+          "author": null,
+          "year": 1978,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Battesti, Vincent. 2000. « Les échelles temporelles des oasis du Jérid tunisien ». Anthropos",
+          "author": null,
+          "year": 2000,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Benedetti, P. 2015. « Cynips : des châtaigniers replantés, une lueur d’espoir ». Corse Matin, 19 juillet 2015. Consulté le 22 mars 2020. https://www.corsematin.com/articles/cynips-des- chataigniers-replantes-une-lueur-despoir-51979",
+          "author": null,
+          "year": 2015,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Bigot, Maximilien. 1887. Paysans corses en communauté, porchers-bergers des montagnes de Bastelica. Paris",
+          "author": null,
+          "year": 1887,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Billaud, Jean-Paul, et Martin de la Soudière. 1989. « La nature pour repenser le rural ? » In Du rural à l’environnement. La question de la nature aujourd’hui., Paris : L’Harmattan, 180-91",
+          "author": null,
+          "year": 1989,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Borowiec, N., M. Thaon, L. Brancaccio, S. Warot, E. Vercken, X. Fauvergue, N. Ris, et J.C. Malausa. 2014. « Classical biological control against the chestnut gall wasp Dryocosmus kuriphilus (Hymenoptera, Cynipidae) in France ». Plant Protection Quarterly 29 (1): 7-10",
+          "author": null,
+          "year": 2014,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Bourdieu, Pierre. 1963. « La société traditionnelle : Attitude à l’égard du temps et conduite économique ». Sociologie du travail 5 (1): 24-44",
+          "author": null,
+          "year": 1963,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "2006. Sociologie de l’Algérie. Paris : Presse Universitaire de Paris",
+          "author": null,
+          "year": 2006,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Breisch, Henri. 1995. Châtaignes et marrons. Paris : Centre Technique Interprofessionnel des Fruits et Légumes",
+          "author": null,
+          "year": 1995,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Brunon, Hervé. 2015. « L’agentivité des plantes ». Vacarme 73 (4): 118. https://doi.org/10.3917/vaca.073.0118",
+          "author": null,
+          "year": 2015,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Caisson, Max. 1978. « Les morts et les limites ». In Pieve e paesi: communautés rurales corses, 159-68. Paris : Centre national de la recherche scientifique. ———. 2008. « Une denrée rare : l’ethnologie de la Corse ». Ethnologie française 38 (3): 449. https://doi.org/10.3917/ethn.083.0449",
+          "author": null,
+          "year": 1978,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Candau, Joël. 1996. Anthropologie de la mémoire. Paris : Presses Universitaires de France",
+          "author": null,
+          "year": 1996,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Carlotti, M. 1936. « Le châtaignier en Corse ». In Congrès méditerranéen du Châtaignier, Aubenas, les 25, 26 et 27 octobre 1935. Mémoires et rapports. Paris : Direction des services agricoles de l’Ardèche",
+          "author": null,
+          "year": 1936,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Carrington, Dorothy. 1985. « Sur les inégalités sociales en Corse rurale au XVIIIe siècle. » Annales historiques de la Révolution française 260 (1): 173-88. https://doi.org/10.3406/ahrf.1985.1109",
+          "author": null,
+          "year": 1985,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Casabianca, François de. 1977. Approche des problèmes fonciers en Castagniccia. San Ghjulianu: INRA",
+          "author": null,
+          "year": 1977,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Casabianca, François de, et Dominique Vincensini. 1980. Les variétés corses de châtaignes et marrons. INRA : Laboratoire de recherches sur les économies de montagne",
+          "author": null,
+          "year": 1980,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Casabianca, François de, et Oscar Maestrini. 2001. « Élevage porcin et systèmes sylvopastoraux en Corse. Mettre en dynamique la tradition ». In Estives et territoires de Corse, 61-62: 49-54. Pastum",
+          "author": null,
+          "year": 2001,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Casanova, Antoine. 1998. Arboriculture et société en Méditerranée à la fin du XVIIIe siècle: l’exemple de la Corse. Corte : le Signet",
+          "author": null,
+          "year": 1998,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Casanova, Paule. 2010. « Cynips du châtaignier, l’insecte ravageur qui attaque la Corse ». Corse Matin, 28 juin 2010. Consulté le 16 mars 2020. https://www.corsematin.com/articles/cynips- du-chataignier-linsecte-ravageur-qui-attaque-la-corse-9550",
+          "author": null,
+          "year": 2010,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Chapa, Jacques. 1984. « Pollinisation du châtaignier ». In Pollinisations et productions végétales, par Paul Pesson et J. Louveaux, 187-94. Paris : INRA. Dalbera-Stefanaggi, Marie-José, et Stella Retali-Medori. 2013. Castagni è puddoni la castanéiculture en Corse: lexique et usages. Corte : Éditions",
+          "author": null,
+          "year": 1984,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "« Décret n° 2010-703 du 25 juin 2010 relatif à l’appellation d’origine contrôlée « Farine de châtaigne corse-Farina castagnina corsa » ». Consulté le 11 avril 2020. https://www.inao.gouv.fr/show_texte/2032",
+          "author": null,
+          "year": 2010,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Defranceschi, Jean. 1985. « L’expérience de Philippe Buonarroti. Les structures agraires de la Corse, au début de la Révolution française. » Annales historiques de la Révolution française 260 (1): 236-58. https://doi.org/10.3406/ahrf.1985.1112",
+          "author": null,
+          "year": 1985,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Delbos, Geneviève, et Paul Jorion. 1990. La transmission des savoirs. 1984. Paris : Éditions de la Maison des Sciences de l’Homme",
+          "author": null,
+          "year": 1990,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Descola, Philippe. 2005. Par-delà nature et culture. Paris : Gallimard. ———. 2019. Une écologie des relations. Paris : CNRS Éditions",
+          "author": null,
+          "year": 2005,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Digard, Jean-Pierre. 1988. « Jalons pour une anthropologie de la domestication animale ». L’Homme 28 (108): 27-58. https://doi.org/10.3406/hom.1988.369042",
+          "author": null,
+          "year": 1988,
+          "title": null,
+          "page": 120
+        },
+        {
+          "raw": "Douglas, Mary. 1981. De la souillure : essai sur les notions de pollution et de tabou. Paris : F. Maspero",
+          "author": null,
+          "year": 1981,
+          "title": null,
+          "page": 120
+        }
+      ],
+      "enrichment": {
+        "summary": "Ce mémoire d'anthropologie éco-sociale étudie les châtaigneraies de la vallée d'Orezza (Castagniccia, Corse) comme socio-écosystème en transformation. Jusqu'au milieu du XIXe siècle, ces châtaigneraies constituaient le pilier de l'agriculture vivrière locale : la farine de châtaigne était essentiel à l'alimentation humaine et animale. Aujourd'hui, seuls quelques producteurs continuent la récolte et la transformation ; la majorité des arbres sont à l'abandon. Par une approche ethnoécologique, Bellache analyse comment les relations entre les acteurs locaux et les châtaigneraies se récomposent face à la progression de la végétation, aux mutations de l'élevage et à la dépopulation. Elle met en lumière l'importance des savoirs castanéicoles—savoirs locaux, paysans, situés—et leur difficile transmission, perçue comme perte d'une tradition. Le document souligne le rôle du passé comme ressource mobilisée par les acteurs pour interpréter l'évolution observable de la vallée. Les catégories locales (castagnu bastardu vs. castagnu leghjittimù) révèlent les tensions entre domestication et ensauvagement, entre ordre cultivé et friche envahissante. Bien que le document ne traite pas explicitement de luttes pour la propriété ou de communs fonciers, il documente une forme de déprise agricole et d'érosion de savoirs paysans ancrés dans une agriculture de subsistence.",
+        "citations": [
+          {
+            "page": 4,
+            "quote": "Auparavant piliers de l'agriculture vivrière, le produit principal des châtaigniers, la farine de châtaigne, était essentiel à l'alimentation humaine et animale.",
+            "why_relevant": "Cible agriculture vivrière / subsistence farming : le document situe les châtaigneraies comme système d'alimentation autonome (core concept)",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "la difficile transmission des savoirs castanéicoles est vécue comme la perte d'une tradition",
+            "why_relevant": "Savoirs paysans locaux et leur transmission : dimension culturelle-paysanne de la déprise agricole",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "l'étude d'un socio écosystème rural en déprise agricole",
+            "why_relevant": "Déprise agricole : processus historique d'abandon des terres et changement des rapports humains-écosystème",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "Chestnut flour was an essential staple in the subsistence farming system.",
+            "why_relevant": "Subsistence farming explicité dans l'abstract anglais : agriculture de subsistence, non marchande",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 8,
+            "quote": "Ni verger, ni forêt : la difficile description des châtaigneraies par les catégories étiques et émiques",
+            "why_relevant": "Catégories locales vs. scientifiques : révèle la spécificité des savoirs paysans, leur incommensurabilité avec les classifications modernes",
+            "verified": true,
+            "page_physical": 8
+          }
+        ],
+        "matched_keywords": [
+          "agriculture vivrière",
+          "subsistence farming",
+          "savoirs paysans",
+          "transmission des savoirs",
+          "déprise agricole",
+          "socio-écosystème rural"
+        ],
+        "relevance_score": 5,
+        "relevance_notes": "Score 5/10 : Le document documente une agriculture vivrière historique et l'érosion de savoirs castanéicoles locaux, ce qui touche deux concepts apparentés du corpus (subsistence farming, peasant knowledge). Cependant, il est absent toute dimension politique explicite (propriété d'usage, communs fonciers, luttes contre l'accaparement, mouvements collectifs de revendication territoriale). C'est une ethnoécologie du changement et de l'abandon, non une théorie politique de la libération des terres.",
+        "en_clair": "Ce texte raconte comment les châtaigneraies corses, qui nourrissaient les gens depuis des siècles avec leur farine, ont été abandonnées progressivement et disparaissent sous la végétation sauvage. C'est important pour comprendre qu'on peut perdre nos ressources alimentaires locales et les savoirs qui vont avec si on ne les maintient pas et qu'on n'en parle plus.",
+        "acteurs": [
+          "Doria Bellache",
+          "Vincent Battesti",
+          "Francis Pomponi",
+          "François Ireton",
+          "Parc naturel régional de Corse",
+          "Société des Sciences Historiques et Naturelles de la Corse",
+          "Centre INRAE de Corte"
+        ],
+        "controverse": "Tension entre l'ordre passé (châtaigneraies « domestiquées ») et l'état présent d'« ensauvagement » (maquis envahissant, châtaigniers « bâtardisés »). Débat implicite sur le statut ambigu de ce qu'on appelle « friche » et sur les catégories qui en dépendent (castagnu bastardu vs. castagnu leghjittimù). Pas de controverse politico-foncière explicite.",
+        "angle_journalistique": "Enquête sur l'abandon des ressources alimentaires traditionnelles en Corse rurale et la rupture intergénérationnelle des savoirs castanéicoles face à l'urbanisation et à la dévalorisation des agricultures vivrières.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "8d509a6b46"
+      }
+    },
+    {
+      "url": "https://hal.science/hal-01152431/document",
+      "filename": "hal_hal-01152431v1.pdf",
+      "format": "pdf",
+      "source": "HAL — paysannerie / agriculture vivrière",
+      "score": 6,
+      "raison": "Contexte cite 'cultures vivrières' et analyse post-coloniale ; sujet principal est l'écologie/économie agricole et monoculture de rente, non propriété collective, communs ou réforme agraire",
+      "downloaded": true,
+      "saved_as": "docs/cc104ef1_hal_hal-01152431v1.pdf",
+      "link_text": "L'utilisation de l'espace et ses conséquences socioenvironnementales dans le Sénégal intérieur : le poids de l'histoire coloniale et post-coloniale",
+      "context_seen": "Ababacar Fall — A l'instar des autres états sahéliens issus de la colonisation française, le Sénégal a souvent pérennisé, au lendemain de son indépendance, les anciennes logiques coloniales qui faisaient souvent abstraction des spécificités locales. En témoigne la persistance du choix de la monoculture arachidière de rente, partout où elle est possible, au détriment des cultures vivrières qui perm",
+      "bib": {
+        "doc_date": "2026-11-20",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": "hal-01152431v1"
+      },
+      "download_status": "ok",
+      "content_hash": "6392a6033fc60ad18a6642029922600c010742ad39a7be8c445cde4af997d999",
+      "meta": {
+        "page_count": 12,
+        "pdf_title": "L'utilisation de l'espace et ses conséquences socioenvironnementales dans le Sénégal intérieur: le poids de l'histoire coloniale et post-coloniale",
+        "pdf_author": "Ababacar Fall",
+        "pdf_creator": "HAL"
+      },
+      "cover": "covers/cc104ef1.jpg",
+      "archive_url": "https://web.archive.org/web/20261206162742/https://hal.science/hal-01152431/document",
+      "references": [
+        {
+          "raw": "AMIN S. 1971. L’Afrique de l’Ouest bloquée, l’économie politique de la colonisation 1880-1970, Paris, Minuit, 1971. ANSD. 2013. Situation économique et sociale du Sénégal. BRASSERIE V. & OUEDRAOGO M. G., 2008. La sécurisation foncière : un des défis majeurs pour le nouveau siècle. Grain de sel, 41-42 : 13-14. DIA D., 2009. Les territoires de l’élevage laitier à l’épreuve des dynamiques politiques ",
+          "author": "AMIN S",
+          "year": 1971,
+          "title": "L’Afrique de l’Ouest bloquée, l’économie politique de la colonisation 1880-1970, Paris, Minuit, 1971",
+          "page": 11
+        },
+        {
+          "raw": "Université Cheikh Anta Diop, 336 p. DIEYE P. N., 2008. Les politiques agricoles en Afrique subsaharienne : une symphonie inachevée, Grain de sel, 41-42 : 6-7. DUBRESSON A. & RAISON J. P., 2003 (2e éd.). L'Afrique subsaharienne une géographie du changement",
+          "author": "DIEYE P. N",
+          "year": 2008,
+          "title": "Les politiques agricoles en Afrique subsaharienne : une symphonie inachevée, Grain de sel, 41-42 : 6-7",
+          "page": 11
+        },
+        {
+          "raw": "Paris, Armand Colin (Coll. U – Géographie), 245 p. FALL A. 2014. Le Ferlo sénégalais : Approche géographique de la vulnérabilité des anthroposystèmes sahéliens. Thèse de Géographie Université Paris Sorbonne cité Paris 13 Labo. PLEIADE EA 7338 FAYE A., 2011. Revue des politiques d’élevage en rapport avec la gestion durable du bétail ruminant endémique (Rapport de consultance), Nairobi, ILRI, 64 p. ",
+          "author": "FALL A",
+          "year": 2014,
+          "title": "Le Ferlo sénégalais : Approche géographique de la vulnérabilité des anthroposystèmes sahéliens",
+          "page": 11
+        },
+        {
+          "raw": "GOERG O., 2006. Domination coloniale, construction de « la ville » en Afrique et dénomination, Afrique & histoire, 1 (5) : 15-45. GOURA SOULE B., 2008. Agriculture : quelle vision pour quelle politique ?, Grain de sel, -42 : 9-10. Gouvernement du Sénégal. 2004. Loi d'orientation Sylvopastorale. HRABANSKI M., 2011. Souveraineté alimentaire. Revue Tiers Monde 3 (207) : 151-168 LESOURD M., LOMBARD J.",
+          "author": "GOERG O",
+          "year": 2006,
+          "title": "Domination coloniale, construction de « la ville » en Afrique et dénomination, Afrique & histoire, 1 (5) : 15-45",
+          "page": 11
+        },
+        {
+          "raw": "Autrepart, N°47 SAKHO-JIMBIRA M. S., 2009. L'autonomie alimentaire par la diversification des activités : le cas des ménages agricoles du bassin arachidier au Sénégal. Thèse de doctorat en Économie du développement agricole, agro- alimentaire et rural, Université de Montpellier 1, 241 p. SANTOIRE C., 1983. Raison pastorale et développement: Les sociétés Peuls face aux aménagements. Dakar, ORSTOM (",
+          "author": "SAKHO-JIMBIRA M. S",
+          "year": 2009,
+          "title": "L'autonomie alimentaire par la diversification des activités : le cas des ménages agricoles du bassin arachidier au Sénégal",
+          "page": 11
+        }
+      ],
+      "enrichment": {
+        "summary": "Cet article de géographie historique analyse les transformations de l'occupation et de l'utilisation de l'espace au Sénégal sous l'effet des politiques coloniales et post-coloniales. L'auteur montre comment l'imposition d'une économie arachidière de rente (introduite au XIXe siècle) a restructuré profondément l'espace rural sénégalais et les rapports sociaux pré-coloniaux. La mobilisation des meilleures terres pour l'arachide a entraîné des défrichements massifs, notamment dans le Saloum (futur cœur du bassin arachidier), tandis que le Ferlo a été marginalisé et préservé comme zone pastorale. L'introduction d'une économie monétaire a désagrégé le tissu social pré-colonial fondé sur l'échange et la réciprocité (troc de céréales, bétail, outils), remplaçant les hiérarchies sociales par des hiérarchies économiques. Les Peuls, group pastoral dominant du Ferlo, ont dû s'adapter en maintenant transhumance et petite agriculture vivrière pour l'autosubsistance. Les forages pastoraux installés dans les années 1950 visaient officiellement à aider l'élevage, mais aussi et surtout à sédentariser et contrôler politiquement ces populations. L'auteur souligne le rôle des Mourides, confrérie religieuse musulmane, dans la colonisation des terres arachidières via le travail gratuit des adeptes. Le texte fournit une généalogie critique des régimes fonciers coloniaux en Afrique de l'Ouest, montrant comment l'enclosure capitaliste s'est imposée au dépens des formes pré-coloniales d'accès communautaire et de partage des ressources.",
+        "citations": [
+          {
+            "page": 2,
+            "quote": "monoculture arachidière de rente, partout où elle est possible, au détriment des cultures vivrières qui permettent aux masses paysannes de subvenir à leurs besoins alimentaires",
+            "why_relevant": "Opposition centrale entre agriculture de rente capitaliste et cultures vivrières, enjeu de souveraineté alimentaire paysanne",
+            "verified": true,
+            "page_physical": 2
+          },
+          {
+            "page": 3,
+            "quote": "avec l'objectif de sédentariser – et de contrôler politiquement - les sociétés Peules autour de ces aménagements hydrauliques",
+            "why_relevant": "Révèle le rôle des forages comme outils de contrôle territorial et politique, instrumentalisation du développement hydraulique",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 3,
+            "quote": "La politique coloniale avait réussi à mobiliser les meilleures terres pour des cultures de rente et d'exportation.",
+            "why_relevant": "Accaparement colonial explicite des ressources foncières pour l'extraction économique",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 4,
+            "quote": "la mise en place de cette économie de rente a contribué à désagréger le tissu social pré-colonial avec une nouvelle division du travail induite par l'introduction d'une économie monétaire",
+            "why_relevant": "Critique de la transformation des rapports sociaux et fonciers par la monétarisation capitaliste",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "La valeur du « travail » avait une forte symbolique sociale dans la mesure où elle permettait de relier les différents groupes sociaux [...] par le biais d'un échange (en l'occurrence le troc) en cas de besoin alimentaire (céréales, bétails)",
+            "why_relevant": "Description détaillée des économies pré-coloniales de réciprocité, d'échange et d'accès commun aux ressources",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 5,
+            "quote": "Cette confrérie religieuse musulmane [...] est très active dans l'exploitation agricole de la terre assurée gratuitement par les adeptes ou talibés en quête du salut divin.",
+            "why_relevant": "Forme collective de travail agricole motivée par l'économie morale religieuse, non marchande",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 3,
+            "quote": "le développement d'une petite agriculture vivrière en hivernage permet de subvenir aux besoins alimentaires",
+            "why_relevant": "Persistance de pratiques d'agriculture vivrière et d'autosuffisance dans le contexte pastoral",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 5,
+            "quote": "le Ferlo, entité régionale qui émerge donc par défaut, a été « épargné » dans la mesure où son environnement a été jugé pauvre, peu fertile",
+            "why_relevant": "Marginalisation paradoxale qui a préservé les formes pastorales et vivrières en les excluant de l'intensification capitaliste",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 5,
+            "quote": "Le groupe social wolof [...] s'est rapidement approprié cette spéculation arachidière. Le rapport qu'il avait avec l'espace et à la terre a ainsi beaucoup évolué",
+            "why_relevant": "Transformation différenciée des rapports à la terre selon les groupes sociaux face à la nouvelle économie extractiviste",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 4,
+            "quote": "L'urbanisation s'est orientée vers le littoral au détriment de l'intérieur et a surtout été facilitée par la mise en place [...] de grandes voies et axes de communication",
+            "why_relevant": "Restructuration coloniale de l'espace créant une hiérarchie entre côte exportatrice et intérieur marginalisé",
+            "verified": true,
+            "page_physical": 4
+          }
+        ],
+        "matched_keywords": [
+          "agriculture vivrière",
+          "cultures vivrières",
+          "monoculture arachidière de rente",
+          "accaparement des terres",
+          "défrichements massifs",
+          "élevage transhumant",
+          "transhumance",
+          "petite agriculture",
+          "paysannerie",
+          "paysannes (masses paysannes)",
+          "travail de la terre",
+          "confrérie religieuse",
+          "travail gratuit collectif",
+          "économie monétaire",
+          "rapports sociaux pré-coloniaux",
+          "troc",
+          "échange",
+          "besoins alimentaires",
+          "occupation de l'espace",
+          "utilisation de l'espace",
+          "control territorial",
+          "enclosure (implicite)"
+        ],
+        "relevance_score": 6,
+        "relevance_notes": "Le texte est historiquement riche pour comprendre les généalogies coloniales de l'accaparement foncier en Afrique de l'Ouest et les formes pré-coloniales d'accès communautaire à la terre. Il offre une critique implicite du régime foncier capitaliste hérité de la colonisation. Cependant, il n'examine pas directement les luttes foncières contemporaines, les communs comme modèle alternatif institutionnalisé, les réformes agraires, ou les mouvements de restitution/land back, ce qui limite sa pertinence pour l'action militante actuelle.",
+        "en_clair": "Ce texte explique comment la colonisation a imposé la propriété privée capitaliste au Sénégal, remplaçant le partage et l'échange pré-coloniaux par l'argent et l'accaparement des terres pour l'export. À quoi ça sert ? À comprendre que la propriété privée marchande n'est pas naturelle en Afrique — c'est une imposition coloniale, et avant ça les gens vivaient et partageaient la terre autrement.",
+        "acteurs": [
+          "Cheikh Ahmadou Bamba (fondateur de la confrérie Mouride)",
+          "Peuls (groupe pastoraux dominant du Ferlo)",
+          "Wolofs (groupe de la région du Cayor)",
+          "Mourides (confrérie religieuse musulmane)"
+        ],
+        "controverse": "Le texte soulève une tension implicite : la marginalisation politique du Ferlo par l'État colonial et post-colonial a paradoxalement *préservé* l'élevage transhumant et l'agriculture vivrière en l'excluant de l'intensification capitaliste. Cela pose la question : l'exclusion des logiques de rente peut-elle protéger les pratiques paysannes, ou demeure-t-elle une forme d'oppression avec des conséquences socio-économiques négatives ?",
+        "angle_journalistique": "Enquête : Comment les forages coloniaux des années 1950 au Sénégal ont-ils transformé les rapports à la terre des bergers peuls, et quels conflits fonciers contemporains en héritent ?",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "74ef8c2ff4"
+      }
+    },
+    {
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-04226952/document",
+      "filename": "hal_dumas-04226952v1.pdf",
+      "format": "pdf",
+      "source": "HAL — paysannerie / agriculture vivrière",
+      "score": 6,
+      "raison": "Titre cite 'agriculture vivrière' ; étude d'une transition vers cultures d'exportation et filière biologique, non sur propriété, communs fonciers ou mouvements paysans",
+      "downloaded": true,
+      "saved_as": "docs/010443f9_hal_dumas-04226952v1.pdf",
+      "link_text": "D‘une agriculture vivrière aux cultures d’exportation : quel avenir pour la filière rizicole biologique de Rik Rey ?",
+      "context_seen": "Alexia Dayet — Localisée à Preah Vihear dans les hautes terres cambodgiennes, la commune de Rik Rey est partagée entre casiers rizicoles dans les bas-fonds, et cultures de hautes terres sur les pentes. D’une agriculture vivrière, basée sur la riziculture inondée de bas-fond, les exploitations agricoles se progressivement diversifiées vers des cultures de hautes terres, à savoir le manioc et l’anac",
+      "bib": {
+        "doc_date": "2026-12-05",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": "dumas-04226952v1"
+      },
+      "download_status": "ok",
+      "content_hash": "cb278651e1193233f5b50bac58e4170408cbf3df377b141f72360d9424bfb1c3",
+      "meta": {
+        "page_count": 113,
+        "pdf_title": "D‘une agriculture vivrière aux cultures d'exportation: quel avenir pour la filière rizicole biologique de Rik Rey?",
+        "pdf_author": "Alexia Dayet",
+        "pdf_creator": "HAL"
+      },
+      "cover": "covers/010443f9.jpg",
+      "references": [
+        {
+          "raw": "Jacqmin, C., 2004. Pression foncière et différenciation sociale - District de Chamkar Leu et de",
+          "author": null,
+          "year": 2004,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Kong, R., 2019. Landscapes and livelihoods changes in the north-western uplands of Cambodia : opportunities for building resilient farming systems (Thèse de doctorat : Ecologie fonctionnelle et sciences agronomiques). Montpellier SupAgro, Montpellier",
+          "author": null,
+          "year": 2019,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Kong, R., Diepart, J.-C., Castella, J.-C., Lestrelin, G., Tivet, F., Belmain, E., Bégué, A., 2019. Understanding the drivers of deforestation and agricultural transformations in the Northwestern",
+          "author": null,
+          "year": 2019,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "84–98. https://doi.org/10.1016/j.apgeog.2018.12.006",
+          "author": null,
+          "year": 2018,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Landais, E., 1992. Principes de modélisation des systèmes d’élevage. Approches graphiques. Cah. Rech.-Dév. 32, 82",
+          "author": null,
+          "year": 1992,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Luco, F., 2008. Manger le territoire : pratiques actuelles et anciennes d’accès à la terre au Cambodge, in: Le Cambodge Contemporain, Monographies nationales. Paris : Bangkok, p. 526",
+          "author": null,
+          "year": 2008,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Mazoyer, M., Roudart, L., 1997. Pourquoi une théorie des systèmes agraires ? Cah. Agric. 6, 591– 595",
+          "author": null,
+          "year": 1997,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Mellac, M., 2018. La mondialisation foncière au Vietnam et au Cambodge. Une entrée par le droit dans la production de l’espace mondialisé. Rev. Géographique Est 58. https://doi.org/10.4000/rge.8018",
+          "author": null,
+          "year": 2018,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Mellac, M., Castellanet, C., 2015. Histoires divergentes d’une convergence sous tension. Les réformes foncières vers la propriété privée dans quatre pays du Mekong (Birmanie",
+          "author": null,
+          "year": 2015,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Phann, D., Phay, S., Tong, K., Pon, D., 2015. Landlessness and Child Labour in Cambodia",
+          "author": null,
+          "year": 2015,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Pillot, D., 2008. Jardins et rizières du Cambodge : les enjeux du développement agricole, Economie et Développement. Karthala",
+          "author": null,
+          "year": 2008,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Reboul, C., 1976. Mode de production et systèmes de culture et d’élevage. Économie Rurale 112, 55–65. https://doi.org/10.3406/ecoru.1976.2413",
+          "author": null,
+          "year": 1976,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Sebillotte, M., 1982. Les systèmes de culture. Réflexions sur l’intérêt et l’emploi de cette notion à partir de l’expérience acquise de grande culture. Presented at the Séminaire INRA, Département d’Agronomie, Vichy, pp. 63–79",
+          "author": null,
+          "year": 1982,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Sibelet, N., Mutel, M., Arragon, P., Luye, M., 2013. Méthodes de l’enquête qualitative appliquée à la gestion des ressources naturelles. Cours en ligne - Glossaire",
+          "author": null,
+          "year": 2013,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Van Acker, F., 1999. Hitting a stone with an egg? Cambodia’s rural economy and land tenure in transition Cas discussion paper. D’une agriculture vivrière aux cultures d’exportation : quel avenir pour la filière rizicole biologique de la commune de Rik Rey ? || 91",
+          "author": null,
+          "year": 1999,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Annexe I Typologie des ménages proposée dans l’étude de Filloux, 2020......................................................II",
+          "author": "Filloux",
+          "year": 2020,
+          "title": "II",
+          "page": 96
+        },
+        {
+          "raw": "Annexe I Typologie des ménages proposée dans l’étude de Filloux, 2020",
+          "author": "Filloux",
+          "year": 2020,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Annexe I Typologie des ménages proposée dans l’étude de Filloux, 2020 II || Mémoire de fin d’études – Alexia Dayet – Ingénieur SAADS, option RESAD - L’Institut Agro | Montpellier SupAgro",
+          "author": "Filloux",
+          "year": 2020,
+          "title": "II || Mémoire de fin d’études – Alexia Dayet – Ingénieur SAADS, option RESAD - L’Institut Agro | Montpellier SupAgro",
+          "page": 96
+        },
+        {
+          "raw": "Annexe I Typologie des ménages proposée dans l’étude de Filloux, 2020 D’une agriculture vivrière aux cultures d’exportation : quel avenir pour la filière rizicole biologique de la commune de Rik Rey ? || III",
+          "author": "Filloux",
+          "year": 2020,
+          "title": "D’une agriculture vivrière aux cultures d’exportation : quel avenir pour la filière rizicole biologique de la commune de Rik Rey ? || III",
+          "page": 96
+        },
+        {
+          "raw": "Resources Management (DALRM, GDA) and CIRAD. This study aimed to understand the determinants of the farmers to engage into a certified value chain. More broadly, this study is part of a work about rewarding farmers for agroecological practices.  Village name:  Farmer’s name (gender):  Phone numbe",
+          "author": null,
+          "year": 2020,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Annexe V Détail des itinéraires techniques pour chaque système de culture X || Mémoire de fin d’études – Alexia Dayet – 2021 - Ingénieur SAADS, option RESAD - L’Institut Agro | Montpellier SupAgro",
+          "author": null,
+          "year": 2021,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Annexe VI Schémas démographiques – systèmes d’élevage XII || Mémoire de fin d’études – Alexia Dayet – 2021 - Ingénieur SAADS, option RESAD - L’Institut Agro | Montpellier SupAgro LS1: Small cattle INPUTS TOTAL NUMBER OF ANIMALS 8,4 OUTPUTS No inputs needed price per unit ($) quantity Total ($) Repro",
+          "author": null,
+          "year": 2021,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Total Hours/year 1825 MD/year 228",
+          "author": null,
+          "year": 1825,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Annexe VI Schémas démographiques – systèmes d’élevage XIV || Mémoire de fin d’études – Alexia Dayet – 2021 - Ingénieur SAADS, option RESAD - L’Institut Agro | Montpellier SupAgro LS4: Breeder-fattened pigs INPUTS TOTAL NUMBER OF ANIMALS 1,0 OUTPUTS price price per unit ($) nb head total ($)",
+          "author": null,
+          "year": 2021,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Total Hours/year 1825 MD/year 228",
+          "author": null,
+          "year": 1825,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "Total Hours/year 1825 MD/year 228",
+          "author": null,
+          "year": 1825,
+          "title": null,
+          "page": 96
+        },
+        {
+          "raw": "RÉSUMÉ Localisée à Preah Vihear dans les hautes terres cambodgiennes, la commune de Rik Rey est partagée entre casiers rizicoles dans les bas-fonds, et cultures de hautes terres sur les pentes. D’une agriculture vivrière, basée sur la riziculture inondée de bas-fond, les exploitations agricoles se progressivement diversifiées vers des cultures de hautes terres, à savoir le manioc et l’anacardier. ",
+          "author": "Alexia",
+          "year": 2021,
+          "title": "D‘une agriculture vivrière aux cultures d’exportation : quel avenir pour la filière rizicole biologique de Rik Rey ?, Mémoire de fin d’études, diplôme d’Ingénieur Systèmes Agricoles et",
+          "page": 96
+        }
+      ],
+      "enrichment": {
+        "summary": "Ce mémoire d'ingénierie agronomique analyse la transition agricole dans la commune cambodgienne de Rik Rey, où les exploitations familiales diversifient progressivement leurs productions de base (riz biologique inondé) vers des cultures de hautes terres commerciales (manioc, anacardier). Depuis 2012, le riz est certifié biologique et cultivé sans intrants chimiques — historiquement une pratique de subsistance. L'autrice évalue l'intérêt des agriculteurs pour cette filière en comparant les résultats technico-économiques entre le riz biologique et les autres systèmes. Les résultats révèlent un attrait croissant pour les cultures d'exportation, adoptées graduellement dans tous les systèmes de production, car elles offrent une productivité du travail et par hectare bien supérieures au riz biologique. Paradoxalement, ces cultures reposent sur l'usage d'engrais et d'herbicides, réduisant leur dimension agroécologique. La tension centrale du mémoire porte sur le maintien des pratiques agricoles vivrieres : les exploitations fondées uniquement sur la riziculture biologique génèrent un revenu par actif familial très faible, tandis que la diversification permet aux paysans de quasi doubler leur revenu agricole. Face au manque de rentabilité du riz repiqué (très chronophage), les paysans l'abandonnent au profit du riz semé directement, nécessitant des herbicides. D'autres systèmes de type patronal, basés uniquement sur l'anacardier et le manioc, cohabitent dans la zone. L'étude conclut que seul le riz peut être cultivé dans les bas-fonds, rendant la question davantage celle du maintien des pratiques biologiques que de leur expansion. Les perspectives d'évolution de la zone soulèvent des enjeux de durabilité entre vivrierisme agroécologique et logiques commerciales de productivité.",
+        "citations": [
+          {
+            "page": 6,
+            "quote": "D'une agriculture vivrière, basée sur la riziculture inondée de bas-fond, les exploitations agricoles se sont progressivement diversifiées vers des cultures de hautes terres, en l'occurrence le manioc et l'anacardier.",
+            "why_relevant": "Description du basculement central : transition d'une agriculture de subsistance vers les cultures d'exportation, cœur de la thématique vivrierisme.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "Historiquement repiqué et cultivé sans intrant, le riz fait l'objet d'une certification biologique depuis 2012.",
+            "why_relevant": "Le riz biologique comme pratique historique vivriière devenue certifiée — ancrage agroécologique.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "Ces cultures sont loin d'être agroécologiques, car reposant sur l'usage d'engrais et herbicides, mais leurs productivités du travail et à l'hectare sont bien supérieures au riz biologique.",
+            "why_relevant": "Contradiction centrale : productivité vs agroécologie — illustre la pression économique qui pousse à l'intensification.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "Les systèmes de production reposant uniquement sur la riziculture biologique génèrent un revenu par actif familial très faible.",
+            "why_relevant": "Économie du vivrierisme : revenus insuffisants qui forcent la diversification — enjeu matériel réel des paysans.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "En se diversifiant, les agriculteurs peuvent quasiment doubler leur revenu agricole.",
+            "why_relevant": "Incitation économique à abandonner la subsistance biologique — logique marchande dominante.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "Pour diminuer le temps de travail associé au repiquage, les paysans abandonnent le riz repiqué au profit d'un riz semé directement, qui nécessite l'utilisation d'herbicides.",
+            "why_relevant": "Mécanisme concret de transition vers l'intensification chimique : réduction de la charge de travail motive l'adoption d'herbicides.",
+            "verified": true,
+            "page_physical": 6
+          }
+        ],
+        "matched_keywords": [
+          "agriculture vivrière",
+          "vivrier",
+          "subsistence farming",
+          "agroécologie",
+          "paysans",
+          "systèmes de production agricole",
+          "riz",
+          "diversification agricole"
+        ],
+        "relevance_score": 4,
+        "relevance_notes": "Le titre promet une analyse de la tension vivrierisme/exportation, mais le contenu est essentiellement une étude technico-économique agronomique. Aucune mobilisation collective, aucun enjeu de propriété foncière, d'accès à la terre, de réforme agraire ou de droit coutumier. L'agroécologie est abordée sous angle technique, pas politique. Concepts related uniquement (agriculture vivrière, agroécologie), mais sans ancrage dans la thématique foncière, paysanne ou de libération des terres.",
+        "en_clair": "Ce mémoire montre comment des paysans cambodgiens, même avec du riz biologique certifié, sont poussés par l'économie à cultiver d'autres produits beaucoup plus polluants mais plus rentables — parce que vivre du riz bio seul ne rapporte pas assez. C'est un exemple concret du piège : la certification bio n'aide pas les paysans à rester en subsistance, elle les acclère vers l'agriculture chimique commerciale.",
+        "acteurs": [
+          "Alexia Dayet",
+          "Sébastien Bainville",
+          "Julien Demenois",
+          "Olivier Ducourtieux",
+          "Marie-Jeanne Valony",
+          "Florent Tivet",
+          "Rada Kong",
+          "Jean-Christophe Diépart",
+          "Kunthel",
+          "Meng",
+          "Sreymom Sieng",
+          "Rama Sry",
+          "Vira Leng"
+        ],
+        "controverse": "Tension entre le maintien d'une agriculture vivrière agroécologiquement durable (riz biologique sans intrants) et la pression économique qui pousse les paysans à diversifier vers des cultures d'exportation intensives en chimie, offrant bien meilleure productivité et revenu — révélant l'insuffisance économique du modèle de subsistance écologique face à la logique marchande.",
+        "angle_journalistique": "Enquête : comment les certifications biologiques et les projets d'agriculture durable, même réussis techniquement, restent inaccessibles économiquement aux paysans, qui les abandonnent pour des cultures polluantes plus rentables — le paradoxe de l'agroécologie sans souveraineté alimentaire.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "d48904b877"
+      }
+    }
+  ],
+  "interrupted": null,
+  "claude_session_limit_hit": false
+}
