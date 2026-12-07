@@ -121,15 +121,15 @@ project_keywords:
 - Ernährungssouveränität
 - Agrarökologie
 - bäuerliche Landwirtschaft
-exported_at: '2026-12-06T01:37:03.903648+00:00'
+exported_at: '2026-12-07T12:57:14.383566+00:00'
 sources:
 - url: https://infokiosques.net/
   label: Infokiosques.net — nouveautés
   type: html
-  fertility: 1.54
-  runs: 28
+  fertility: 1.48
+  runs: 29
   docs_dl: 43
-  docs_seen: 665
+  docs_seen: 671
 - url: https://infokiosques.net/paysannerie_ruralite
   label: Infokiosques.net — Paysannerie & ruralité
   type: html
@@ -273,17 +273,17 @@ sources:
 - url: https://api.archives-ouvertes.fr/search/?q=communs+fonciers&fl=title_s,uri_s,fileMain_s,language_s,authFullName_s,abstract_s&wt=json&rows=50
   label: HAL — communs fonciers
   type: hal
-  fertility: 16.0
-  runs: 4
-  docs_dl: 64
-  docs_seen: 79
+  fertility: 13.0
+  runs: 5
+  docs_dl: 65
+  docs_seen: 80
 - url: https://api.archives-ouvertes.fr/search/?q=paysannerie+OR+%22agriculture+vivri%C3%A8re%22&fl=title_s,uri_s,fileMain_s,language_s,authFullName_s,abstract_s&wt=json&rows=50
   label: HAL — paysannerie / agriculture vivrière
   type: hal
-  fertility: 11.5
-  runs: 4
-  docs_dl: 46
-  docs_seen: 103
+  fertility: 9.8
+  runs: 5
+  docs_dl: 49
+  docs_seen: 106
 - url: https://api.archives-ouvertes.fr/search/?q=%22propri%C3%A9t%C3%A9+d%27usage%22+OR+%22fonds+de+dotation%22&fl=title_s,uri_s,fileMain_s,language_s,authFullName_s,abstract_s&wt=json&rows=50
   label: HAL — propriété d'usage / fonds de dotation
   type: hal
