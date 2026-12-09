@@ -324,8 +324,8 @@
     "Reporterre — RSS principal": {
       "url": "https://reporterre.net/spip.php?page=backend",
       "domain": "reporterre.net",
-      "last_fetch": "2026-12-07T12:42:56Z",
-      "last_fetch_attempts": 55,
+      "last_fetch": "2026-12-09T15:58:06Z",
+      "last_fetch_attempts": 56,
       "last_doc_count": 30,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
@@ -341,8 +341,8 @@
     "Lundi.am — RSS principal": {
       "url": "https://lundi.am/spip.php?page=backend",
       "domain": "lundi.am",
-      "last_fetch": "2026-12-07T12:43:25Z",
-      "last_fetch_attempts": 55,
+      "last_fetch": "2026-12-09T15:58:40Z",
+      "last_fetch_attempts": 56,
       "last_doc_count": 10,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
@@ -1694,7 +1694,7 @@
       "robots_txt_cached_at": "2026-11-13T10:35:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-07T12:45:00Z",
+      "robots_unavailable_at": "2026-12-09T15:58:40Z",
       "robots_unavailable_reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>"
     },
     "www.sinpermiso.info": {
@@ -1851,7 +1851,7 @@
       "robots_txt_cached_at": "2026-11-13T10:35:59Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-07T12:45:07Z",
+      "robots_unavailable_at": "2026-12-09T15:58:41Z",
       "robots_unavailable_reason": "HTTP 502"
     },
     "www.kpa.or.id": {
