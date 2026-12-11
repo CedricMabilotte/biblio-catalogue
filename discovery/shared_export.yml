@@ -121,15 +121,15 @@ project_keywords:
 - Ernährungssouveränität
 - Agrarökologie
 - bäuerliche Landwirtschaft
-exported_at: '2026-12-09T16:11:15.729472+00:00'
+exported_at: '2026-12-11T19:16:23.342356+00:00'
 sources:
 - url: https://infokiosques.net/
   label: Infokiosques.net — nouveautés
   type: html
-  fertility: 1.48
-  runs: 29
+  fertility: 1.43
+  runs: 30
   docs_dl: 43
-  docs_seen: 671
+  docs_seen: 675
 - url: https://infokiosques.net/paysannerie_ruralite
   label: Infokiosques.net — Paysannerie & ruralité
   type: html

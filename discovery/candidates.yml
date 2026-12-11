@@ -1,5 +1,5 @@
-last_updated: '2026-12-09T16:02:01'
-total_candidates: 8764
+last_updated: '2026-12-11T19:07:11'
+total_candidates: 8787
 candidates:
 - url: https://shs.cairn.info
   type: footnote
@@ -3957,6 +3957,21 @@ candidates:
     html_url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F1219659CB59B9C144F1445D4A03CB90/9781009521543c1_1-24.pdf/land-back.pdf
     source: unpaywall
   ingest_status: already_in_catalog
+- url: https://stopmicro38.noblogs.org/files/2026/08/souverainete_numerique_V8.pdf
+  type: external_link
+  domain: stopmicro38.noblogs.org
+  first_seen: '2026-09-15'
+  last_seen: '2026-12-11'
+  seen_count: 29
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: · sur le site web
+    page: null
+  - doc_id: Infokiosques.net — Écologie radicale
+    context: · sur le site web
+    page: null
 - url: http://www.landcoalition.org/en/
   type: footnote
   domain: www.landcoalition.org
@@ -3995,21 +4010,6 @@ candidates:
     page: null
   - doc_id: Nyéléni — documents finaux
     context: En savoir plus sur ces finalités
-    page: null
-- url: https://stopmicro38.noblogs.org/files/2026/08/souverainete_numerique_V8.pdf
-  type: external_link
-  domain: stopmicro38.noblogs.org
-  first_seen: '2026-09-15'
-  last_seen: '2026-12-07'
-  seen_count: 28
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: · sur le site web
-    page: null
-  - doc_id: Infokiosques.net — Écologie radicale
-    context: · sur le site web
     page: null
 - url: http://bit
   type: footnote
@@ -4754,6 +4754,33 @@ candidates:
     hashtag: agroecologie
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://desracinees.wordpress.com/2019/03/06/notre-nouveau-fanzine-hbiba-hloua-est-en-ligne/
+  type: external_link
+  domain: desracinees.wordpress.com
+  first_seen: '2026-09-23'
+  last_seen: '2026-12-11'
+  seen_count: 21
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: · sur le site web
+    page: null
+- url: https://emmaclit.com/2025/06/28/al-shifa-un-hopital-a-gaza/
+  type: external_link
+  domain: emmaclit.com
+  first_seen: '2026-10-09'
+  last_seen: '2026-12-11'
+  seen_count: 21
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: · sur le site web
+    page: null
+  - doc_id: Infokiosques.net — Anticolonialismes
+    context: · sur le site web
+    page: null
 - url: http://contreinfo7.internetdown.org/spip.php?article143
   type: external_link
   domain: contreinfo7.internetdown.org
@@ -5054,18 +5081,6 @@ candidates:
     hashtag: agroecologie
     instance: mamot.fr
   suggested_action: follow_one_time
-- url: https://desracinees.wordpress.com/2019/03/06/notre-nouveau-fanzine-hbiba-hloua-est-en-ligne/
-  type: external_link
-  domain: desracinees.wordpress.com
-  first_seen: '2026-09-23'
-  last_seen: '2026-12-07'
-  seen_count: 20
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: · sur le site web
-    page: null
 - url: https://doi.org/10.1080/03066150.2017.1312355
   type: footnote
   domain: doi.org
@@ -5125,21 +5140,6 @@ candidates:
     html_url: https://www.tandfonline.com/doi/pdf/10.1080/09640568.2019.1595546?needAccess=true
     source: unpaywall
   ingest_status: already_in_catalog
-- url: https://emmaclit.com/2025/06/28/al-shifa-un-hopital-a-gaza/
-  type: external_link
-  domain: emmaclit.com
-  first_seen: '2026-10-09'
-  last_seen: '2026-12-07'
-  seen_count: 20
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: · sur le site web
-    page: null
-  - doc_id: Infokiosques.net — Anticolonialismes
-    context: · sur le site web
-    page: null
 - url: https://foodfirst.org/press-releases/un-masking-climate-smart-agriculture/
   type: footnote
   domain: foodfirst.org
@@ -5605,6 +5605,21 @@ candidates:
   - doc_id: CLACSO — búsqueda tierra y communs
     context: 'Talleres de la Conferencia #CLACSO2025'
     page: null
+- url: https://ifirelles.wordpress.com
+  type: external_link
+  domain: ifirelles.wordpress.com
+  first_seen: '2026-10-17'
+  last_seen: '2026-12-11'
+  seen_count: 19
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: notre site internet
+    page: null
+  - doc_id: Infokiosques.net — Anticolonialismes
+    context: · sur le site web
+    page: null
 - url: https://libreria.clacso.org/
   type: external_link
   domain: libreria.clacso.org
@@ -5871,21 +5886,6 @@ candidates:
     page: null
   - doc_id: FIAN International — publications
     context: Anubis
-    page: null
-- url: https://ifirelles.wordpress.com
-  type: external_link
-  domain: ifirelles.wordpress.com
-  first_seen: '2026-10-17'
-  last_seen: '2026-12-07'
-  seen_count: 18
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: notre site internet
-    page: null
-  - doc_id: Infokiosques.net — Anticolonialismes
-    context: · sur le site web
     page: null
 - url: https://infokiosques.net/spip.php?article1037
   type: footnote
@@ -10407,6 +10407,30 @@ candidates:
     year: 2024
     doi: 10.1590/1984-0411.94690
   suggested_action: follow_one_time
+- url: https://doi.org/10.26890/amur.0ocj0jxduc
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 11
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.26890/amur.0ocj0jxduc
+  found_from:
+  - doc_id: 8689e793
+    context: JUNE (2016)
+    page: 297
+- url: https://doi.org/10.5406/illinois/9780252036453.003.0007
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 11
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.5406/illinois/9780252036453.003.0007
+  found_from:
+  - doc_id: 250ad5aa
+    context: Press (2010)
+    page: 4
 - url: https://hdl.handle.net/11475/23154
   type: openalex
   found_from:
@@ -11585,6 +11609,34 @@ candidates:
     hashtag: paysannerie
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://doi.org/10.1057/978-1-137-59792-2
+  type: footnote
+  domain: doi.org
+  first_seen: '2026-10-07'
+  last_seen: '2026-12-11'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: 17491f6d
+    context: 'Africa. London: Palgrave Macmillan. https://doi.org/10.1057/978-1-137-59792-2.'
+    page: 48
+  promoted_pdf_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
+  promoted_at: '2026-12-06T01:28:12'
+  promoted_metadata:
+    doi: 10.1057/978-1-137-59792-2
+    title: Housing Market Dynamics in Africa
+    journal: Palgrave Macmillan UK eBooks
+    published_date: '2018-01-01'
+    genre: book
+    html_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
+    source: unpaywall
+  ingest_score: 0
+  ingest_raison: erreur scoring
+  ingest_doc_type: autre
+  ingest_prompt_version: 35499e2322
+  ingest_at: '2026-12-07'
+  ingest_status: rejected
 - url: https://doi.org/10.1080/03056247708703339
   type: openalex
   found_from:
@@ -11825,18 +11877,6 @@ candidates:
     year: 2026
     doi: 10.25316/ir-20546
   suggested_action: follow_one_time
-- url: https://doi.org/10.26890/amur.0ocj0jxduc
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 10
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.26890/amur.0ocj0jxduc
-  found_from:
-  - doc_id: 8689e793
-    context: JUNE (2016)
-    page: 297
 - url: https://doi.org/10.4000/netcom.2657
   type: openalex
   found_from:
@@ -13851,34 +13891,6 @@ candidates:
   - doc_id: 85a0da6c_hal_dumas-03864984v1
     context: https://clip.ouvaton.org/quest-ce-que-le-clip/, consulté le 12 mai 2022.
     page: 129
-- url: https://doi.org/10.1057/978-1-137-59792-2
-  type: footnote
-  domain: doi.org
-  first_seen: '2026-10-07'
-  last_seen: '2026-12-09'
-  seen_count: 9
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: 17491f6d
-    context: 'Africa. London: Palgrave Macmillan. https://doi.org/10.1057/978-1-137-59792-2.'
-    page: 48
-  promoted_pdf_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
-  promoted_at: '2026-12-06T01:28:12'
-  promoted_metadata:
-    doi: 10.1057/978-1-137-59792-2
-    title: Housing Market Dynamics in Africa
-    journal: Palgrave Macmillan UK eBooks
-    published_date: '2018-01-01'
-    genre: book
-    html_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
-    source: unpaywall
-  ingest_score: 0
-  ingest_raison: erreur scoring
-  ingest_doc_type: autre
-  ingest_prompt_version: 35499e2322
-  ingest_at: '2026-12-07'
-  ingest_status: rejected
 - url: https://doi.org/10.1080/03056249408704063
   type: openalex
   found_from:
@@ -14038,18 +14050,6 @@ candidates:
     year: 2022
     doi: 10.2139/ssrn.4077127
   suggested_action: follow_one_time
-- url: https://doi.org/10.5406/illinois/9780252036453.003.0007
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 9
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.5406/illinois/9780252036453.003.0007
-  found_from:
-  - doc_id: 250ad5aa
-    context: Press (2010)
-    page: 4
 - url: https://endatiersmonde.org/2026/05/19/a-fass-boye-migration-et-climat-imposent-une-nouvelle-lecture-des-vulnerabilites/
   type: rss
   found_from:
@@ -22455,6 +22455,18 @@ candidates:
     hashtag: souveraineteAlimentaire
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://www.fao.org/voluntary-guidelines-small-scale-fisheries/news/news-detail/fao-and-the-government-of-
+  type: bibliography
+  domain: www.fao.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 7
+  suggested_action: follow_one_time
+  notes: confidence=medium
+  found_from:
+  - doc_id: eb38f50a
+    context: (2024)
+    page: 3
 - url: https://www.lci.fr/societe/zad-notre-dame-des-landes-les-leaders-historiques-
   type: footnote
   domain: www.lci.fr
@@ -23417,6 +23429,18 @@ candidates:
   - doc_id: 9eebbc92_InformedeGestion2009_377
     context: 13 http://www.biblioteca.clacso.edu.ar/staff/grupo
     page: 126
+- url: http://www.ceri-sciences-po.org
+  type: bibliography
+  domain: www.ceri-sciences-po.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=medium
+  found_from:
+  - doc_id: 250ad5aa
+    context: Juin (2001) http://www.ceri-sciences-po.org
+    page: 4
 - url: http://www.crao.net/gpl/
   type: footnote
   domain: www.crao.net
@@ -23474,6 +23498,18 @@ candidates:
   - doc_id: f59d6306
     context: http://www.forumcivique.org/de/artikel/gestern-heute-morgen-wissenschaft-und-
     page: 46
+- url: http://www.grain.org/briefings/?id=213
+  type: bibliography
+  domain: www.grain.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=medium
+  found_from:
+  - doc_id: 250ad5aa
+    context: IFAD (2009) GRAIN
+    page: 4
 - url: http://www.inlibroveritas.net
   type: footnote
   domain: www.inlibroveritas.net
@@ -25090,6 +25126,18 @@ candidates:
   ingest_prompt_version: 35499e2322
   ingest_at: '2026-12-07'
   ingest_status: rejected
+- url: https://doi.org/10.1093/benz/9780199773787.article.b00045326
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00045326
+  found_from:
+  - doc_id: 4f785d36
+    context: Gaudreault L (2014) Curia
+    page: 194
 - url: https://doi.org/10.11588/fr.2009.0.44894
   type: openalex
   found_from:
@@ -25139,6 +25187,18 @@ candidates:
   - doc_id: 65cf1214_art06
     context: of enclosures. Historical Materialism, 12(2), 57-87. doi: 10.1163/1569206041551609
     page: 19
+- url: https://doi.org/10.1163/2210-7975_hrd-9952-0005
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1163/2210-7975_hrd-9952-0005
+  found_from:
+  - doc_id: a3529546
+    context: October (2026) under the chairmanship of Prof
+    page: 9
 - url: https://doi.org/10.17528/cifor/007722
   type: openalex
   found_from:
@@ -25239,6 +25299,18 @@ candidates:
     year: 2016
     doi: 10.18352/ijc.771
   suggested_action: follow_one_time
+- url: https://doi.org/10.18356/9789211064780c007
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.18356/9789211064780c007
+  found_from:
+  - doc_id: e624b425
+    context: July (2004) para 109; Armed Activities on the Territory of the Congo (Democratic Republic of the Congo v
+    page: 96
 - url: https://doi.org/10.19137/qs.v6i0.673
   type: openalex
   found_from:
@@ -25283,6 +25355,18 @@ candidates:
     year: 2002
     doi: 10.19137/qs.v6i0.673
   suggested_action: follow_one_time
+- url: https://doi.org/10.2139/ssrn.7370459
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.2139/ssrn.7370459
+  found_from:
+  - doc_id: a07c11b5
+    context: May (2026) 2026. 5
+    page: 18
 - url: https://doi.org/10.2307/485629
   type: openalex
   found_from:
@@ -25432,6 +25516,19 @@ candidates:
   - doc_id: 46327ff6_hal_dumas-05508898v1
     context: Collectivités Locales, 22(1), 825-836. https://doi.org/10.3406/coloc.2002.1465
     page: 129
+- url: https://doi.org/10.35802/218348
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.35802/218348
+  found_from:
+  - doc_id: 17491f6d
+    context: 'Ellen M (2001) « Institutions and informal settlements: the planning implications of the Community Land Trust
+      experiment in Kenya »'
+    page: 48
 - url: https://doi.org/10.37230/cytet.2026.229.2
   type: semantic_scholar
   found_from:
@@ -25538,6 +25635,30 @@ candidates:
   ingest_prompt_version: 044cf4909d
   ingest_at: '2026-12-05'
   ingest_status: rejected
+- url: https://doi.org/10.3917/gmcc.269.0141a
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.3917/gmcc.269.0141a
+  found_from:
+  - doc_id: 4f785d36
+    context: Fouilleron J (2014) Les travailleurs militaires italiens en France pendant la Grande Guerre. « Héros de la pelle
+      et de la truelle » au servi
+    page: 194
+  promoted_pdf_url: https://shs.cairn.info/article/GMCC_269_0141a/pdf?lang=fr
+  promoted_at: '2026-12-09T16:01:52'
+  promoted_metadata:
+    doi: 10.3917/gmcc.269.0141a
+    title: Hubert Heyriès , Les Travailleurs militaires italiens en France pendant la Grande Guerre. « Héros de la pelle et
+      de la truelle » au service de la victoire , Montpellier, Presses universitaires de la Méditerranée (PULM), 2014.
+    journal: Guerres mondiales et conflits contemporains
+    published_date: '2018-03-27'
+    genre: journal-article
+    html_url: https://shs.cairn.info/article/GMCC_269_0141a/pdf?lang=fr
+    source: unpaywall
 - url: https://doi.org/10.3917/nor.267.0004
   type: footnote
   domain: doi.org
@@ -25586,6 +25707,19 @@ candidates:
   - doc_id: 46327ff6_hal_dumas-05508898v1
     context: https://doi.org/10.4000/books.editionscnrs.56277
     page: 129
+- url: https://doi.org/10.4000/books.igpde.4610
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4000/books.igpde.4610
+  found_from:
+  - doc_id: 0f2af602
+    context: 'Verlag (2001) 369 p., p. 217-246 ; Antoine Follain et Gilbert Larguier, « L’État moderne et l’impôt des campagnes
+      : rapport introducti'
+    page: 22
 - url: https://doi.org/10.4000/economierurale.10702
   type: footnote
   domain: doi.org
@@ -25601,6 +25735,18 @@ candidates:
   - doc_id: 46327ff6_hal_dumas-05508898v1
     context: https://doi.org/10.4000/economierurale.10702
     page: 128
+- url: https://doi.org/10.4000/hms.663
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4000/hms.663
+  found_from:
+  - doc_id: 4f785d36
+    context: Bednarsky S (2013) Faire sa médecine au xviiie siècle
+    page: 194
 - url: https://doi.org/10.4000/netcom.2595
   type: openalex
   found_from:
@@ -25732,6 +25878,28 @@ candidates:
   - doc_id: ea64f00a
     context: https://doi.org/10.4060/cd3785en.
     page: 41
+- url: https://doi.org/10.4267/2042/62183
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4267/2042/62183
+  found_from:
+  - doc_id: 0f2af602
+    context: France (2002) 975 p., pp. 97-136
+    page: 22
+  promoted_pdf_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
+  promoted_at: '2026-12-09T16:02:01'
+  promoted_metadata:
+    doi: 10.4267/2042/62183
+    title: Février 2017
+    journal: La Météorologie
+    published_date: '2017-05-01'
+    genre: journal-article
+    html_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
+    source: unpaywall
 - url: https://doi.org/10.5772/intechopen.1004908
   type: openalex
   found_from:
@@ -26528,6 +26696,20 @@ candidates:
     hashtag: tierraylibertad
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://lundi.am/Affaire-Keziah-Nuissier-Il-n-y-a-pas-de-bon-verdict-a-un-proces-pareil
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: 'Affaire Kéziah Nuissier : « Il n''y a pas de bon verdict à un procès pareil » — Répression du mouvement anti-chlordécone,
+      le colonialisme à la barre - 30 novembre / Avec une grosse photo en haut , 2 , Mouvement'
+    timestamp: '2026-12-01T20:29:58'
+  seen_count: 6
+  domain: lundi.am
+  first_seen: '2026-12-01'
+  last_seen: '2026-12-11'
+  metadata:
+    title: 'Affaire Kéziah Nuissier : « Il n''y a pas de bon verdict à un procès pareil »'
+  suggested_action: follow_one_time
 - url: https://lundi.am/Canicules-et-incendies-apprendre-a-avoir-peur
   type: rss
   found_from:
@@ -26569,6 +26751,34 @@ candidates:
   metadata:
     title: Éditions lundimatin
   suggested_action: follow_one_time
+- url: https://lundi.am/L-archive-contre-l-algorithme
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: L'archive contre l'algorithme — Ce que le Prix Goncourt 2026 et la crise de la presse libre disent du récit contemporain
+      Bhanu Prakash Pathak - 30 novembre / Avec une grosse photo en haut , Cybernétique , 2
+    timestamp: '2026-12-01T20:29:58'
+  seen_count: 6
+  domain: lundi.am
+  first_seen: '2026-12-01'
+  last_seen: '2026-12-11'
+  metadata:
+    title: L'archive contre l'algorithme
+  suggested_action: follow_one_time
+- url: https://lundi.am/Le-broyeur-de-Cannes-dechiqueteuse-et-copragogie
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: David Lisnard, le broyeur de Cannes — Déchiqueteuse et copragogie Alexandre Debbiche - 30 novembre / Positions
+      , 4 , Avec une grosse photo en haut
+    timestamp: '2026-12-01T20:29:58'
+  seen_count: 6
+  domain: lundi.am
+  first_seen: '2026-12-01'
+  last_seen: '2026-12-11'
+  metadata:
+    title: David Lisnard, le broyeur de Cannes
+  suggested_action: follow_one_time
 - url: https://lundi.am/Le-retour-de-l-ecole
   type: rss
   found_from:
@@ -26596,6 +26806,102 @@ candidates:
   last_seen: '2026-08-05'
   metadata:
     title: Libérer Mehdi Blackwind
+  suggested_action: follow_one_time
+- url: https://lundi.am/Naza-non
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Naza, non — « Je ne peux pas regarder, Ça. » - 30 novembre / Terreur , Avec une grosse photo en haut , 2
+    timestamp: '2026-12-01T20:29:58'
+  seen_count: 6
+  domain: lundi.am
+  first_seen: '2026-12-01'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Naza, non
+  suggested_action: follow_one_time
+- url: https://lundi.am/Nos-corps-politiques-ce-que-le-capitalisme-fait-a-notre-sante
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Nos corps politiques, ce que le capitalisme fait à notre santé — d'Amélie Cadier-Loriaud [Note de lecture] -
+      30 novembre / Avec une grosse photo en haut , Note de lecture , 2
+    timestamp: '2026-12-01T20:29:58'
+  seen_count: 6
+  domain: lundi.am
+  first_seen: '2026-12-01'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Nos corps politiques, ce que le capitalisme fait à notre santé
+  suggested_action: follow_one_time
+- url: https://lundi.am/Operation-Tramway-un-film-de-Mehdi-Benallal
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Opération Tramway, un film de Mehdi Benallal — Désarchiver le passé, réactiver le cinéma Entretien - 30 novembre
+      / lundi bon sang de bonsoir cinéma , Littérature , Avec une grosse photo en haut , 2
+    timestamp: '2026-12-01T20:29:58'
+  seen_count: 6
+  domain: lundi.am
+  first_seen: '2026-12-01'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Opération Tramway, un film de Mehdi Benallal
+  suggested_action: follow_one_time
+- url: https://lundi.am/Operation-tramway-de-Mehdi-Benallal
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Opération tramway de Mehdi Benallal — Humble comme bonjour Saad Chakali & Alexia Roux - 30 novembre / Avec une
+      grosse photo en haut , 2 , Histoire
+    timestamp: '2026-12-01T20:29:58'
+  seen_count: 6
+  domain: lundi.am
+  first_seen: '2026-12-01'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Opération tramway de Mehdi Benallal
+  suggested_action: follow_one_time
+- url: https://lundi.am/Retours-de-prison
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Retours de prison — Ritchy Thibault raconte sa détention, la résistance derrière les murs et les nouvelles procédures
+      dirigées contre lui - 30 novembre / Avec une grosse photo en haut , lundisoir , 2
+    timestamp: '2026-12-01T20:29:58'
+  seen_count: 6
+  domain: lundi.am
+  first_seen: '2026-12-01'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Retours de prison
+  suggested_action: follow_one_time
+- url: https://lundi.am/Rima-Hassan-Palestine-errante
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Rima Hassan, Palestine errante — [Note de lecture] - 30 novembre / Avec une grosse photo en haut , 4 , Histoire
+    timestamp: '2026-12-01T20:29:58'
+  seen_count: 6
+  domain: lundi.am
+  first_seen: '2026-12-01'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Rima Hassan, Palestine errante
+  suggested_action: follow_one_time
+- url: https://lundi.am/Universite-une-lettre-de-demission
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: 'Université : une lettre de démission — « Je pars pour sauver ce qui reste » Marwan Moujaes - 30 novembre / Avec
+      une grosse photo en haut , Positions , 4'
+    timestamp: '2026-12-01T20:29:58'
+  seen_count: 6
+  domain: lundi.am
+  first_seen: '2026-12-01'
+  last_seen: '2026-12-11'
+  metadata:
+    title: 'Université : une lettre de démission'
   suggested_action: follow_one_time
 - url: https://mailchi.mp/afsafrica.org/ma-semence-ma-vie-2026-clbrons-notre-hritage-en-cette-journe-internationale-des-semences
   type: mastodon
@@ -27571,6 +27877,18 @@ candidates:
     hashtag: communs
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://pubs.aip.org/aip/acp/article-lookup/doi/10.1063/1.4942988
+  type: bibliography
+  domain: pubs.aip.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=medium; doi=10.1063/1.4942988
+  found_from:
+  - doc_id: a3529546
+    context: February (2019) —to reflect modern processing, interest, and maintenance costs. 
+    page: 9
 - url: https://rbi.org.in/scripts/NotificationUser.aspx?Id=7866
   type: footnote
   domain: rbi.org.in
@@ -29809,18 +30127,6 @@ candidates:
   - doc_id: JSTOR Daily — topic land
     context: Facebook
     page: null
-- url: https://www.fao.org/voluntary-guidelines-small-scale-fisheries/news/news-detail/fao-and-the-government-of-
-  type: bibliography
-  domain: www.fao.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 6
-  suggested_action: follow_one_time
-  notes: confidence=medium
-  found_from:
-  - doc_id: eb38f50a
-    context: (2024)
-    page: 3
 - url: https://www.foodsovereignty.org/fr/la-ciradr20-doit-aller-au-dela-des-solutions-technocratiques-pour-mettre-en-oeuvre-une-veritable-reforme-agraire-integrale-mouvements-sociaux-mondiaux-a-carthagene
   type: mastodon
   found_from:
@@ -31485,6 +31791,18 @@ candidates:
   - doc_id: 2f5fce84
     context: http://1libertaire.free.fr/
     page: 104
+- url: http://academic.oup.com/ahr/article-pdf/112/1/262/90892/112-1-262.pdf
+  type: bibliography
+  domain: academic.oup.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 5
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1086/ahr.112.1.262
+  found_from:
+  - doc_id: 0f2af602
+    context: Augustiniennes (2005) 539 p., ou pour une présentation condensée, « Le roi doit “vivre du sien”
+    page: 22
 - url: http://ageconsearch.umn.edu/record/276807
   type: openalex
   found_from:
@@ -31896,6 +32214,31 @@ candidates:
     year: 2021
     doi: 10.30659/akta.v8i1.14985
   suggested_action: follow_one_time
+- url: http://link.springer.com/content/pdf/10.1007/978-94-011-0277-3_15.pdf
+  type: bibliography
+  domain: link.springer.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 5
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1007/978-94-011-0277-3_15
+  found_from:
+  - doc_id: f069fd66
+    context: GADGIL M (1994) Traditional Ecological Knowledge, Biodiversity, Resilience and
+    page: 53
+- url: http://link.springer.com/content/pdf/10.1007/BF00043521.pdf
+  type: bibliography
+  domain: link.springer.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 5
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1007/bf00043521
+  found_from:
+  - doc_id: eb38f50a
+    context: February (2024) the Ministry of Agriculture, Animal Industry and Fisheries directed the Small Pelagic Fish Species
+      (SPS) Fisheries to ce
+    page: 3
 - url: http://opensourceecology.org/wiki/
   type: footnote
   domain: opensourceecology.org
@@ -32116,18 +32459,6 @@ candidates:
   - doc_id: 2f5fce84
     context: Presses universitaires de France 2004. http://www.cairn.info/revue-ethnologie-
     page: 103
-- url: http://www.ceri-sciences-po.org
-  type: bibliography
-  domain: www.ceri-sciences-po.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: confidence=medium
-  found_from:
-  - doc_id: 250ad5aa
-    context: Juin (2001) http://www.ceri-sciences-po.org
-    page: 4
 - url: http://www.ecologyandsociety.org/vol3/iss2/art5/
   type: footnote
   domain: www.ecologyandsociety.org
@@ -32178,18 +32509,6 @@ candidates:
     year: 2013
     doi: 10.5947/jeod.2013.002
   suggested_action: follow_one_time
-- url: http://www.grain.org/briefings/?id=213
-  type: bibliography
-  domain: www.grain.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: confidence=medium
-  found_from:
-  - doc_id: 250ad5aa
-    context: IFAD (2009) GRAIN
-    page: 4
 - url: http://www.historiaagraria.com/FILE/articulos/ha41_xoseaurora.pdf
   type: openalex
   found_from:
@@ -32399,6 +32718,18 @@ candidates:
     year: 2010
     doi: ''
   suggested_action: follow_one_time
+- url: https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fcatl.30276
+  type: bibliography
+  domain: api.wiley.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 5
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1002/catl.30276
+  found_from:
+  - doc_id: 8689e793
+    context: Law (1779) of 2016, will be suspended
+    page: 297
 - url: https://basta.media/exporter-du-ble-pour-importer-des-pates-realite-derriere-balance-commerciale-agricole-France
   type: mastodon
   found_from:
@@ -32485,6 +32816,18 @@ candidates:
   ingest_at: '2026-12-05'
   ingest_status_v1: download_failed:failed_network
   ingest_status: download_failed:failed_network:definitif
+- url: https://brill.com/view/book/9789004650084/back-3.xml
+  type: bibliography
+  domain: brill.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 5
+  suggested_action: follow_one_time
+  notes: confidence=medium; doi=10.1163/9789004650084_025
+  found_from:
+  - doc_id: 0f2af602
+    context: Oiseau (2017) 271 p., pp. 16-33
+    page: 22
 - url: https://brill.com/view/book/9789042026315/B9789042026315-s004.xml
   type: bibliography
   domain: brill.com
@@ -33045,6 +33388,28 @@ candidates:
     year: 2017
     doi: 10.1016/j.aasci.2017.04.002
   suggested_action: follow_one_time
+- url: https://doi.org/10.1016/s0140-6736(01)42597-9
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-11'
+  seen_count: 5
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1016/s0140-6736(01)42597-9
+  found_from:
+  - doc_id: 5d79cac8
+    context: Paris (2017) 1358 p
+    page: 506
+  promoted_pdf_url: https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252Fs0140-6736%252801%252941828-9.zip/10.1016%252Fs0140-6736%252801%252942597-9.pdf
+  promoted_at: '2026-12-11T19:06:58'
+  promoted_metadata:
+    doi: 10.1016/s0140-6736(01)42597-9
+    title: PARIS.
+    journal: The Lancet
+    published_date: '1902-11-01'
+    genre: journal-article
+    html_url: https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252Fs0140-6736%252801%252941828-9.zip/10.1016%252Fs0140-6736%252801%252942597-9.pdf
+    source: unpaywall
 - url: https://doi.org/10.1080/03056248408703565
   type: openalex
   found_from:
@@ -33131,18 +33496,18 @@ candidates:
   ingest_prompt_version: 550789ac46
   ingest_at: '2026-12-05'
   ingest_status: ingested:21b48d3a
-- url: https://doi.org/10.1093/benz/9780199773787.article.b00045326
+- url: https://doi.org/10.1093/oseo/instance.00209852
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-11'
   seen_count: 5
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00045326
+  notes: confidence=low; doi=10.1093/oseo/instance.00209852
   found_from:
-  - doc_id: 4f785d36
-    context: Gaudreault L (2014) Curia
-    page: 194
+  - doc_id: e624b425
+    context: July (2016) para. 9. 60
+    page: 96
 - url: https://doi.org/10.1111/joac.12216
   type: footnote
   domain: doi.org
@@ -33210,18 +33575,6 @@ candidates:
   ingest_at: '2026-12-05'
   ingest_status_v1: download_failed:failed_network
   ingest_status: download_failed:failed_network:definitif
-- url: https://doi.org/10.1163/2210-7975_hrd-9952-0005
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1163/2210-7975_hrd-9952-0005
-  found_from:
-  - doc_id: a3529546
-    context: October (2026) under the chairmanship of Prof
-    page: 9
 - url: https://doi.org/10.14288/acme.v19i3.1995
   type: openalex
   found_from:
@@ -33342,18 +33695,6 @@ candidates:
     year: 2016
     doi: 10.17803/1994-1471.2016.62.1.100-107
   suggested_action: follow_one_time
-- url: https://doi.org/10.18356/9789211064780c007
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.18356/9789211064780c007
-  found_from:
-  - doc_id: e624b425
-    context: July (2004) para 109; Armed Activities on the Territory of the Congo (Democratic Republic of the Congo v
-    page: 96
 - url: https://doi.org/10.19176/rct.i88.30923
   type: openalex
   found_from:
@@ -33437,18 +33778,6 @@ candidates:
     year: 2018
     doi: 10.2139/ssrn.3217952
   suggested_action: follow_one_time
-- url: https://doi.org/10.2139/ssrn.7370459
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.2139/ssrn.7370459
-  found_from:
-  - doc_id: a07c11b5
-    context: May (2026) 2026. 5
-    page: 18
 - url: https://doi.org/10.26262/reland.v1i0.6478
   type: openalex
   found_from:
@@ -33685,43 +34014,18 @@ candidates:
     genre: report
     html_url: https://doi.org/10.32468/anal-cart-mer-inm.sem2-2026
     source: unpaywall
-- url: https://doi.org/10.35802/218348
+- url: https://doi.org/10.3917/kime.rever.2021.01
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-11'
   seen_count: 5
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.35802/218348
+  notes: confidence=low; doi=10.3917/kime.rever.2021.01
   found_from:
-  - doc_id: 17491f6d
-    context: 'Ellen M (2001) « Institutions and informal settlements: the planning implications of the Community Land Trust
-      experiment in Kenya »'
-    page: 48
-- url: https://doi.org/10.3917/gmcc.269.0141a
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.3917/gmcc.269.0141a
-  found_from:
-  - doc_id: 4f785d36
-    context: Fouilleron J (2014) Les travailleurs militaires italiens en France pendant la Grande Guerre. « Héros de la pelle
-      et de la truelle » au servi
-    page: 194
-  promoted_pdf_url: https://shs.cairn.info/article/GMCC_269_0141a/pdf?lang=fr
-  promoted_at: '2026-12-09T16:01:52'
-  promoted_metadata:
-    doi: 10.3917/gmcc.269.0141a
-    title: Hubert Heyriès , Les Travailleurs militaires italiens en France pendant la Grande Guerre. « Héros de la pelle et
-      de la truelle » au service de la victoire , Montpellier, Presses universitaires de la Méditerranée (PULM), 2014.
-    journal: Guerres mondiales et conflits contemporains
-    published_date: '2018-03-27'
-    genre: journal-article
-    html_url: https://shs.cairn.info/article/GMCC_269_0141a/pdf?lang=fr
-    source: unpaywall
+  - doc_id: 5d79cac8
+    context: Paris (2004) 416 p. (anthologie)
+    page: 506
 - url: https://doi.org/10.3920/jcns2016.x003
   type: openalex
   found_from:
@@ -33798,19 +34102,31 @@ candidates:
     year: 2025
     doi: 10.4000/15zqw
   suggested_action: follow_one_time
-- url: https://doi.org/10.4000/books.igpde.4610
+- url: https://doi.org/10.4000/books.pul.40685
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-11'
   seen_count: 5
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/books.igpde.4610
+  notes: confidence=low; doi=10.4000/books.pul.40685
   found_from:
-  - doc_id: 0f2af602
-    context: 'Verlag (2001) 369 p., p. 217-246 ; Antoine Follain et Gilbert Larguier, « L’État moderne et l’impôt des campagnes
-      : rapport introducti'
-    page: 22
+  - doc_id: 4f785d36
+    context: Louvier P (2012) Terroirs et marchés des vins dans un siècle de crises. 1907-2007 en Languedoc et Rousillon,
+      Gavignaud-Fontaine G., 2012
+    page: 194
+- url: https://doi.org/10.4000/books.pusl.23481
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-06'
+  last_seen: '2026-12-11'
+  seen_count: 5
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4000/books.pusl.23481
+  found_from:
+  - doc_id: f069fd66
+    context: BERGMANS B (1993) “ Les droits intellectuels face à la nature ”
+    page: 53
 - url: https://doi.org/10.4000/genrehistoire.373
   type: openalex
   found_from:
@@ -33850,18 +34166,6 @@ candidates:
     year: 2008
     doi: 10.4000/genrehistoire.373
   suggested_action: follow_one_time
-- url: https://doi.org/10.4000/hms.663
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/hms.663
-  found_from:
-  - doc_id: 4f785d36
-    context: Bednarsky S (2013) Faire sa médecine au xviiie siècle
-    page: 194
 - url: https://doi.org/10.4000/sdt.2756
   type: openalex
   found_from:
@@ -33915,28 +34219,18 @@ candidates:
   - doc_id: 1e70bd7f
     context: de la globalización? Eure (Santiago), 28(85), 5-10. http://dx.doi.org/10.4067/S0250-
     page: 21
-- url: https://doi.org/10.4267/2042/62183
+- url: https://doi.org/10.51201/jusst/21/07291
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-11'
   seen_count: 5
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4267/2042/62183
+  notes: confidence=low; doi=10.51201/jusst/21/07291
   found_from:
-  - doc_id: 0f2af602
-    context: France (2002) 975 p., pp. 97-136
-    page: 22
-  promoted_pdf_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
-  promoted_at: '2026-12-09T16:02:01'
-  promoted_metadata:
-    doi: 10.4267/2042/62183
-    title: Février 2017
-    journal: La Météorologie
-    published_date: '2017-05-01'
-    genre: journal-article
-    html_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
-    source: unpaywall
+  - doc_id: a3529546
+    context: October (2026) hearings at Kumara Krupa Guest House in Bengaluru with Karnataka farmers, the S
+    page: 9
 - url: https://doi.org/10.52507/2345-1106.2021-2.01
   type: openalex
   found_from:
@@ -34989,20 +35283,6 @@ candidates:
     year: 2019
     doi: ''
   suggested_action: follow_one_time
-- url: https://lundi.am/Affaire-Keziah-Nuissier-Il-n-y-a-pas-de-bon-verdict-a-un-proces-pareil
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: 'Affaire Kéziah Nuissier : « Il n''y a pas de bon verdict à un procès pareil » — Répression du mouvement anti-chlordécone,
-      le colonialisme à la barre - 30 novembre / Avec une grosse photo en haut , 2 , Mouvement'
-    timestamp: '2026-12-01T20:29:58'
-  seen_count: 5
-  domain: lundi.am
-  first_seen: '2026-12-01'
-  last_seen: '2026-12-09'
-  metadata:
-    title: 'Affaire Kéziah Nuissier : « Il n''y a pas de bon verdict à un procès pareil »'
-  suggested_action: follow_one_time
 - url: https://lundi.am/Art-Basel-la-foire-du-Pillage
   type: rss
   found_from:
@@ -35045,20 +35325,6 @@ candidates:
   metadata:
     title: Cinéastes de notre temps
   suggested_action: follow_one_time
-- url: https://lundi.am/L-archive-contre-l-algorithme
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: L'archive contre l'algorithme — Ce que le Prix Goncourt 2026 et la crise de la presse libre disent du récit contemporain
-      Bhanu Prakash Pathak - 30 novembre / Avec une grosse photo en haut , Cybernétique , 2
-    timestamp: '2026-12-01T20:29:58'
-  seen_count: 5
-  domain: lundi.am
-  first_seen: '2026-12-01'
-  last_seen: '2026-12-09'
-  metadata:
-    title: L'archive contre l'algorithme
-  suggested_action: follow_one_time
 - url: https://lundi.am/Le-Megacanal-prend-l-eau-Le-feu-jaillit
   type: rss
   found_from:
@@ -35072,20 +35338,6 @@ candidates:
   last_seen: '2026-08-03'
   metadata:
     title: Le Megacanal prend l'eau – Le feu jaillit
-  suggested_action: follow_one_time
-- url: https://lundi.am/Le-broyeur-de-Cannes-dechiqueteuse-et-copragogie
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: David Lisnard, le broyeur de Cannes — Déchiqueteuse et copragogie Alexandre Debbiche - 30 novembre / Positions
-      , 4 , Avec une grosse photo en haut
-    timestamp: '2026-12-01T20:29:58'
-  seen_count: 5
-  domain: lundi.am
-  first_seen: '2026-12-01'
-  last_seen: '2026-12-09'
-  metadata:
-    title: David Lisnard, le broyeur de Cannes
   suggested_action: follow_one_time
 - url: https://lundi.am/Le-dernier-vertige-7642
   type: rss
@@ -35129,61 +35381,6 @@ candidates:
   metadata:
     title: Mourir à Romainville
   suggested_action: follow_one_time
-- url: https://lundi.am/Naza-non
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Naza, non — « Je ne peux pas regarder, Ça. » - 30 novembre / Terreur , Avec une grosse photo en haut , 2
-    timestamp: '2026-12-01T20:29:58'
-  seen_count: 5
-  domain: lundi.am
-  first_seen: '2026-12-01'
-  last_seen: '2026-12-09'
-  metadata:
-    title: Naza, non
-  suggested_action: follow_one_time
-- url: https://lundi.am/Nos-corps-politiques-ce-que-le-capitalisme-fait-a-notre-sante
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Nos corps politiques, ce que le capitalisme fait à notre santé — d'Amélie Cadier-Loriaud [Note de lecture] -
-      30 novembre / Avec une grosse photo en haut , Note de lecture , 2
-    timestamp: '2026-12-01T20:29:58'
-  seen_count: 5
-  domain: lundi.am
-  first_seen: '2026-12-01'
-  last_seen: '2026-12-09'
-  metadata:
-    title: Nos corps politiques, ce que le capitalisme fait à notre santé
-  suggested_action: follow_one_time
-- url: https://lundi.am/Operation-Tramway-un-film-de-Mehdi-Benallal
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Opération Tramway, un film de Mehdi Benallal — Désarchiver le passé, réactiver le cinéma Entretien - 30 novembre
-      / lundi bon sang de bonsoir cinéma , Littérature , Avec une grosse photo en haut , 2
-    timestamp: '2026-12-01T20:29:58'
-  seen_count: 5
-  domain: lundi.am
-  first_seen: '2026-12-01'
-  last_seen: '2026-12-09'
-  metadata:
-    title: Opération Tramway, un film de Mehdi Benallal
-  suggested_action: follow_one_time
-- url: https://lundi.am/Operation-tramway-de-Mehdi-Benallal
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Opération tramway de Mehdi Benallal — Humble comme bonjour Saad Chakali & Alexia Roux - 30 novembre / Avec une
-      grosse photo en haut , 2 , Histoire
-    timestamp: '2026-12-01T20:29:58'
-  seen_count: 5
-  domain: lundi.am
-  first_seen: '2026-12-01'
-  last_seen: '2026-12-09'
-  metadata:
-    title: Opération tramway de Mehdi Benallal
-  suggested_action: follow_one_time
 - url: https://lundi.am/Pour-en-finir-avec-la-criminalisation-du-travail-du-sexe-Nous-avons-deja
   type: rss
   found_from:
@@ -35198,33 +35395,6 @@ candidates:
   metadata:
     title: Pour en finir avec la criminalisation du travail du sexe
   suggested_action: follow_one_time
-- url: https://lundi.am/Retours-de-prison
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Retours de prison — Ritchy Thibault raconte sa détention, la résistance derrière les murs et les nouvelles procédures
-      dirigées contre lui - 30 novembre / Avec une grosse photo en haut , lundisoir , 2
-    timestamp: '2026-12-01T20:29:58'
-  seen_count: 5
-  domain: lundi.am
-  first_seen: '2026-12-01'
-  last_seen: '2026-12-09'
-  metadata:
-    title: Retours de prison
-  suggested_action: follow_one_time
-- url: https://lundi.am/Rima-Hassan-Palestine-errante
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Rima Hassan, Palestine errante — [Note de lecture] - 30 novembre / Avec une grosse photo en haut , 4 , Histoire
-    timestamp: '2026-12-01T20:29:58'
-  seen_count: 5
-  domain: lundi.am
-  first_seen: '2026-12-01'
-  last_seen: '2026-12-09'
-  metadata:
-    title: Rima Hassan, Palestine errante
-  suggested_action: follow_one_time
 - url: https://lundi.am/Soutenez-lundimatin-7861
   type: rss
   found_from:
@@ -35237,20 +35407,6 @@ candidates:
   last_seen: '2026-11-03'
   metadata:
     title: Soutenez lundimatin !
-  suggested_action: follow_one_time
-- url: https://lundi.am/Universite-une-lettre-de-demission
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: 'Université : une lettre de démission — « Je pars pour sauver ce qui reste » Marwan Moujaes - 30 novembre / Avec
-      une grosse photo en haut , Positions , 4'
-    timestamp: '2026-12-01T20:29:58'
-  seen_count: 5
-  domain: lundi.am
-  first_seen: '2026-12-01'
-  last_seen: '2026-12-09'
-  metadata:
-    title: 'Université : une lettre de démission'
   suggested_action: follow_one_time
 - url: https://lup.lub.lu.se/student-papers/record/9234738/file/9234740.pdf
   type: openalex
@@ -35649,18 +35805,6 @@ candidates:
     year: 2026
     doi: 10.65011/prismaods.v5.i5.386
   suggested_action: follow_one_time
-- url: https://pubs.aip.org/aip/acp/article-lookup/doi/10.1063/1.4942988
-  type: bibliography
-  domain: pubs.aip.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: confidence=medium; doi=10.1063/1.4942988
-  found_from:
-  - doc_id: a3529546
-    context: February (2019) —to reflect modern processing, interest, and maintenance costs. 
-    page: 9
 - url: https://pure.coventry.ac.uk/ws/files/29922932/Binder1.pdf
   type: openalex
   found_from:
@@ -36349,6 +36493,18 @@ candidates:
   - doc_id: d4815a41_Repub_133397_O-A
     context: 'McQuinn, J. 2009. “Post-Left Anarchy: Leaving the Left Behind.” https://theanarchistlibrary.org/'
     page: 30
+- url: https://vaisseauzinzin.wordpress.com
+  type: external_link
+  domain: vaisseauzinzin.wordpress.com
+  first_seen: '2026-11-25'
+  last_seen: '2026-12-11'
+  seen_count: 5
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: · sur le site web
+    page: null
 - url: https://viacampesina.org/en/2026/04/food-sovereignty-in-the-face-of-war-imperialism-and-the-hunger-of-peoples-around-the-world
   type: mastodon
   found_from:
@@ -37842,18 +37998,6 @@ candidates:
     year: 2021
     doi: 10.5281/zenodo.5511829
   suggested_action: follow_one_time
-- url: http://academic.oup.com/ahr/article-pdf/112/1/262/90892/112-1-262.pdf
-  type: bibliography
-  domain: academic.oup.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 4
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1086/ahr.112.1.262
-  found_from:
-  - doc_id: 0f2af602
-    context: Augustiniennes (2005) 539 p., ou pour une présentation condensée, « Le roi doit “vivre du sien”
-    page: 22
 - url: http://ageconsearch.umn.edu/record/46402
   type: openalex
   found_from:
@@ -40142,31 +40286,6 @@ candidates:
   - doc_id: ef1dbd7a
     context: http://link.springer.com/article/10.1007%2Fs11032-006-9027-0#close
     page: 57
-- url: http://link.springer.com/content/pdf/10.1007/978-94-011-0277-3_15.pdf
-  type: bibliography
-  domain: link.springer.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 4
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1007/978-94-011-0277-3_15
-  found_from:
-  - doc_id: f069fd66
-    context: GADGIL M (1994) Traditional Ecological Knowledge, Biodiversity, Resilience and
-    page: 53
-- url: http://link.springer.com/content/pdf/10.1007/BF00043521.pdf
-  type: bibliography
-  domain: link.springer.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 4
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1007/bf00043521
-  found_from:
-  - doc_id: eb38f50a
-    context: February (2024) the Ministry of Agriculture, Animal Industry and Fisheries directed the Small Pelagic Fish Species
-      (SPS) Fisheries to ce
-    page: 3
 - url: http://listings.findthecompany.com/l/271113823/
   type: footnote
   domain: listings.findthecompany.com
@@ -47008,18 +47127,6 @@ candidates:
   ingest_prompt_version: 534e2bf948
   ingest_at: '2026-12-05'
   ingest_status: rejected
-- url: https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fcatl.30276
-  type: bibliography
-  domain: api.wiley.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 4
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1002/catl.30276
-  found_from:
-  - doc_id: 8689e793
-    context: Law (1779) of 2016, will be suspended
-    page: 297
 - url: https://appj.wunu.edu.ua/index.php/apl/article/download/1791/1845
   type: openalex
   found_from:
@@ -47639,18 +47746,6 @@ candidates:
     html_url: https://brill.com/downloadpdf/journals/bjgs/2/1/article-p1_15.pdf
     source: unpaywall
   ingest_status: already_in_catalog
-- url: https://brill.com/view/book/9789004650084/back-3.xml
-  type: bibliography
-  domain: brill.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 4
-  suggested_action: follow_one_time
-  notes: confidence=medium; doi=10.1163/9789004650084_025
-  found_from:
-  - doc_id: 0f2af602
-    context: Oiseau (2017) 271 p., pp. 16-33
-    page: 22
 - url: https://bsky.app/search?q=%23NANTES
   type: mastodon
   found_from:
@@ -49068,18 +49163,6 @@ candidates:
   - doc_id: 7b77750e_s40100-017-0075-z
     context: Ethiopia. World Dev 59:461–474, http://dx.doi.org/10.1016/j.worlddev.2014.01.033
     page: 18
-- url: https://doi.org/10.1016/s0140-6736(01)42597-9
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 4
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1016/s0140-6736(01)42597-9
-  found_from:
-  - doc_id: 5d79cac8
-    context: Paris (2017) 1358 p
-    page: 506
 - url: https://doi.org/10.1017/S0956793306001993
   type: footnote
   domain: doi.org
@@ -49607,18 +49690,6 @@ candidates:
   - doc_id: 7b77750e_s40100-017-0075-z
     context: efficiency decomposition approach. J Afr Econ 15(2):I–xxvii. doi:10.1093/jae/ejl020
     page: 18
-- url: https://doi.org/10.1093/oseo/instance.00209852
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 4
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1093/oseo/instance.00209852
-  found_from:
-  - doc_id: e624b425
-    context: July (2016) para. 9. 60
-    page: 96
 - url: https://doi.org/10.1093/oxrep/grn019
   type: footnote
   domain: doi.org
@@ -50978,18 +51049,6 @@ candidates:
   - doc_id: 5399ce07
     context: 134, 63–79. https://doi.org/10.3917/her.134.0170
     page: 15
-- url: https://doi.org/10.3917/kime.rever.2021.01
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 4
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.3917/kime.rever.2021.01
-  found_from:
-  - doc_id: 5d79cac8
-    context: Paris (2004) 416 p. (anthologie)
-    page: 506
 - url: https://doi.org/10.3917/ried.243.0007
   type: footnote
   domain: doi.org
@@ -51097,31 +51156,6 @@ candidates:
   - doc_id: 17491f6d
     context: Mollard, 143-68. IRD Éditions. https://doi.org/10.4000/books.irdeditions.15741.
     page: 52
-- url: https://doi.org/10.4000/books.pul.40685
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-09'
-  seen_count: 4
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/books.pul.40685
-  found_from:
-  - doc_id: 4f785d36
-    context: Louvier P (2012) Terroirs et marchés des vins dans un siècle de crises. 1907-2007 en Languedoc et Rousillon,
-      Gavignaud-Fontaine G., 2012
-    page: 194
-- url: https://doi.org/10.4000/books.pusl.23481
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-06'
-  last_seen: '2026-12-09'
-  seen_count: 4
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/books.pusl.23481
-  found_from:
-  - doc_id: f069fd66
-    context: BERGMANS B (1993) “ Les droits intellectuels face à la nature ”
-    page: 53
 - url: https://doi.org/10.4000/etudesrurales.10194
   type: footnote
   domain: doi.org
@@ -51320,18 +51354,6 @@ candidates:
   - doc_id: be15c10b_qt21k6t3fq
     context: 10.5070/T411000004
     page: 1
-- url: https://doi.org/10.51201/jusst/21/07291
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-07'
-  seen_count: 4
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.51201/jusst/21/07291
-  found_from:
-  - doc_id: a3529546
-    context: October (2026) hearings at Kumara Krupa Guest House in Bengaluru with Karnataka farmers, the S
-    page: 9
 - url: https://doi.org/10.5194/essd-13-4349-2021
   type: openalex
   found_from:
@@ -58902,18 +58924,6 @@ candidates:
     year: 2026
     doi: 10.52641/cadcajv11i16.081
   suggested_action: follow_one_time
-- url: https://vaisseauzinzin.wordpress.com
-  type: external_link
-  domain: vaisseauzinzin.wordpress.com
-  first_seen: '2026-11-25'
-  last_seen: '2026-12-07'
-  seen_count: 4
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: · sur le site web
-    page: null
 - url: https://vert.eco/agriculture/recuperer-des-noyaux-et-faire-naitre-un-verger-urbain-pres-de-montpellier-une-experience-decologie-populaire-qui-porte-ses-fruits/
   type: mastodon
   found_from:
@@ -73127,6 +73137,18 @@ candidates:
     year: 2012
     doi: ''
   suggested_action: follow_one_time
+- url: https://projet-evasions.org/illegale-elegance/
+  type: external_link
+  domain: projet-evasions.org
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-11'
+  seen_count: 3
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: · sur le site web
+    page: null
 - url: https://publicaciones.sociales.uba.ar/index.php/quid16/article/download/9889/pdf
   type: openalex
   found_from:
@@ -101993,18 +102015,6 @@ candidates:
   - doc_id: b39fb80e
     context: https://pour.press/la-politique-dexternalisation-des-frontieres-de-
     page: 8
-- url: https://projet-evasions.org/illegale-elegance/
-  type: external_link
-  domain: projet-evasions.org
-  first_seen: '2026-12-04'
-  last_seen: '2026-12-07'
-  seen_count: 2
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: · sur le site web
-    page: null
 - url: https://protocol.ua/ua/naukoviy_visnovok_shchodo_zastosuvannya_norm_
   type: footnote
   domain: protocol.ua
@@ -102803,6 +102813,22 @@ candidates:
   metadata:
     title: 'Arme nucléaire : aucune limitation prévue par Donald Trump, Vladimir Poutine et Xi Jinping'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Arretez-de-parler-de-camions-la-Coupe-du-monde-de-biathlon-en-Savoie-mise-toujours-sur-de
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« Arrêtez de parler de camions » : la Coupe du monde de biathlon mise toujours sur de la neige acheminée par
+      la route — Le Grand-Bornand accueille pour la 8 e fois la seule étape française de Coupe du monde de biathlon. À 920
+      m d''altitude, l''événement, arrosé d''argent public, est sous perfusion de t'
+    timestamp: '2026-12-09T15:57:44'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '« Arrêtez de parler de camions » : la Coupe du monde de biathlon mise toujours sur de la neige acheminée par la
+      route'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Au-Pays-basque-on-n-a-pas-la-memoire-courte-2-300-personnes-font-barrage-a-un-banquet-de
   type: rss
   found_from:
@@ -103121,6 +103147,21 @@ candidates:
   metadata:
     title: '« On nous a annoncé que rénover ne sert à rien » : des mairies de droite abandonnent l''adaptation thermique des
       écoles'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/C-est-l-endroit-ou-le-nucleaire-a-tue-avec-ses-EPR2-Macron-pietine-la-memoire-du-militant
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« C''est l''endroit où le nucléaire a tué » : avec ses EPR2, Macron piétine la mémoire du militant Vital Michalon
+      — Macron a annoncé vouloir construire une nouvelle paire d'' EPR2 à Creys-Malville, l''endroit même où le militant écologiste
+      Vital Michalon a été tué en 1977 par les forces de l''État lors d'
+    timestamp: '2026-12-09T15:57:44'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '« C''est l''endroit où le nucléaire a tué » : avec ses EPR2, Macron piétine la mémoire du militant Vital Michalon'
   suggested_action: follow_one_time
 - url: https://reporterre.net/C-est-la-premiere-fois-qu-un-plan-de-gestion-de-l-eau-restreint-certains-pesticides
   type: rss
@@ -104144,6 +104185,21 @@ candidates:
   metadata:
     title: 'Eau potable : le gouvernement veut limiter les mesures de protection à 2 000 captages'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Elles-me-protegent-du-froid-ils-font-revivre-les-maisons-en-argile-au-milieu-des-ruines
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« Elles me protègent du froid » : ils font revivre les maisons en argile au milieu des ruines — Deux ans après
+      la chute du régime Assad, l''heure est à la reconstruction. Alors que le gouvernement veut attirer des projets immobiliers
+      de luxe et en béton, des Syriens misent sur les maisons traditionne'
+    timestamp: '2026-12-09T15:57:44'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '« Elles me protègent du froid » : ils font revivre les maisons en argile au milieu des ruines'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/En-Bretagne-ces-communes-reinventent-le-stop
   type: rss
   found_from:
@@ -105093,6 +105149,21 @@ candidates:
   metadata:
     title: '« J''y ai passé 12 000 heures » : il a construit sa propre voiture à énergie solaire'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Je-dois-a-tout-prix-rebondir-apres-neuf-mois-de-secheresse-les-agriculteurs-martiniquais
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« J''ai déjà perdu 60 000 euros » : El Niño met des milliers d''agriculteurs martiniquais sous pression — Le
+      phénomène climatique El Niño en provenance du Pacifique frappe le département, placé en alerte sécheresse depuis le
+      mois de juin. Une situation qui met l''ensemble des filières agricoles de l''îl'
+    timestamp: '2026-12-09T15:57:44'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '« J''ai déjà perdu 60 000 euros » : El Niño met des milliers d''agriculteurs martiniquais sous pression'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Je-n-ai-jamais-ressenti-un-tel-sentiment-de-communaute-se-mobiliser-un-remede-aux
   type: rss
   found_from:
@@ -105303,6 +105374,21 @@ candidates:
   last_seen: '2026-11-17'
   metadata:
     title: L'ONF veut ouvrir 20 000 hectares de foret primaire à l'exploitation, tollé en Guyane
+  suggested_action: follow_one_time
+- url: https://reporterre.net/L-acidification-de-l-ocean-affecte-la-reproduction-des-poissons
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'L''acidification de l''océan affecte la reproduction des poissons — Coraux, mollusques et crustacés ne sont
+      pas les seuls organismes marins affectés par l''acidification de l''océan. Une étude menée par l''Ifremer, et publiée
+      le 8 décembre dans la revue scientifique Marine Pollution Bulletin, montre que '
+    timestamp: '2026-12-09T15:57:44'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-11'
+  metadata:
+    title: L'acidification de l'océan affecte la reproduction des poissons
   suggested_action: follow_one_time
 - url: https://reporterre.net/L-agence-atomique-internationale-veut-confier-un-poste-strategique-a-un-responsable-russe
   type: rss
@@ -106372,6 +106458,21 @@ candidates:
   metadata:
     title: Les 0,1% les plus riches polluent plus que les 3,5 milliards de personnes les plus pauvres
   suggested_action: follow_one_time
+- url: https://reporterre.net/Les-8-EPR2-seront-a-Chinon-Nogent-sur-Seine-le-Blayais-et-Creys-Mepieu-et-Macron-en-prevoit-jusqu-a-6-de-plus
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Macron dévoile les sites des 8 EPR2 et en sort quelques-uns de plus de son chapeau — Emmanuel Macron a révélé
+      le 8 décembre les noms des sites qui accueilleront les futurs huit EPR2 : Chinon, Nogent-sur-Seine, le Blayais et Creys-Mépieu.
+      Il a également annoncé vouloir créer au total entre 11 et 14 r'
+    timestamp: '2026-12-09T15:57:44'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Macron dévoile les sites des 8 EPR2 et en sort quelques-uns de plus de son chapeau
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Les-Hauts-de-France-soutiennent-l-interdiction-des-navires-usines-pres-des-cotes
   type: rss
   found_from:
@@ -106446,6 +106547,21 @@ candidates:
   last_seen: '2026-07-02'
   metadata:
     title: Les écologistes s'organisent contre le RN à la campagne... mais peinent à sortir de l'entre-soi
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Les-emballages-plastiques-en-forte-augmentation-malgre-les-promesses
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Les emballages plastiques en forte augmentation malgré les promesses d'Emmanuel Macron — Trois associations de
+      défense de l'environnement dressent un bilan sévère des deux mandats d'Emmanuel Macron sur le front des emballages plastiques
+      à usage unique. Ils devaient disparaître à l'horizon 2040, en v
+    timestamp: '2026-12-09T15:57:44'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Les emballages plastiques en forte augmentation malgré les promesses d'Emmanuel Macron
   suggested_action: follow_one_time
 - url: https://reporterre.net/Les-frigos-de-plus-de-200-supermarches-vises-par-une-cyberattaque
   type: rss
@@ -106792,6 +106908,21 @@ candidates:
   metadata:
     title: 'MaPrimRénov'' : encore moins de travaux éligibles'
   suggested_action: follow_one_time
+- url: https://reporterre.net/MaPrimeRenov-amputee-de-1-milliard-d-euros-L-Etat-abandonne-la-renovation-des-maisons-individuelles
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'MaPrimeRénov'' amputée de 1 milliard d''euros : « L''État abandonne la rénovation des maisons individuelles »
+      — Selon les informations obtenues par Reporterre, l''Agence nationale de l''habitat (Anah), qui pilote le plan de rénovation
+      des logements MaPrimeRénov'', doit voter le 9 décembre après-midi un bu'
+    timestamp: '2026-12-09T15:57:44'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-11'
+  metadata:
+    title: 'MaPrimeRénov'' amputée de 1 milliard d''euros : « L''État abandonne la rénovation des maisons individuelles »'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Machoire-arrachee-nageoires-sectionnees-les-baleines-mutilees-par-les-bateaux-toujours
   type: rss
   found_from:
@@ -107016,6 +107147,22 @@ candidates:
   last_seen: '2026-10-07'
   metadata:
     title: '« Mêmes problèmes, même ennemi » : le leader mondial des pesticides contesté de la Normandie à l''Indonésie'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Mettre-le-feu-a-l-Elysee-a-22-ans-le-militant-ecologiste-Ritchy-Thibault-en-proces-pour
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« Mettre le feu à l''Élysée » : à 22 ans, le militant écologiste Ritchy Thibault en procès pour ses mots contre
+      l''État — Le militant écologiste Ritchy Thibault comparaît le 9 décembre pour avoir appelé à « mettre le feu à l''Élysée
+      » en marge d''un rassemblement lycéen. Après un mois en détention provi'
+    timestamp: '2026-12-09T15:57:44'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '« Mettre le feu à l''Élysée » : à 22 ans, le militant écologiste Ritchy Thibault en procès pour ses mots contre
+      l''État'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Militantes-dans-les-arbres-gardes-a-vue-La-mobilisation-contre-le-canal-Seine-Nord-Europe
   type: rss
@@ -125842,6 +125989,18 @@ candidates:
   - doc_id: 001bb1a7
     context: 2017. 144 p. DOI: 10.1093/actr
     page: 23
+- url: https://doi.org/10.1093/benz/9780199773787.article.b00121828
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  seen_count: 1
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00121828
+  found_from:
+  - doc_id: 8689e793
+    context: August (2016)
+    page: 297
 - url: https://doi.org/10.1093/benz/9780199773787.article.b00181972
   type: bibliography
   domain: doi.org
@@ -128611,6 +128770,18 @@ candidates:
     year: 1954
     doi: 10.4267/2042/26963
   suggested_action: follow_one_time
+- url: https://doi.org/10.4267/2042/31553
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  seen_count: 1
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4267/2042/31553
+  found_from:
+  - doc_id: 4f785d36
+    context: Tabuce B (2011)
+    page: 194
 - url: https://doi.org/10.4314/ai.v54i3.6
   type: semantic_scholar
   found_from:
@@ -140911,6 +141082,21 @@ candidates:
   metadata:
     title: Toujours plus gros, les SUV « cannibalisent » l'espace public
   suggested_action: follow_one_time
+- url: https://reporterre.net/1-4-des-terres-agricoles-sont-degradees-et-cela-menace-notre-alimentation-selon-l-ONU
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 1/4 des terres agricoles sont dégradées, et cela menace notre alimentation, selon l'ONU — Près d'un quart des
+      terres agricoles sont dégradées, estime l' ONU dans sa 3 e évaluation planétaire (« Global Land Outlook »), parue le
+      10 décembre, et le fléau s'étend à la vitesse d'un terrain de football pa
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: 1/4 des terres agricoles sont dégradées, et cela menace notre alimentation, selon l'ONU
+  suggested_action: follow_one_time
 - url: https://reporterre.net/1-700-rivieres-contaminees-en-partie-la-carte-inedite-de-la-pollution-chimique-des-cours-d-eau-en-France
   type: rss
   found_from:
@@ -141076,6 +141262,21 @@ candidates:
   metadata:
     title: À cause de l'IA, une ruée vers le gaz fossile débute en France
   suggested_action: follow_one_time
+- url: https://reporterre.net/A-l-extreme-droite-la-tentation-des-fossiles-made-in-France
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'À l''extrême droite, la tentation des fossiles « made in France » — Le Rassemblement national s''obstine à vouloir
+      relancer l''exploration et l''exploitation de gisements d''hydrocarbures sur tout le territoire. Une idée qui reprend
+      les thèmes favoris de l''extrême droite : le localisme, la souveraineté n'
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: À l'extrême droite, la tentation des fossiles « made in France »
+  suggested_action: follow_one_time
 - url: https://reporterre.net/A412-le-juge-ne-suspend-pas-les-travaux-mais-ordonne-la-mise-en-conformite-du-chantier
   type: rss
   found_from:
@@ -141150,22 +141351,6 @@ candidates:
   last_seen: '2026-11-05'
   metadata:
     title: Des militants écologistes privés de manifestation par une mesure antiterroriste
-  suggested_action: follow_one_time
-- url: https://reporterre.net/Arretez-de-parler-de-camions-la-Coupe-du-monde-de-biathlon-en-Savoie-mise-toujours-sur-de
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: '« Arrêtez de parler de camions » : la Coupe du monde de biathlon mise toujours sur de la neige acheminée par
-      la route — Le Grand-Bornand accueille pour la 8 e fois la seule étape française de Coupe du monde de biathlon. À 920
-      m d''altitude, l''événement, arrosé d''argent public, est sous perfusion de t'
-    timestamp: '2026-12-09T15:57:44'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
-  metadata:
-    title: '« Arrêtez de parler de camions » : la Coupe du monde de biathlon mise toujours sur de la neige acheminée par la
-      route'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Attentat-de-Trappes-Il-faut-penser-ce-qui-relie-les-actes-de-racisme-quotidien-et-ce-type-d-evenements-extremes
   type: rss
@@ -141302,6 +141487,21 @@ candidates:
   metadata:
     title: 'Avion repeint en vert : les mêmes amendes demandées en appel contre les activistes'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Bovins-morts-de-chaud-une-surmortalite-de-60-la-derniere-semaine-de-juin-2026
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Bovins et été caniculaire : une surmortalité de 60 % la dernière semaine de juin 2026 — L''été 2026 a été mortel
+      pour les bovins. Du 25 mai au 16 août, période marquée par des canicules particulièrement intenses en Hexagone, la mortalité
+      bovine au niveau national est restée « constamment supérieure à'
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: 'Bovins et été caniculaire : une surmortalité de 60 % la dernière semaine de juin 2026'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Boycotter-l-IA-et-son-monde-retrouvez-en-images-et-video-la-soiree-organisee-par
   type: rss
   found_from:
@@ -141392,21 +141592,6 @@ candidates:
   metadata:
     title: À Sainte-Soline, la menace de remplissage de la mégabassine remobilise les opposants
   suggested_action: follow_one_time
-- url: https://reporterre.net/C-est-l-endroit-ou-le-nucleaire-a-tue-avec-ses-EPR2-Macron-pietine-la-memoire-du-militant
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: '« C''est l''endroit où le nucléaire a tué » : avec ses EPR2, Macron piétine la mémoire du militant Vital Michalon
-      — Macron a annoncé vouloir construire une nouvelle paire d'' EPR2 à Creys-Malville, l''endroit même où le militant écologiste
-      Vital Michalon a été tué en 1977 par les forces de l''État lors d'
-    timestamp: '2026-12-09T15:57:44'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
-  metadata:
-    title: '« C''est l''endroit où le nucléaire a tué » : avec ses EPR2, Macron piétine la mémoire du militant Vital Michalon'
-  suggested_action: follow_one_time
 - url: https://reporterre.net/C-est-l-une-des-tactiques-les-plus-destructrices-que-nous-ayons-vues-comment-les-pays
   type: rss
   found_from:
@@ -141422,6 +141607,21 @@ candidates:
   metadata:
     title: « Une des tactiques les plus destructrices jamais vues » : comment les pays pétroliers ont sapé la COP31
   suggested_action: follow_one_time
+- url: https://reporterre.net/C-est-par-la-presse-qu-on-a-decouvert-les-taux-de-plomb-des-enfants-contamines-la
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« C''est par la presse qu''on a découvert les taux de plomb » : des enfants contaminés, la préfecture lambine
+      — Des taux très élevés de plomb ont été trouvés dans des jardins à Saint-Nazaire... et dans le sang de certains enfants.
+      Après avoir longtemps fermé les yeux sur la pollution des sols générée '
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '« C''est par la presse qu''on a découvert les taux de plomb » : des enfants contaminés, la préfecture lambine'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/C-est-pas-recuperable-le-sapin-de-Noel-francais-va-t-il-disparaitre
   type: rss
   found_from:
@@ -141436,6 +141636,21 @@ candidates:
   last_seen: '2026-12-01'
   metadata:
     title: '« C''est pas récupérable » : le sapin de Noël français va-t-il disparaître ?'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/C-est-presque-criminel-cette-reforme-acte-la-fin-du-grand-ministere-de-la-Transition
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« C''est presque criminel » : cette réforme acte la fin du grand ministère de la Transition écologique — La
+      réorganisation du ministère de la Transition écologique portée par Monique Barbut ne passe pas auprès des syndicats.
+      Ils dénoncent une réforme précipitée, tant pour les salariés que pour l''écol'
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '« C''est presque criminel » : cette réforme acte la fin du grand ministère de la Transition écologique'
   suggested_action: follow_one_time
 - url: https://reporterre.net/C-est-une-tres-bonne-nouvelle-en-Guyane-la-justice-stoppe-un-projet-a-biomasse-au-nom-de
   type: rss
@@ -141782,6 +141997,21 @@ candidates:
   metadata:
     title: 'Consigne sur le plastique : élus et ONG claquent la porte de la concertation'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Creation-d-un-traite-fiscal-international-Les-pays-europeens-font-tout-pour-reduire-la-portee-du-texte
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Création d''un traité fiscal international : « Les pays européens font tout pour réduire la portée du texte »
+      — La sixième étape des négociations, terminée jeudi 10 décembre, n''a pas fait grand bruit. Ces discussions pendant
+      dix jours à Nairobi (Kenya) étaient pourtant sur un sujet d''une importance c'
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: 'Création d''un traité fiscal international : « Les pays européens font tout pour réduire la portée du texte »'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/D-ici-2030-l-impact-environnemental-de-l-IA-pourrait-etre-multiplie-par-7
   type: rss
   found_from:
@@ -141917,6 +142147,21 @@ candidates:
   metadata:
     title: Deux mois plus tard, le mégafeu de Saumos est enfin éteint en Gironde
   suggested_action: follow_one_time
+- url: https://reporterre.net/Du-cafe-sur-les-livres-de-Bollore-pourquoi-CNews-Relay-et-UGC-sont-devenus-des-cibles
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Du café sur les livres de Bolloré : pourquoi CNews, Relay et UGC sont devenus des cibles partout en France —
+      Une campagne d''actions contre la chaîne CNews, les magasins Relay et les cinémas UGC a été lancée par le collectif
+      Désarmer Bolloré. Le but : dénoncer l''empire médiatique du milliardaire d''ex'
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: 'Du café sur les livres de Bolloré : pourquoi CNews, Relay et UGC sont devenus des cibles partout en France'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Du-poison-dans-votre-cafe-une-tasse-sur-cinq-est-contaminee-aux-pesticides
   type: rss
   found_from:
@@ -141961,21 +142206,6 @@ candidates:
   last_seen: '2026-10-23'
   metadata:
     title: 'École à distance, pirogues bloquées : un « super El Niño » bouleverse la vie des Guyanais'
-  suggested_action: follow_one_time
-- url: https://reporterre.net/Elles-me-protegent-du-froid-ils-font-revivre-les-maisons-en-argile-au-milieu-des-ruines
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: '« Elles me protègent du froid » : ils font revivre les maisons en argile au milieu des ruines — Deux ans après
-      la chute du régime Assad, l''heure est à la reconstruction. Alors que le gouvernement veut attirer des projets immobiliers
-      de luxe et en béton, des Syriens misent sur les maisons traditionne'
-    timestamp: '2026-12-09T15:57:44'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
-  metadata:
-    title: '« Elles me protègent du froid » : ils font revivre les maisons en argile au milieu des ruines'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Emissions-de-gaz-a-effet-de-serre-mondiales-la-baisse-de-6-d-ici-2035-sera-tres-insuffisante
   type: rss
@@ -142084,6 +142314,22 @@ candidates:
   last_seen: '2026-12-09'
   metadata:
     title: 'Expulsion d''Andreas Malm : « Une mesure antiterroriste appliquée à un universitaire venu donner une conférence »'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Expulsion-d-Andreas-Malm-un-paroxysme-du-recul-des-libertes-fondamentales-et-de
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Expulsion d''Andreas Malm : « Le recul des libertés fondamentales et la criminalisation de l''écologie à leur
+      paroxysme » — Un cap a été franchi avec l''arrestation et l''expulsion du chercheur suédois Andreas Malm : la liberté
+      d''expression et académique, ainsi que la libre circulation des personnes eur'
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: 'Expulsion d''Andreas Malm : « Le recul des libertés fondamentales et la criminalisation de l''écologie à leur
+      paroxysme »'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Face-aux-canicules-faisons-corps-avec-les-arbres
   type: rss
@@ -142294,21 +142540,6 @@ candidates:
   metadata:
     title: '« Je craque » : le désarroi des soignants face à l''afflux d''animaux sonnés par la chaleur'
   suggested_action: follow_one_time
-- url: https://reporterre.net/Je-dois-a-tout-prix-rebondir-apres-neuf-mois-de-secheresse-les-agriculteurs-martiniquais
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: '« J''ai déjà perdu 60 000 euros » : El Niño met des milliers d''agriculteurs martiniquais sous pression — Le
-      phénomène climatique El Niño en provenance du Pacifique frappe le département, placé en alerte sécheresse depuis le
-      mois de juin. Une situation qui met l''ensemble des filières agricoles de l''îl'
-    timestamp: '2026-12-09T15:57:44'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
-  metadata:
-    title: '« J''ai déjà perdu 60 000 euros » : El Niño met des milliers d''agriculteurs martiniquais sous pression'
-  suggested_action: follow_one_time
 - url: https://reporterre.net/Je-suis-sortie-de-chimio-endettee-le-cancer-du-sein-appauvrit-les-femmes
   type: rss
   found_from:
@@ -142399,21 +142630,6 @@ candidates:
   metadata:
     title: 'L''IA pour accélérer la course au pétrole : TotalEnergies et Mistral AI signent un accord à 100 millions'
   suggested_action: follow_one_time
-- url: https://reporterre.net/L-acidification-de-l-ocean-affecte-la-reproduction-des-poissons
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: 'L''acidification de l''océan affecte la reproduction des poissons — Coraux, mollusques et crustacés ne sont
-      pas les seuls organismes marins affectés par l''acidification de l''océan. Une étude menée par l''Ifremer, et publiée
-      le 8 décembre dans la revue scientifique Marine Pollution Bulletin, montre que '
-    timestamp: '2026-12-09T15:57:44'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
-  metadata:
-    title: L'acidification de l'océan affecte la reproduction des poissons
-  suggested_action: follow_one_time
 - url: https://reporterre.net/L-extreme-droite-francaise-participe-a-un-sommet-antiwoke-et-anticlimat-a-Londres
   type: rss
   found_from:
@@ -142428,6 +142644,21 @@ candidates:
   last_seen: '2026-06-25'
   metadata:
     title: L'extrême droite française participe à un sommet « antiwoke » et « anticlimat » à Londres
+  suggested_action: follow_one_time
+- url: https://reporterre.net/L-industrie-nucleaire-detruit-des-milliers-de-poissons-en-silence-denoncons-le
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« Le nucléaire tue des milliards de poissons en silence : dénonçons-le ! » — Une trentaine d''associations environnementales,
+      élus et personnalités exigent dans cette tribune de faire toute la lumière sur les milliards de poissons morts piégés
+      par le système de refroidissement des centrales nuclé'
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '« Le nucléaire tue des milliards de poissons en silence : dénonçons-le ! »'
   suggested_action: follow_one_time
 - url: https://reporterre.net/L-usage-des-pesticides-a-augmente-de-6-en-un-an-en-particulier-les-PFAS
   type: rss
@@ -142624,6 +142855,21 @@ candidates:
   metadata:
     title: La préfecture interdit les rassemblements aux abords des lycées à Strasbourg
   suggested_action: follow_one_time
+- url: https://reporterre.net/Le-Senat-va-examiner-un-texte-pour-accelerer-le-megaprojet-nucleaire-a-La-Hague
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Le Sénat va examiner un texte pour accélérer le mégaprojet nucléaire à La Hague — Le Sénat prépare son cadeau
+      de Noël à l'usine de retraitement de La Hague (Manche). La chambre haute examinera, le 14 décembre, le projet de loi
+      portant diverses dispositions relatives au secteur nucléaire. Adopté en c
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Le Sénat va examiner un texte pour accélérer le mégaprojet nucléaire à La Hague
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Le-cap-Ferret-evacue-des-milliers-d-hectares-en-fumee-l-incendie-de-Gironde-rappelle-le
   type: rss
   found_from:
@@ -142668,6 +142914,21 @@ candidates:
   last_seen: '2026-09-29'
   metadata:
     title: '« Je suis arrivée au bout des gestes individuels » : les marches pour le climat relancent le rapport de force'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Le-cout-des-catastrophes-naturelles-atteint-un-record-en-France
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '“Phénoménal” : le coût des catastrophes naturelles atteint un record en France — Le dérèglement climatique qui
+      doit encore s''accélérer ces prochaines années risque de plomber un peu plus les finances de la France. Marqué par des
+      épisodes de canicules record, et des incendies dévastateurs, l''été 2026'
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '“Phénoménal” : le coût des catastrophes naturelles atteint un record en France'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Le-monde-entier-regarde-ce-que-vous-faites-Greta-Thunberg-rejoint-les-lyceens-de-Seine-Saint-Denis
   type: rss
@@ -142759,21 +143020,6 @@ candidates:
   metadata:
     title: 'Légitime défense des policiers : la pétition à 730 000 signatures enterrée par l''Assemblée'
   suggested_action: follow_one_time
-- url: https://reporterre.net/Les-8-EPR2-seront-a-Chinon-Nogent-sur-Seine-le-Blayais-et-Creys-Mepieu-et-Macron-en-prevoit-jusqu-a-6-de-plus
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: 'Macron dévoile les sites des 8 EPR2 et en sort quelques-uns de plus de son chapeau — Emmanuel Macron a révélé
-      le 8 décembre les noms des sites qui accueilleront les futurs huit EPR2 : Chinon, Nogent-sur-Seine, le Blayais et Creys-Mépieu.
-      Il a également annoncé vouloir créer au total entre 11 et 14 r'
-    timestamp: '2026-12-09T15:57:44'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
-  metadata:
-    title: Macron dévoile les sites des 8 EPR2 et en sort quelques-uns de plus de son chapeau
-  suggested_action: follow_one_time
 - url: https://reporterre.net/Les-Securites-sociales-ecologiques-peuvent-nous-sortir-du-desastre
   type: rss
   found_from:
@@ -142835,20 +143081,20 @@ candidates:
   metadata:
     title: 'Les écogestes : reprise en main de son quotidien ou dépolitisation de l''écologie ?'
   suggested_action: follow_one_time
-- url: https://reporterre.net/Les-emballages-plastiques-en-forte-augmentation-malgre-les-promesses
+- url: https://reporterre.net/Les-emissions-liees-aux-industries-fossiles-ont-atteint-un-nouveau-record-en-2025
   type: rss
   found_from:
   - source: 'RSS feed: Reporterre — RSS principal'
-    context: Les emballages plastiques en forte augmentation malgré les promesses d'Emmanuel Macron — Trois associations de
-      défense de l'environnement dressent un bilan sévère des deux mandats d'Emmanuel Macron sur le front des emballages plastiques
-      à usage unique. Ils devaient disparaître à l'horizon 2040, en v
-    timestamp: '2026-12-09T15:57:44'
+    context: Les émissions liées aux industries fossiles ont atteint un nouveau record en 2025 — D'après une étude du groupe
+      de réflexion InfluenceMap, publiée le 9 décembre, les émissions mondiales de carbone liées aux fossiles ont atteint
+      un nouveau record en 2025. Au total, ces émissions, entraînées notamment
+    timestamp: '2026-12-11T19:02:21'
   seen_count: 1
   domain: reporterre.net
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
   metadata:
-    title: Les emballages plastiques en forte augmentation malgré les promesses d'Emmanuel Macron
+    title: Les émissions liées aux industries fossiles ont atteint un nouveau record en 2025
   suggested_action: follow_one_time
 - url: https://reporterre.net/Les-forets-francaises-stockent-moins-de-CO2-a-cause-de-mauvais-choix-politiques
   type: rss
@@ -142971,21 +143217,6 @@ candidates:
   metadata:
     title: 'Des trous géants au milieu des champs : l''agriculture intensive fait des ravages en Turquie'
   suggested_action: follow_one_time
-- url: https://reporterre.net/MaPrimeRenov-amputee-de-1-milliard-d-euros-L-Etat-abandonne-la-renovation-des-maisons-individuelles
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: 'MaPrimeRénov'' amputée de 1 milliard d''euros : « L''État abandonne la rénovation des maisons individuelles »
-      — Selon les informations obtenues par Reporterre, l''Agence nationale de l''habitat (Anah), qui pilote le plan de rénovation
-      des logements MaPrimeRénov'', doit voter le 9 décembre après-midi un bu'
-    timestamp: '2026-12-09T15:57:44'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
-  metadata:
-    title: 'MaPrimeRénov'' amputée de 1 milliard d''euros : « L''État abandonne la rénovation des maisons individuelles »'
-  suggested_action: follow_one_time
 - url: https://reporterre.net/Maladies-cardiovasculaires-diabete-hypertension-de-nouvelles-preuves-des-dangers-des
   type: rss
   found_from:
@@ -143061,21 +143292,20 @@ candidates:
   metadata:
     title: 'Météo France : « Dès vendredi, les températures repartent à la hausse »'
   suggested_action: follow_one_time
-- url: https://reporterre.net/Mettre-le-feu-a-l-Elysee-a-22-ans-le-militant-ecologiste-Ritchy-Thibault-en-proces-pour
+- url: https://reporterre.net/Mort-ou-vif-quatre-agriculteurs-probassines-juges-apres-le-saccage-du-domicile-d-un-ecologiste
   type: rss
   found_from:
   - source: 'RSS feed: Reporterre — RSS principal'
-    context: '« Mettre le feu à l''Élysée » : à 22 ans, le militant écologiste Ritchy Thibault en procès pour ses mots contre
-      l''État — Le militant écologiste Ritchy Thibault comparaît le 9 décembre pour avoir appelé à « mettre le feu à l''Élysée
-      » en marge d''un rassemblement lycéen. Après un mois en détention provi'
-    timestamp: '2026-12-09T15:57:44'
+    context: Comment un militant écologiste s'est retrouvé cible d'une expédition punitive par des agriculteurs probassines
+      — Le procès de quatre agriculteurs pour violences aggravées et le saccage d'un domicile d'un responsable d'une association
+      écologiste s'est tenu à La Rochelle le 10 décembre. Absents à l'au
+    timestamp: '2026-12-11T19:02:21'
   seen_count: 1
   domain: reporterre.net
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
   metadata:
-    title: '« Mettre le feu à l''Élysée » : à 22 ans, le militant écologiste Ritchy Thibault en procès pour ses mots contre
-      l''État'
+    title: Comment un militant écologiste s'est retrouvé cible d'une expédition punitive par des agriculteurs probassines
   suggested_action: follow_one_time
 - url: https://reporterre.net/Morts-de-la-canicule-Le-gros-du-probleme-c-est-le-logement
   type: rss
@@ -143229,6 +143459,22 @@ candidates:
   metadata:
     title: Pour 64 000 Français, l'automne a débuté sans eau potable au robinet
   suggested_action: follow_one_time
+- url: https://reporterre.net/On-avait-un-potager-on-l-a-retire-par-peur-de-la-contamination-une-pollution-a-la-dioxine
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« On avait un potager avant, mais avec tout ça, on l''a retiré » : les voisins de sites industriels face à l''angoisse
+      des pollutions — L''usine Refinal à Lomme, rattachée à Lille, est soupçonnée d''avoir provoqué une pollution à la dioxine
+      après des contrôles. Si l''entreprise nie catégoriquement avoir '
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '« On avait un potager avant, mais avec tout ça, on l''a retiré » : les voisins de sites industriels face à l''angoisse
+      des pollutions'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/On-va-rester-aussi-longtemps-que-possible-des-ecureuils-tentent-de-bloquer-l-A412
   type: rss
   found_from:
@@ -143258,6 +143504,21 @@ candidates:
   last_seen: '2026-11-21'
   metadata:
     title: 'Massacre en Méditerranée : le fléau des filets dérivants'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Ou-stocker-le-graphite-radioactif-d-anciens-reacteurs-nucleaires-5-600-tonnes-sans
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Où stocker le graphite radioactif d'anciens réacteurs nucléaires ? 5 600 tonnes sans solution — Que faire du
+      graphite radioactif des anciens réacteurs de la filière uranium naturel graphite gaz ( UNGG ) de Chinon, en Indre-et-Loire
+      ? Dans un avis publié le 4 décembre, l'Autorité environnementale (Ae
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Où stocker le graphite radioactif d'anciens réacteurs nucléaires ? 5 600 tonnes sans solution
   suggested_action: follow_one_time
 - url: https://reporterre.net/Oublies-par-leur-bailleur-ils-installent-des-stores-faits-maison-contre-la-canicule
   type: rss
@@ -143543,6 +143804,36 @@ candidates:
   last_seen: '2026-10-15'
   metadata:
     title: L'artiste derrière l'hymne des blocus lycéens est un opposant à Monsanto
+  suggested_action: follow_one_time
+- url: https://reporterre.net/RN-bolcheviques-Bollore-Hugues-Moutouh-l-ex-prefet-pousse-a-la-demission-qui-intimide-des
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Le préfet suspecté d'être une taupe du RN méprise les défenseurs de l'environnement — L'ancien préfet du Loiret
+      Hugues Moutouh, accusé d'être une taupe du RN , a démissionné. Homme politique, avocat, PDG ... Il a marqué le milieu
+      écologiste pour avoir défendu, ou dirigé, des entreprises faisant fi d
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Le préfet suspecté d'être une taupe du RN méprise les défenseurs de l'environnement
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Ralliement-a-LFI-les-militants-ecologistes-partages-entre-calcul-electoral-et-malaise
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Ralliement à LFI : « C''est peut-être à nous, Les Écologistes, de rendre Mélenchon plus fréquentable » — Les
+      Verts doivent valider l''alliance électorale négociée avec LFI à partir de ce jeudi. Si de nombreux députés la soutiennent,
+      d''autres la jugent prématurée ou regrettent qu''un rapprochement avec '
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: 'Ralliement à LFI : « C''est peut-être à nous, Les Écologistes, de rendre Mélenchon plus fréquentable »'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Ramassis-de-gauchistes-Marine-Le-Pen-veut-couper-les-subventions-de-la-Ligue-des-droits-de-l-Homme-et-d-autres-associations
   type: rss
@@ -143891,6 +144182,36 @@ candidates:
   metadata:
     title: '« Tous en sont atteints » : un champignon décime les frênes'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Tous-les-ingredients-d-une-crise-alimentaire-mondiale-majeure-sont-reunis
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Tous les ingrédients d'une « crise alimentaire mondiale majeure » sont réunis — Les guerres et le blocage du
+      détroit d'Ormuz, conjugués aux conséquences du dérèglement climatique et à un épisode El Niño de « très forte intensité
+      », font craindre un choc sur le système alimentaire mondial. Prix des e
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Tous les ingrédients d'une « crise alimentaire mondiale majeure » sont réunis
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Trois-requetes-a-ChatGPT-consomment-autant-d-electricite-que-de-recharger-un-smartphone
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Trois requêtes à ChatGPT consomment autant d'électricité que de recharger un smartphone — Une étude publiée le
+      9 décembre par OpenAI dissipe un peu le brouillard autour de la consommation électrique du modèle d'intelligence artificielle
+      le plus utilisé au monde. En moyenne, une demande adressée en j
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Trois requêtes à ChatGPT consomment autant d'électricité que de recharger un smartphone
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Un-Commun-accord-de-Jean-Marc-Jancovici-des-citoyens-motives-qui-craignent-d-etre-ignores
   type: rss
   found_from:
@@ -144026,6 +144347,21 @@ candidates:
   metadata:
     title: Un lobbyiste demande à l'UE d'abandonner ses objectifs climatiques au profit de l'IA
   suggested_action: follow_one_time
+- url: https://reporterre.net/Un-orchestre-anti-Bollore-bloque-le-Relay-de-la-gare-de-Lyon
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Un orchestre anti-Bolloré bloque le Relay de la gare de Lyon — À l'aide d'un orchestre, des activistes ont bloqué
+      le magasin Relay de la gare de Lyon à Paris, propriété et vitrine idéologique du milliardaire d'extrême droite Vincent
+      Bolloré. Paris, reportage La musique de Star Wars résonne dans tout
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: Un orchestre anti-Bolloré bloque le Relay de la gare de Lyon
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Un-passage-en-force-inadmissible-l-enquete-publique-sur-Cigeo-commence
   type: rss
   found_from:
@@ -144070,6 +144406,21 @@ candidates:
   last_seen: '2026-10-29'
   metadata:
     title: Un projet photovoltaïque d'Enercoop électrise un village du Lubéron
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Un-sac-Vuitton-contre-de-la-soupe-de-courges-l-hiver-2027-vu-par-Alessandro-Pignocchi
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« Un sac Vuitton contre de la soupe de courges » : l''hiver 2027 vu par Alessandro Pignocchi — Et si l''hiver
+      2026-2027 devenait le point de départ d''un mouvement mondial qui sauve l''Humanité et préserve le vivant ? Alessandro
+      Pignocchi imagine ce futur possible, tandis que blocages et révoltes se pou'
+    timestamp: '2026-12-11T19:02:21'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+  metadata:
+    title: '« Un sac Vuitton contre de la soupe de courges » : l''hiver 2027 vu par Alessandro Pignocchi'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Une-honte-8-dauphins-du-Marineland-d-Antibes-transferes-vers-l-Espagne
   type: rss

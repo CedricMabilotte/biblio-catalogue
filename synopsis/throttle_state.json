@@ -3,9 +3,9 @@
     "Infokiosques.net — nouveautés": {
       "url": "https://infokiosques.net/",
       "domain": "infokiosques.net",
-      "last_fetch": "2026-12-07T12:42:29Z",
-      "last_fetch_attempts": 29,
-      "last_doc_count": 49,
+      "last_fetch": "2026-12-11T19:02:05Z",
+      "last_fetch_attempts": 30,
+      "last_doc_count": 45,
       "consecutive_low_yield": 0,
       "current_interval_days": 3,
       "last_status_code": 200,
@@ -324,8 +324,8 @@
     "Reporterre — RSS principal": {
       "url": "https://reporterre.net/spip.php?page=backend",
       "domain": "reporterre.net",
-      "last_fetch": "2026-12-09T15:58:06Z",
-      "last_fetch_attempts": 56,
+      "last_fetch": "2026-12-11T19:02:51Z",
+      "last_fetch_attempts": 57,
       "last_doc_count": 30,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
@@ -341,8 +341,8 @@
     "Lundi.am — RSS principal": {
       "url": "https://lundi.am/spip.php?page=backend",
       "domain": "lundi.am",
-      "last_fetch": "2026-12-09T15:58:40Z",
-      "last_fetch_attempts": 56,
+      "last_fetch": "2026-12-11T19:03:36Z",
+      "last_fetch_attempts": 57,
       "last_doc_count": 10,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
@@ -1324,7 +1324,7 @@
     "infokiosques.net": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-04T04:06:31Z",
+      "robots_txt_cached_at": "2026-12-11T19:01:38Z",
       "robots_disallow": [
         "/ecrire/",
         "/lib/",
@@ -1338,7 +1338,7 @@
     "www.boell.de": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-04T04:06:47Z",
+      "robots_txt_cached_at": "2026-12-11T19:02:05Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1387,7 +1387,7 @@
     "libcom.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-04T04:06:48Z",
+      "robots_txt_cached_at": "2026-12-11T19:02:06Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1429,7 +1429,7 @@
     "crimethinc.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-04T04:06:48Z",
+      "robots_txt_cached_at": "2026-12-11T19:02:06Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1438,7 +1438,7 @@
     "cras31.info": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-04T04:06:48Z",
+      "robots_txt_cached_at": "2026-12-11T19:02:07Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1447,7 +1447,7 @@
     "theanarchistlibrary.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-04T04:06:49Z",
+      "robots_txt_cached_at": "2026-12-11T19:02:07Z",
       "robots_disallow": [
         "/edit/",
         "/bookbuilder/",
@@ -1462,7 +1462,7 @@
     "archive.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-04T04:06:49Z",
+      "robots_txt_cached_at": "2026-12-11T19:02:07Z",
       "robots_disallow": [
         "/control/",
         "/report/"
@@ -1694,7 +1694,7 @@
       "robots_txt_cached_at": "2026-11-13T10:35:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-09T15:58:40Z",
+      "robots_unavailable_at": "2026-12-11T19:03:36Z",
       "robots_unavailable_reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>"
     },
     "www.sinpermiso.info": {
@@ -1848,11 +1848,11 @@
     "www.celag.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-11-13T10:35:59Z",
+      "robots_txt_cached_at": "2026-12-11T19:03:37Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-09T15:58:41Z",
-      "robots_unavailable_reason": "HTTP 502"
+      "robots_unavailable_at": null,
+      "robots_unavailable_reason": null
     },
     "www.kpa.or.id": {
       "last_request_at": null,

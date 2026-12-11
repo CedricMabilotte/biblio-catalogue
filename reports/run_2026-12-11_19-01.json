@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-11_19-01",
+  "sources_scanned": 1,
+  "documents_found": 4,
+  "documents_scored": 4,
+  "documents_downloaded": 0,
+  "results": [
+    {
+      "url": "https://infokiosques.net/IMG/pdf/ces_evenements-cahier.pdf",
+      "filename": "ces_evenements-cahier.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — nouveautés",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Ces \"événements\"... qui n’existent pas ! (cahier) (PDF)",
+      "context_seen": "formats: · HTML · Ces \"événements\"... qui n’existent pas ! (cahier) (PDF) · Ces \"événements\"... qui n’existent pas ! (page par page) (PDF)",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/evenement_brune-1.pdf",
+      "filename": "evenement_brune-1.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — nouveautés",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Ces \"événements\"... qui n’existent pas ! (page par page) (PDF)",
+      "context_seen": "formats: · HTML · Ces \"événements\"... qui n’existent pas ! (cahier) (PDF) · Ces \"événements\"... qui n’existent pas ! (page par page) (PDF)",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/le_comportement_des_militant_e_s_face_aux_medias-cahier-avril2006-10pa4.pdf",
+      "filename": "le_comportement_des_militant_e_s_face_aux_medias-cahier-avril2006-10pa4.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — nouveautés",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Le comportement des militant-e-s face aux médias - version cahier (PDF)",
+      "context_seen": "formats: · HTML · Le comportement des militant-e-s face aux médias - version cahier (PDF) · Le comportement des militant-e-s face aux médias - version page par page (PDF)",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/le_comportement_des_militant_e_s_face_aux_medias-pageparpage-avril2006-20pa5.pdf",
+      "filename": "le_comportement_des_militant_e_s_face_aux_medias-pageparpage-avril2006-20pa5.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — nouveautés",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Le comportement des militant-e-s face aux médias - version page par page (PDF)",
+      "context_seen": "formats: · HTML · Le comportement des militant-e-s face aux médias - version cahier (PDF) · Le comportement des militant-e-s face aux médias - version page par page (PDF)",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    }
+  ],
+  "interrupted": null,
+  "claude_session_limit_hit": false
+}
