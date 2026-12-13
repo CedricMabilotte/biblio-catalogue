@@ -1,0 +1,1351 @@
+{
+  "date": "2026-12-13_17-02",
+  "sources_scanned": 7,
+  "documents_found": 67,
+  "documents_scored": 67,
+  "documents_downloaded": 0,
+  "results": [
+    {
+      "url": "https://infokiosques.net/IMG/pdf/releve-provisoire-a5-20p-nb-pageparpage.pdf",
+      "filename": "releve-provisoire-a5-20p-nb-pageparpage.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — Écologie radicale",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Relevé provisoire de nos griefs contre le despotisme de la vitesse - version page par page (PDF)",
+      "context_seen": "formats: · HTML · Relevé provisoire de nos griefs contre le despotisme de la vitesse - version page par page (PDF) · Relevé provisoire de nos griefs - version cahier (PDF) · sur le site web",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/servitude_ecologique_48pa5-pageparpage.pdf",
+      "filename": "servitude_ecologique_48pa5-pageparpage.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — Écologie radicale",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Servitude écologique - version page par page (PDF)",
+      "context_seen": "formats: · HTML · Servitude écologique - version page par page (PDF) · Servitude écologique (cahier) (PDF) · sur le site web",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/manuel_antipub_montpellierain-cahier.pdf",
+      "filename": "manuel_antipub_montpellierain-cahier.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — Anticapitalisme",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Le petit manuel anti-pub montpelliérain (cahier) (PDF)",
+      "context_seen": "formats: · HTML · Le petit manuel anti-pub montpelliérain (cahier) (PDF) · Le petit manuel anti-pub montpelliérain (page poar page) (PDF)",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/manuel_antipub_montpellierain-pageparpage.pdf",
+      "filename": "manuel_antipub_montpellierain-pageparpage.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — Anticapitalisme",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Le petit manuel anti-pub montpelliérain (page poar page) (PDF)",
+      "context_seen": "formats: · HTML · Le petit manuel anti-pub montpelliérain (cahier) (PDF) · Le petit manuel anti-pub montpelliérain (page poar page) (PDF)",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/enfermement_administratif_dispositif_colonial-fev2026-pageparpage-20pa5-.pdf",
+      "filename": "enfermement_administratif_dispositif_colonial-fev2026-pageparpage-20pa5-.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — Anticolonialismes",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· L’enfermement administratif, un dispositif colonial - version page par page (PDF)",
+      "context_seen": "formats: · HTML · L’enfermement administratif, un dispositif colonial - version audio mp3 (MP3) · L’enfermement administratif, un dispositif colonial - version page par page (PDF) · L’enfermement administratif, un dispositif colonial - version cahier (PDF) · sur le site web",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/enfermement_administratif_dispositif_colonial-fev2026-cahier-10pa4.pdf",
+      "filename": "enfermement_administratif_dispositif_colonial-fev2026-cahier-10pa4.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — Anticolonialismes",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· L’enfermement administratif, un dispositif colonial - version cahier (PDF)",
+      "context_seen": "formats: · HTML · L’enfermement administratif, un dispositif colonial - version audio mp3 (MP3) · L’enfermement administratif, un dispositif colonial - version page par page (PDF) · L’enfermement administratif, un dispositif colonial - version cahier (PDF) · sur le site web",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/boll.paper_the-elephant_in_the-room.pdf",
+      "filename": "boll.paper_the-elephant_in_the-room.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — Agriculture & Food (EN topic)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "pdf",
+      "context_seen": "The Elephant in the Room - Environmental Racism in Germany pdf",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/trans-generosity_0.pdf",
+      "filename": "trans-generosity_0.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — Agriculture & Food (EN topic)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "pdf",
+      "context_seen": "Trans-Generosity pdf",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/political-manifesto.pdf",
+      "filename": "political-manifesto.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — Agriculture & Food (EN topic)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "pdf",
+      "context_seen": "Political Manifesto on Trans Care pdf",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/en_print_colombia_peace_conference_2026_mural_optimised-1-1.pdf",
+      "filename": "en_print_colombia_peace_conference_2026_mural_optimised-1-1.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — Agriculture & Food (EN topic)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "English (pdf)",
+      "context_seen": "Defending Peace in Colombia English (pdf) Spanish (pdf)",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/es_accesible_conferencia-paz-colombia_2026_mural.pdf",
+      "filename": "es_accesible_conferencia-paz-colombia_2026_mural.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — Agriculture & Food (EN topic)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Spanish (pdf)",
+      "context_seen": "Defending Peace in Colombia English (pdf) Spanish (pdf)",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/boll.paper_der_elefant_im_raum.pdf",
+      "filename": "boll.paper_der_elefant_im_raum.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — publications DE (deep crawl)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "pdf",
+      "context_seen": "Der Elefant im Raum – Umweltrassismus in Deutschland pdf",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "de",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/hbs_info_26_12-02.pdf",
+      "filename": "hbs_info_26_12-02.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — publications DE (deep crawl)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "pdf",
+      "context_seen": "böll.programm pdf",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "de",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/trans-generosity_0.pdf",
+      "filename": "trans-generosity_0.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — publications DE (deep crawl)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "pdf",
+      "context_seen": "Trans-Generosity pdf",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "de",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/political-manifesto.pdf",
+      "filename": "political-manifesto.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — publications DE (deep crawl)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "pdf",
+      "context_seen": "Politisches Manifest zu Trans Care pdf",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "de",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/policypaper_zukunftsfaehige_soziale-netzwerke_gemeinwohlorientiert_skalieren.pdf",
+      "filename": "policypaper_zukunftsfaehige_soziale-netzwerke_gemeinwohlorientiert_skalieren.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — publications DE (deep crawl)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "pdf",
+      "context_seen": "Zukunftsfähige soziale Netzwerke gemeinwohlorientiert skalieren pdf",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "de",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-11/boell.schriften-erneuerung-der-sozialpolitik.pdf",
+      "filename": "boell.schriften-erneuerung-der-sozialpolitik.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — publications DE (deep crawl)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "pdf",
+      "context_seen": "Erneuerung der Sozialpolitik pdf",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "de",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/de_barrierearm_kolumbien-friedenskonferenz_2026_mural.pdf",
+      "filename": "de_barrierearm_kolumbien-friedenskonferenz_2026_mural.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — publications DE (deep crawl)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "German (pdf)",
+      "context_seen": "Den Frieden in Kolumbien verteidigen German (pdf) Spanish (pdf)",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "de",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/es_accesible_conferencia-paz-colombia_2026_mural.pdf",
+      "filename": "es_accesible_conferencia-paz-colombia_2026_mural.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — publications DE (deep crawl)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Spanish (pdf)",
+      "context_seen": "Den Frieden in Kolumbien verteidigen German (pdf) Spanish (pdf)",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "de",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/boll.paper_the-elephant_in_the-room.pdf",
+      "filename": "boll.paper_the-elephant_in_the-room.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — publications DE (deep crawl)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "pdf",
+      "context_seen": "The Elephant in the Room - Environmental Racism in Germany pdf",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "de",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://www.boell.de/sites/default/files/2026-12/en_print_colombia_peace_conference_2026_mural_optimised-1-1.pdf",
+      "filename": "en_print_colombia_peace_conference_2026_mural_optimised-1-1.pdf",
+      "format": "pdf",
+      "source": "Böll Stiftung — publications DE (deep crawl)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "English (pdf)",
+      "context_seen": "Defending Peace in Colombia English (pdf) Spanish (pdf)",
+      "bib": {
+        "doc_date": "2026",
+        "lang": "de",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://theanarchistlibrary.org/library/ziq-anarchy-vs-archy-no-justified-authority.pdf",
+      "filename": "ziq-anarchy-vs-archy-no-justified-authority.pdf",
+      "format": "pdf",
+      "source": "The Anarchist Library — OPDS (new releases)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Anarchy Vs. Archy: No Justified Authority",
+      "context_seen": "ziq — Or Why Chomsky Is Wrong",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://theanarchistlibrary.org/library/claire-bella-einsamhund-the-she-wolf-and-her-own.pdf",
+      "filename": "claire-bella-einsamhund-the-she-wolf-and-her-own.pdf",
+      "format": "pdf",
+      "source": "The Anarchist Library — OPDS (new releases)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "The She-Wolf And Her Own",
+      "context_seen": "Wulfinna — https://ignitedindark.wordpress.com/2020/09/29/the-she-wolf-and-her-own/",
+      "bib": {
+        "doc_date": "2020",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/12.format.AppTheEffectsOfLandReformOnTheAgricultureRetailingIndustrial/12.format.AppTheEffectsOfLandReformOnTheAgricultureRetailingIndustrial.pdf",
+      "filename": "12.format.AppTheEffectsOfLandReformOnTheAgricultureRetailingIndustrial.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "12.format. App The Effects Of Land Reform On The Agriculture Retailing Industrial",
+      "context_seen": "© Impact Journals — The land distribution in Zimbabwe after colonization was well inclined to the white settlers and the black majorities were driven to stay in reserves, that were meant to disempower people and unfortunately these areas were infertile and this was part of the plan by whites to control blacks which later led to land reform. This was followed by a drop in the economic performance…",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/landordeathpeasa0000blan/landordeathpeasa0000blan.pdf",
+      "filename": "landordeathpeasa0000blan.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Land or death; the peasant struggle in Peru",
+      "context_seen": "Blanco, Hugo — 178 p. 22 cm, Includes bibliographical references",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/18IJELSAUG20173AtlanticMarinerBenjaminFranklin/18IJELSAUG20173AtlanticMarinerBenjaminFranklin.pdf",
+      "filename": "18IJELSAUG20173AtlanticMarinerBenjaminFranklin.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "18 IJELS AUG 2017 3 Atlantic Mariner Benjamin Franklin",
+      "context_seen": "The enclosure of the Atlantic Commons has included the most basic human needs of survival from land and water to seeds and genomes—all in the name of capital profit. In this essay, I explore how our contemporary leaders have lost the sagacity of our US Constitutional Founders who knew that civic duty and public virtue were necessary requisites to liberty and democracy. I argue that Founding Fathe…",
+      "bib": {
+        "doc_date": "2017",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/31761116355280/31761116355280.pdf",
+      "filename": "31761116355280.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Annotated standing orders of the House of Commons = Règlement annoté de la Chambre des communes",
+      "context_seen": "Canada. Parliament. House of Commons — v. (various pagings) ; 28 cm, Text in English and French",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/24-09-2022-1664015374-6-impact-ijranss-6.-ijranss-patterns-of-change-among-the-j/24-09-2022-1664015374-6-impact-ijranss-6.-ijranss-patterns-of-change-among-the-j.pdf",
+      "filename": "24-09-2022-1664015374-6-impact-ijranss-6.-ijranss-patterns-of-change-among-the-j.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "24 09 2022 1664015374 6 IMPACT IJRANSS 6. IJRANSS PATTERNS OF CHANGE AMONG THE JATSAS GLEANED FROM ARABIC AND PERSIAN SOURCES",
+      "context_seen": "@impact — The Jats belong to a peasant community widely distributed in fertile regions of northern and north-west India. They underwent a prolonged process of change and social transformation over a period of eight centuries. Their journey from pastor alism to cultivation had been attentively observed by a series of travellers and court historians of medieval period. This paper aims to study the…",
+      "bib": {
+        "doc_date": "2022",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/tapas-io-329472-the-forestwife/tapas-io-329472-the-forestwife.pdf",
+      "filename": "tapas-io-329472-the-forestwife.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "The Forestwife",
+      "context_seen": "libertylovelearning — The kings and queens were satisfied ruling in their large palaces. They thought, falsely, that their people loved them. The people were struggling to scrape by with their poverty and their oppression. But the Forest glowed beyond the fields and villages. The Forest that was the only thing the nobles feared.  For it's powers and it's magic did not belong to them.  But the you…",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/aphis_OK150009_AC_7060_Ray_Range_Redacted/aphis_OK150009_AC_7060_Ray_Range_Redacted.pdf",
+      "filename": "aphis_OK150009_AC_7060_Ray_Range_Redacted.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "OK150009 AC 7060 Ray Range Redacted",
+      "context_seen": "OK150009 AC 7060 Ray Range Redacted",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/aphis_22-c-0018_05-13-2004/aphis_22-c-0018_05-13-2004.pdf",
+      "filename": "aphis_22-c-0018_05-13-2004.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "22 c 0018 05 13 2004",
+      "context_seen": "22 c 0018 05 13 2004",
+      "bib": {
+        "doc_date": "2004",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/aphis_22-c-0018_10-06-2004/aphis_22-c-0018_10-06-2004.pdf",
+      "filename": "aphis_22-c-0018_10-06-2004.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "22 c 0018 10 06 2004",
+      "context_seen": "22 c 0018 10 06 2004",
+      "bib": {
+        "doc_date": "2004",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/aphis_74-r-0094_09-30-2003/aphis_74-r-0094_09-30-2003.pdf",
+      "filename": "aphis_74-r-0094_09-30-2003.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "74 r 0094 09 30 2003",
+      "context_seen": "74 r 0094 09 30 2003",
+      "bib": {
+        "doc_date": "2003",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/aphis_CO120015_William_Lee/aphis_CO120015_William_Lee.pdf",
+      "filename": "aphis_CO120015_William_Lee.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "CO120015 William Lee",
+      "context_seen": "CO120015 William Lee",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/aphis_NY10243-AC_Copa_Airlines_7060_Redacted/aphis_NY10243-AC_Copa_Airlines_7060_Redacted.pdf",
+      "filename": "aphis_NY10243-AC_Copa_Airlines_7060_Redacted.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "NY10243 AC, Copa Airlines, 7060 Redacted",
+      "context_seen": "NY10243 AC, Copa Airlines, 7060 Redacted",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/aphis_NY120156-AC_Complaint_Redacted/aphis_NY120156-AC_Complaint_Redacted.pdf",
+      "filename": "aphis_NY120156-AC_Complaint_Redacted.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "NY120156 AC Complaint Redacted",
+      "context_seen": "NY120156 AC Complaint Redacted",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/tapas-io-195352-forget-me-not6/tapas-io-195352-forget-me-not6.pdf",
+      "filename": "tapas-io-195352-forget-me-not6.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Forget Me Not",
+      "context_seen": "Knight Of Asira — A young princess torn between two men, during an unforgiving war. Archived from Tapas (tapas.io) on 2026-10-08 with tapas-archive, ahead of the Tapas shutdown. The zip holds every free episode that was readable, comments, series.json metadata and an offline viewer (open index.html). All content belongs to its creators.",
+      "bib": {
+        "doc_date": "2026-10-08",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/peasantchinaintr0000shue/peasantchinaintr0000shue.pdf",
+      "filename": "peasantchinaintr0000shue.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Peasant China in transition : the dynamics of development toward socialism, 1949-1956",
+      "context_seen": "Shue, Vivienne — xvi, 394 pages ; 24 cm, Includes bibliographical references (pages 347-385) and index",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/aphis_NE11016-AC_L._Hager_7060/aphis_NE11016-AC_L._Hager_7060.pdf",
+      "filename": "aphis_NE11016-AC_L._Hager_7060.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "NE11016 AC L. Hager 7060",
+      "context_seen": "NE11016 AC L. Hager 7060",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/developmentsinbr0000unse_t9q9/developmentsinbr0000unse_t9q9.pdf",
+      "filename": "developmentsinbr0000unse_t9q9.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Developments in British politics 5",
+      "context_seen": "418p. ; 23 cm, Previous ed.: 1993, Includes bibliography and index",
+      "bib": {
+        "doc_date": "1993",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1279218-1001/op1279218-1001.pdf",
+      "filename": "op1279218-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Boundary Commission (England) : provisional recommendations for parliamentary constituency boundaries in Shropshire",
+      "context_seen": "Boundary Commission for England — Contains public sector information licensed under the Open Government Licence v3.0. 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1254131-1001/op1254131-1001.pdf",
+      "filename": "op1254131-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Return of proceedings of Irish Land Commission under Land Law (Ireland) Act, 1881, December 1899",
+      "context_seen": "In: Parliamentary Papers, Session 1900, Vol. LXX, p.31 Parliamentary papers vol. barcode: 00363655 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1254137-1001/op1254137-1001.pdf",
+      "filename": "op1254137-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Return of proceedings of Irish Land Commission under Land Law (Ireland) Act, 1881, June 1900",
+      "context_seen": "In: Parliamentary Papers, Session 1900, Vol. LXX, p.91 Parliamentary papers vol. barcode: 00363655 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1254205-1001/op1254205-1001.pdf",
+      "filename": "op1254205-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Bill to amend sub-section (1) of section nine of the Purchase of Land (Ireland) Act, 1891, and sub-section (2) of section forty-three of the Land Law (Ireland) Act, 1896",
+      "context_seen": "In: Parliamentary Papers, Session 1901, Vol. IV, p.107 Parliamentary papers vol. barcode: 00363668 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1254218-1001/op1254218-1001.pdf",
+      "filename": "op1254218-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Bill to provide a further remedy for enforcing the Ulster Tenant Right Custom in cases of sale thereunder",
+      "context_seen": "In: Parliamentary Papers, Session 1901, Vol. IV, p.731 Parliamentary papers vol. barcode: 00363668 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1254622-1001/op1254622-1001.pdf",
+      "filename": "op1254622-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Return of payments to the Local Taxation (Ireland) Account and other Exchequer Grants which form the constituent parts of the Guarantee Fund under 54 & 55 Vict. c. 48. s.5, and 61 & 62 Vict. c. 37.s.58, as proposed to be amended by the Irish Land Bill, 1903",
+      "context_seen": "In: Parliamentary Papers, Session 1903, Vol. LVII, p.367 Parliamentary papers vol. barcode: 00363772 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1254625-1001/op1254625-1001.pdf",
+      "filename": "op1254625-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Monthly returns of proceedings under the Land Law (Ireland) Acts, the Labourers (Ireland) Acts, and the Purchase of Land (Ireland) Acts : 1903: January to April",
+      "context_seen": "In: Parliamentary Papers, Session 1903, Vol. LVII, p.403 Parliamentary papers vol. barcode: 00363772 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1254895-1001/op1254895-1001.pdf",
+      "filename": "op1254895-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Treasury rules and regulations dated 14th April 1905, under the Irish Land Act, 1903",
+      "context_seen": "In: Parliamentary Papers, Session 1905, Vol. LXV, p.565 Parliamentary papers vol. barcode: 00363843 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1255459-1001/op1255459-1001.pdf",
+      "filename": "op1255459-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Monthly returns of proceedings under the Land Law (Ireland) Acts, the Labourers (Ireland) Acts, and the Purchase of Land (Ireland) Acts : 1907: July to December",
+      "context_seen": "In: Parliamentary Papers, Session 1908, Vol. XC, p.959 Parliamentary papers vol. barcode: 00363960 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1255479-1001/op1255479-1001.pdf",
+      "filename": "op1255479-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Return showing the average number of years' Purchase under the Ashbourne Act for the years 1901 and 1902, and under the Act of 1903 to the 31st July 1908, in the different counties of Ireland",
+      "context_seen": "In: Parliamentary Papers, Session 1908, Vol. XC, p.1411 Parliamentary papers vol. barcode: 00363960 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1252089-1001/op1252089-1001.pdf",
+      "filename": "op1252089-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Land Law (Ireland) Act, 1881, and Purchase of Land (Ireland) Act, 1885 : volume III: index",
+      "context_seen": "Great Britain. Royal Commission on the Land Law (Ireland) Act, 1881 and the Purchase of Land Ireland Act 1885 — In: Parliamentary Papers, Session 1887, Vol. XXVI, p.1109 1833-1899 Parliamentary papers vol. barcode: 00363184 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1252415-1001/op1252415-1001.pdf",
+      "filename": "op1252415-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Bill to establish Local Registries of Titles to Land in Ireland",
+      "context_seen": "In: Parliamentary Papers, Session 1889, Vol. V, p.1 Cockton Parliamentary papers vol. barcode: 00363243 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1256458-1001/op1256458-1001.pdf",
+      "filename": "op1256458-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Returns of proceedings under the 'Land Law Acts,' 'the Labourers (Ireland) Acts, 1883-1891,' and 'the Land Purchase Acts' : 1914: January and February",
+      "context_seen": "In: Parliamentary Papers, Session 1914, Vol. LXV, p.925 Parliamentary papers vol. barcode: 00364199 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/op1265523-1001/op1265523-1001.pdf",
+      "filename": "op1265523-1001.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Common land",
+      "context_seen": "Great Britain. Royal Commission, Jennings, W.Ivor — Contains public sector information licensed under the Open Government Licence v3.0. Chairman: Jennings,W.Ivor Minutes of evidence, first - twelfth days Ford Select List, 1955-1964 1 Explore this and other items from our digitised collections on the University of Southampton Digital Library.",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/disablingglobali0000hart/disablingglobali0000hart.pdf",
+      "filename": "disablingglobali0000hart.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Disabling globalization : places of power in post-apartheid South Africa",
+      "context_seen": "Hart, Gillian Patricia — xi, 385 pages : 23 cm, Includes bibliographical references (pages 350-372) and index",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/perioddiaries0000unse/perioddiaries0000unse.pdf",
+      "filename": "perioddiaries0000unse.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Minutes of proceedings on the Licensing (Young Persons) Bill",
+      "context_seen": "Great Britain. Parliament (Session 1999-2000). House of Commons. Standing Committee C — 3 pages ; 30 cm, Published as 363 of the House of Commons paper series",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/firearm-tokugawa/firearm-tokugawa.pdf",
+      "filename": "firearm-tokugawa.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "The Social Life of Firearms in Tokugawa Japan",
+      "context_seen": "David L. Howell — An essay from the Journal of Japanese Studies about firearms in Tokugawa Japan.",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/guidetoelectorso00brot/guidetoelectorso00brot.pdf",
+      "filename": "guidetoelectorso00brot.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "A guide to the electors of Great Britain upon the accession of a new king, and the immediate prospect of a new Parliament",
+      "context_seen": "Brother Elector — viii, 48 p. 21 cm, Signed: Brother Elector",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/five-famous-suktams-fromthe-vedas-combined-compressed-with-hyperlinks/five-famous-suktams-fromthe-vedas-combined-compressed-with-hyperlinks.pdf",
+      "filename": "five-famous-suktams-fromthe-vedas-combined-compressed-with-hyperlinks.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Five Famous Suktams Fromthe Vedas Combined Compressed With Hyperlinks",
+      "context_seen": "Dr. M. Thirumaleshwar — “Five Famous Suktams from the Vedas - Combined” by Dr. M. Thirumaleshwar is a free eBook, preserved on Archive.org for eternal access, compiling five essential Vedic hymns for easy reference. This work explores: Purusha Suktam Sri Suktam Devi Suktam Medha Suktam Nasadiya Suktam Each Suktam features Sanskrit Shlokas, English translations, insightful commentaries, and links…",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/feudalism_and_capitalism_in_the_philippines/feudalism_and_capitalism_in_the_philippines.pdf",
+      "filename": "feudalism_and_capitalism_in_the_philippines.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Feudalism and Capitalism in the Philippines: Trends and Implications",
+      "context_seen": "Temario C. Rivera, Merlin M. Magallona, Rigoberto D. Tiglao, Ernesto M. Valencia, Alex R. Magno — A compilation of works by Filipino scholars (\"representing a fairly broad political spectrum\") on the semifeudal question and related issues. First printing, 1982 Second printing, 1984 Scanned August 2025 I scanned this book with my phone and in something of a rush, so my apologies for the poor quali…",
+      "bib": {
+        "doc_date": "1982",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/hidronimialacustrepiedrablanca/hidronimialacustrepiedrablanca.pdf",
+      "filename": "hidronimialacustrepiedrablanca.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Hidronimia Lacustre Puerto Piedra Blanca",
+      "context_seen": "Carlos Ariel Solari — Historia de la Navegación - Lago Nahuel Huapi - Bariloche - Argentina",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/frompariahtopatr0000gagl/frompariahtopatr0000gagl.pdf",
+      "filename": "frompariahtopatr0000gagl.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "From pariah to patriot; the changing image of the German peasant, 1770-1840",
+      "context_seen": "Gagliardo, John G — xii, 338 pages 24 cm, Includes bibliographical references (pages 307-325)",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/fortress-license/fortress-license.pdf",
+      "filename": "fortress-license.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Fortress License",
+      "context_seen": "David O'Sullivan — A canonical public release of the Fortress License  by David O’Sullivan (Spiral Path). This license family governs the ethical, open, and enforceable use of Spiral Path materials across text, figures, code, data, models, and derivatives. It embeds custodianship, attribution, share-alike terms, and Government/Public-Use addenda (Pay-or-Publish and transparency hooks).  Attributi…",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/historyofreformb0000mole/historyofreformb0000mole.pdf",
+      "filename": "historyofreformb0000mole.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "The history of the Reform bill of 1832",
+      "context_seen": "Molesworth, William Nassau, 1816-1890 — xii, 354 pages 22 cm, Reprint of the 1865 ed",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/hiv_kinship_final/hiv_kinship_final.pdf",
+      "filename": "hiv_kinship_final.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "HIV+ Kinship ritual meditation",
+      "context_seen": "Nicholas C Howell — A creative commons–licensed ritual set and creed for living with HIV, by Nicholas C Howell. Includes art, affirmations, and daily practices of integration and resilience.",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/housebillserial38nort/housebillserial38nort.pdf",
+      "filename": "housebillserial38nort.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "House bill [serial]",
+      "context_seen": "North Carolina. General Assembly. House of Commons — Description based on: Ses. 1856-'7, no. 17; title from caption, Nos. have also distinctive titles, Printers vary, Some lack numbering",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/housebillserial39nort/housebillserial39nort.pdf",
+      "filename": "housebillserial39nort.pdf",
+      "format": "pdf",
+      "source": "Archive.org — commons / enclosure / agrarian (strict)",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "House bill [serial]",
+      "context_seen": "North Carolina. General Assembly. House of Commons — Description based on: Ses. 1856-'7, no. 17; title from caption, Nos. have also distinctive titles, Printers vary, Some lack numbering",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    }
+  ],
+  "interrupted": null,
+  "claude_session_limit_hit": false
+}
