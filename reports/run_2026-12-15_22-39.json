@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-15_22-39",
+  "sources_scanned": 1,
+  "documents_found": 6,
+  "documents_scored": 6,
+  "documents_downloaded": 0,
+  "results": [
+    {
+      "url": "https://archive.org/download/Community_Land_Trust_Legal_Perspective/Community_Land_Trust_Legal_Perspective.pdf",
+      "filename": "Community_Land_Trust_Legal_Perspective.pdf",
+      "format": "pdf",
+      "source": "Archive.org — community land trusts & housing commons",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Community Land Trust Legal Perspective",
+      "context_seen": "Community Land Trust Legal Perspective",
+      "bib": {
+        "doc_date": "",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/fp_Radical_Routes_directory_2004/fp_Radical_Routes_directory_2004.pdf",
+      "filename": "fp_Radical_Routes_directory_2004.pdf",
+      "format": "pdf",
+      "source": "Archive.org — community land trusts & housing commons",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Radical Routes directory 2004",
+      "context_seen": "Radical Routes directory 2004",
+      "bib": {
+        "doc_date": "2004",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/gov.uscourts.miwd.54696/gov.uscourts.miwd.54696.pdf",
+      "filename": "gov.uscourts.miwd.54696.pdf",
+      "format": "pdf",
+      "source": "Archive.org — community land trusts & housing commons",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Kindt v. Kalamazoo Breakthrough Consumer Housing Cooperative",
+      "context_seen": "This item represents a case in PACER, the U.S. Government's website for federal case data. If you wish to see the entire case, please consult PACER directly.",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/gov.uscourts.mied.283866/gov.uscourts.mied.283866.pdf",
+      "filename": "gov.uscourts.mied.283866.pdf",
+      "format": "pdf",
+      "source": "Archive.org — community land trusts & housing commons",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "gov.uscourts.mied.283866",
+      "context_seen": "Click here to see available docket information and document downloads for this case. If you need the complete docket, you should consult PACER directly.",
+      "bib": {
+        "doc_date": "",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/micro_IA40385003_0159/micro_IA40385003_0159.pdf",
+      "filename": "micro_IA40385003_0159.pdf",
+      "format": "pdf",
+      "source": "Archive.org — community land trusts & housing commons",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "United Housing Foundation, Inc. v. Forman, 421 U.S. 837 (1975) (No. 74-157)",
+      "context_seen": "Supreme Court of the United States — Case name: United Housing Foundation, Inc. v. Forman Opinion filed: 1975-10-06 Docket No.: 74-157 Citations: • 44 L. Ed. 2d 621 • 95 S. Ct. 2051 • 421 U.S. 837 • 1975 U.S. LEXIS 110 Case holding summaries: • the touchstone is the presence of an investment in a common venture premised on a reasonable expectation of profits to be derived from the entrepreneurial…",
+      "bib": {
+        "doc_date": "1975-10-06",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://archive.org/download/micro_IA40386414_0431/micro_IA40386414_0431.pdf",
+      "filename": "micro_IA40386414_0431.pdf",
+      "format": "pdf",
+      "source": "Archive.org — community land trusts & housing commons",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "United Housing Foundation, Inc. v. Forman, 421 U.S. 837 (1975) (No. 74-157)",
+      "context_seen": "Supreme Court of the United States — Case name: United Housing Foundation, Inc. v. Forman Opinion filed: 1975-10-06 Docket No.: 74-157 Citations: • 44 L. Ed. 2d 621 • 95 S. Ct. 2051 • 421 U.S. 837 • 1975 U.S. LEXIS 110 Case holding summaries: • the touchstone is the presence of an investment in a common venture premised on a reasonable expectation of profits to be derived from the entrepreneurial…",
+      "bib": {
+        "doc_date": "1975-10-06",
+        "lang": "",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    }
+  ],
+  "interrupted": null,
+  "claude_session_limit_hit": false
+}
