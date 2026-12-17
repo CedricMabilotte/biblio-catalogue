@@ -3,19 +3,19 @@
     "Infokiosques.net — nouveautés": {
       "url": "https://infokiosques.net/",
       "domain": "infokiosques.net",
-      "last_fetch": "2026-12-11T19:02:05Z",
-      "last_fetch_attempts": 31,
-      "last_doc_count": 45,
+      "last_fetch": "2026-12-17T09:18:10Z",
+      "last_fetch_attempts": 32,
+      "last_doc_count": 43,
       "consecutive_low_yield": 0,
       "current_interval_days": 3,
-      "last_status_code": 204,
-      "last_http_error": "HTTP 204",
+      "last_status_code": 200,
+      "last_http_error": null,
       "last_html_fingerprint": null,
       "last_etag": null,
       "last_modified": null,
       "cooldown_until": null,
-      "consecutive_failures": 1,
-      "last_failure_at": "2026-12-15T22:39:38Z"
+      "consecutive_failures": 0,
+      "last_failure_at": null
     },
     "Infokiosques.net — Paysannerie & ruralité": {
       "url": "https://infokiosques.net/paysannerie_ruralite",
@@ -324,8 +324,8 @@
     "Reporterre — RSS principal": {
       "url": "https://reporterre.net/spip.php?page=backend",
       "domain": "reporterre.net",
-      "last_fetch": "2026-12-15T22:40:47Z",
-      "last_fetch_attempts": 59,
+      "last_fetch": "2026-12-17T09:18:37Z",
+      "last_fetch_attempts": 60,
       "last_doc_count": 30,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
@@ -341,8 +341,8 @@
     "Lundi.am — RSS principal": {
       "url": "https://lundi.am/spip.php?page=backend",
       "domain": "lundi.am",
-      "last_fetch": "2026-12-15T22:41:13Z",
-      "last_fetch_attempts": 59,
+      "last_fetch": "2026-12-17T09:19:06Z",
+      "last_fetch_attempts": 60,
       "last_doc_count": 19,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
@@ -607,19 +607,19 @@
     "La Vía Campesina (ES)": {
       "url": "https://viacampesina.org/es/feed/",
       "domain": "viacampesina.org",
-      "last_fetch": "2026-12-01T20:34:34Z",
-      "last_fetch_attempts": 10,
+      "last_fetch": "2026-12-17T09:19:34Z",
+      "last_fetch_attempts": 11,
       "last_doc_count": 12,
       "consecutive_low_yield": 0,
       "current_interval_days": 14,
-      "last_status_code": 204,
-      "last_http_error": "HTTP 204",
+      "last_status_code": 200,
+      "last_http_error": null,
       "last_html_fingerprint": null,
       "last_etag": null,
       "last_modified": null,
       "cooldown_until": null,
-      "consecutive_failures": 1,
-      "last_failure_at": "2026-12-15T22:46:53Z"
+      "consecutive_failures": 0,
+      "last_failure_at": null
     },
     "CLOC — Vía Campesina LatAm": {
       "url": "https://www.cloc-viacampesina.net/feed/",
@@ -641,19 +641,19 @@
     "FIAN International (droit à l'alimentation, ES)": {
       "url": "https://www.fian.org/es/feed/",
       "domain": "www.fian.org",
-      "last_fetch": "2026-12-01T20:35:37Z",
-      "last_fetch_attempts": 41,
+      "last_fetch": "2026-12-17T09:20:02Z",
+      "last_fetch_attempts": 42,
       "last_doc_count": 10,
       "consecutive_low_yield": 0,
       "current_interval_days": 14,
-      "last_status_code": 204,
-      "last_http_error": "HTTP 204",
+      "last_status_code": 200,
+      "last_http_error": null,
       "last_html_fingerprint": null,
       "last_etag": null,
       "last_modified": null,
       "cooldown_until": null,
-      "consecutive_failures": 1,
-      "last_failure_at": "2026-12-15T22:47:35Z"
+      "consecutive_failures": 0,
+      "last_failure_at": null
     },
     "CLACSO Libros (acceso abierto)": {
       "url": "https://www.clacso.org/libros/",
@@ -941,19 +941,19 @@
     "La Vía Campesina — publications (WP REST)": {
       "url": "https://viacampesina.org/en/wp-json/wp/v2/media?mime_type=application/pdf",
       "domain": "viacampesina.org",
-      "last_fetch": "2026-12-01T20:37:01Z",
-      "last_fetch_attempts": 9,
-      "last_doc_count": 565,
+      "last_fetch": "2026-12-17T09:21:06Z",
+      "last_fetch_attempts": 10,
+      "last_doc_count": 566,
       "consecutive_low_yield": 0,
       "current_interval_days": 14,
-      "last_status_code": 204,
-      "last_http_error": "HTTP 204",
+      "last_status_code": 200,
+      "last_http_error": null,
       "last_html_fingerprint": null,
       "last_etag": null,
       "last_modified": null,
       "cooldown_until": null,
-      "consecutive_failures": 1,
-      "last_failure_at": "2026-12-15T22:48:33Z"
+      "consecutive_failures": 0,
+      "last_failure_at": null
     },
     "FIAN International — publications (WP REST)": {
       "url": "https://www.fian.org/wp-json/wp/v2/media?mime_type=application/pdf",
@@ -1220,19 +1220,19 @@
     "FIAN International — publications": {
       "url": "https://www.fian.org/en/publications",
       "domain": "www.fian.org",
-      "last_fetch": "2026-12-01T20:39:42Z",
-      "last_fetch_attempts": 31,
+      "last_fetch": "2026-12-17T09:21:35Z",
+      "last_fetch_attempts": 32,
       "last_doc_count": 9,
       "consecutive_low_yield": 0,
       "current_interval_days": 14,
-      "last_status_code": 204,
-      "last_http_error": "HTTP 204",
+      "last_status_code": 200,
+      "last_http_error": null,
       "last_html_fingerprint": null,
       "last_etag": null,
       "last_modified": null,
       "cooldown_until": null,
-      "consecutive_failures": 1,
-      "last_failure_at": "2026-12-15T22:48:57Z"
+      "consecutive_failures": 0,
+      "last_failure_at": null
     },
     "Traficantes de Sueños — Autogestion / Economía social": {
       "url": "https://traficantes.net/secciones/pensamiento?field_plibro_materia_nr_nid=172114",
@@ -1694,7 +1694,7 @@
       "robots_txt_cached_at": "2026-11-13T10:35:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-15T22:45:20Z",
+      "robots_unavailable_at": "2026-12-17T09:19:06Z",
       "robots_unavailable_reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>"
     },
     "www.sinpermiso.info": {
@@ -1756,13 +1756,13 @@
     "viacampesina.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T12:45:02Z",
+      "robots_txt_cached_at": "2026-12-17T09:19:06Z",
       "robots_disallow": [
         "/wp-content/uploads/wpo/wpo-plugins-tables-list.json"
       ],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-15T22:48:05Z",
-      "robots_unavailable_reason": "URLError: <urlopen error timed out>"
+      "robots_unavailable_at": null,
+      "robots_unavailable_reason": null
     },
     "www.cloc-viacampesina.net": {
       "last_request_at": null,
@@ -2000,14 +2000,14 @@
     "www.minag.gob.cu": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-07T12:45:11Z",
+      "robots_txt_cached_at": "2026-12-17T09:21:06Z",
       "robots_disallow": [
         "/wp-admin/",
         "/wp-content/uploads/wpo-plugins-tables-list.json"
       ],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-15T22:48:35Z",
-      "robots_unavailable_reason": "TimeoutError: The read operation timed out"
+      "robots_unavailable_at": null,
+      "robots_unavailable_reason": null
     },
     "biblioteca-repositorio.clacso.edu.ar": {
       "last_request_at": null,

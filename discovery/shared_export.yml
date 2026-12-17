@@ -121,15 +121,15 @@ project_keywords:
 - Ernährungssouveränität
 - Agrarökologie
 - bäuerliche Landwirtschaft
-exported_at: '2026-12-15T23:01:08.501582+00:00'
+exported_at: '2026-12-17T09:34:25.808887+00:00'
 sources:
 - url: https://infokiosques.net/
   label: Infokiosques.net — nouveautés
   type: html
-  fertility: 1.43
-  runs: 30
+  fertility: 1.39
+  runs: 31
   docs_dl: 43
-  docs_seen: 675
+  docs_seen: 677
 - url: https://infokiosques.net/paysannerie_ruralite
   label: Infokiosques.net — Paysannerie & ruralité
   type: html
@@ -469,10 +469,10 @@ sources:
 - url: https://viacampesina.org/en/wp-json/wp/v2/media?mime_type=application/pdf
   label: La Vía Campesina — publications (WP REST)
   type: wp_rest
-  fertility: 139.25
-  runs: 8
-  docs_dl: 1114
-  docs_seen: 1120
+  fertility: 124.0
+  runs: 9
+  docs_dl: 1116
+  docs_seen: 1122
 - url: https://www.fian.org/wp-json/wp/v2/media?mime_type=application/pdf
   label: FIAN International — publications (WP REST)
   type: wp_rest

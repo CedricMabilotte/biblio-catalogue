@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-17_09-17",
+  "sources_scanned": 2,
+  "documents_found": 4,
+  "documents_scored": 4,
+  "documents_downloaded": 2,
+  "results": [
+    {
+      "url": "https://infokiosques.net/IMG/pdf/Comment_rater_lavion_SiteJK_a5-12p-2020-cahier.pdf",
+      "filename": "Comment_rater_lavion_SiteJK_a5-12p-2020-cahier.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — nouveautés",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Comment rater l’avion (cahier) (PDF)",
+      "context_seen": "formats: · HTML · Comment rater l’avion (cahier) (PDF) · Comment rater l’avion (page par page) (PDF)",
+      "bib": {
+        "doc_date": "2020",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/Comment_rater_lavion_SiteJK_a5-12p-2020-fil.pdf",
+      "filename": "Comment_rater_lavion_SiteJK_a5-12p-2020-fil.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — nouveautés",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Comment rater l’avion (page par page) (PDF)",
+      "context_seen": "formats: · HTML · Comment rater l’avion (cahier) (PDF) · Comment rater l’avion (page par page) (PDF)",
+      "bib": {
+        "doc_date": "2020",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/List-of-Signatories-_STOP-UPOV-2026-as-on-01-December-2026.pdf",
+      "filename": "List-of-Signatories-_STOP-UPOV-2026-as-on-01-December-2026.pdf",
+      "format": "pdf",
+      "source": "La Vía Campesina — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/6b9017a5_List-of-Signatories-_STOP-UPOV-2026-as-on-01-December-2026.pdf",
+      "link_text": "List of Signatories _STOP UPOV 2026 (as on 01 December 2026)",
+      "context_seen": "List of Signatories _STOP UPOV 2026 (as on 01 December 2026)",
+      "bib": {
+        "doc_date": "2026-12-04",
+        "lang": "en",
+        "editeur": "ONLYOFFICE/10.0.0.169",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "0cf247fd4a2d35f617ed329f5152382c5bae1d57268ca40d64649716e72b5183",
+      "meta": {
+        "page_count": 12,
+        "pdf_title": "",
+        "pdf_author": "USER",
+        "pdf_creator": "ONLYOFFICE/10.0.0.169"
+      },
+      "cover": "covers/6b9017a5.jpg",
+      "archive_url": "https://web.archive.org/web/20261217092043/https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/List-of-Signatories-_STOP-UPOV-2026-as-on-01-December-2026.pdf",
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    },
+    {
+      "url": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/EN_-Comunicado-de-prensa-Honduras_review-the-translation.pdf",
+      "filename": "EN_-Comunicado-de-prensa-Honduras_review-the-translation.pdf",
+      "format": "pdf",
+      "source": "La Vía Campesina — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/e7324b0c_EN_-Comunicado-de-prensa-Honduras_review-the-translation.pdf",
+      "link_text": "EN_ Comunicado-de-prensa-Honduras_review the translation",
+      "context_seen": "EN_ Comunicado-de-prensa-Honduras_review the translation",
+      "bib": {
+        "doc_date": "2026-12-02",
+        "lang": "en",
+        "editeur": "ONLYOFFICE/10.0.0.169",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "ab2d83add0f9d4c5d55abb0a218f8d79360d37915f2247b6b18edb9153b411f5",
+      "meta": {
+        "page_count": 2,
+        "pdf_title": "Documents",
+        "pdf_author": "Tati Oliva",
+        "pdf_creator": "ONLYOFFICE/10.0.0.169"
+      },
+      "cover": "covers/e7324b0c.jpg",
+      "archive_url": "https://web.archive.org/web/20261207104145/https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/EN_-Comunicado-de-prensa-Honduras_review-the-translation.pdf",
+      "references": [
+        {
+          "raw": "obstruct any initiative aimed at advocacy, dialogue or proposals for land redistribution, turning legitimate demands into legally impossible claims. In conclusion, the communication issued by the UN mechanisms urges the Government of Honduras to demonstrate that this law complies with national and international human rights standards; to guarantee prior judicial review before any eviction; and to ",
+          "author": "July",
+          "year": 2026,
+          "title": "https://www.cetim.ch/wp-content/uploads/Informe_Honduras-desalojos-UNDROP_Julio2026.pdf [2] United Nations, Special Procedures of the Human Rights Council",
+          "page": 2
+        }
+      ],
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    }
+  ],
+  "interrupted": null,
+  "claude_session_limit_hit": false
+}
