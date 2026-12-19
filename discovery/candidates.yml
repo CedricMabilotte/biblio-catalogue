@@ -1,5 +1,5 @@
-last_updated: '2026-12-17T09:26:12'
-total_candidates: 8909
+last_updated: '2026-12-19T08:57:46+00:00'
+total_candidates: 8928
 candidates:
 - url: https://shs.cairn.info
   type: footnote
@@ -2110,8 +2110,8 @@ candidates:
   type: external_link
   domain: www.greencampus.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2134,8 +2134,8 @@ candidates:
   type: external_link
   domain: al.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2158,8 +2158,8 @@ candidates:
   type: external_link
   domain: ar.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2182,8 +2182,8 @@ candidates:
   type: external_link
   domain: ba.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2206,8 +2206,8 @@ candidates:
   type: external_link
   domain: bsky.app
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2230,8 +2230,8 @@ candidates:
   type: external_link
   domain: cl.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2254,8 +2254,8 @@ candidates:
   type: external_link
   domain: cn.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2278,8 +2278,8 @@ candidates:
   type: external_link
   domain: co.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2302,8 +2302,8 @@ candidates:
   type: external_link
   domain: cz.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2326,8 +2326,8 @@ candidates:
   type: external_link
   domain: eu.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2350,8 +2350,8 @@ candidates:
   type: external_link
   domain: europeangreens.eu
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2374,8 +2374,8 @@ candidates:
   type: external_link
   domain: ge.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2398,8 +2398,8 @@ candidates:
   type: external_link
   domain: gr.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2422,8 +2422,8 @@ candidates:
   type: external_link
   domain: hoa.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2446,8 +2446,8 @@ candidates:
   type: external_link
   domain: il.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2470,8 +2470,8 @@ candidates:
   type: external_link
   domain: in.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2494,8 +2494,8 @@ candidates:
   type: external_link
   domain: infohub-plastic.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2518,8 +2518,8 @@ candidates:
   type: external_link
   domain: ke.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2542,8 +2542,8 @@ candidates:
   type: external_link
   domain: kh.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2566,8 +2566,8 @@ candidates:
   type: external_link
   domain: kr.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2590,8 +2590,8 @@ candidates:
   type: external_link
   domain: lb.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2614,8 +2614,8 @@ candidates:
   type: external_link
   domain: ma.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2638,8 +2638,8 @@ candidates:
   type: external_link
   domain: mastodon.green
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2662,8 +2662,8 @@ candidates:
   type: external_link
   domain: mx.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2686,8 +2686,8 @@ candidates:
   type: external_link
   domain: ng.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2710,8 +2710,8 @@ candidates:
   type: external_link
   domain: pl.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2734,8 +2734,8 @@ candidates:
   type: external_link
   domain: ps.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2758,8 +2758,8 @@ candidates:
   type: external_link
   domain: rs.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2782,8 +2782,8 @@ candidates:
   type: external_link
   domain: sn.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2806,8 +2806,8 @@ candidates:
   type: external_link
   domain: soundcloud.com
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2830,8 +2830,8 @@ candidates:
   type: external_link
   domain: th.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2854,8 +2854,8 @@ candidates:
   type: external_link
   domain: tn.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2878,8 +2878,8 @@ candidates:
   type: external_link
   domain: tr.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2902,8 +2902,8 @@ candidates:
   type: external_link
   domain: ua.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2926,8 +2926,8 @@ candidates:
   type: external_link
   domain: us.boell.org
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2950,8 +2950,8 @@ candidates:
   type: external_link
   domain: www.bildungswerk-boell.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2974,8 +2974,8 @@ candidates:
   type: external_link
   domain: www.boell-brandenburg.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -2998,8 +2998,8 @@ candidates:
   type: external_link
   domain: www.boell-bremen.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3022,8 +3022,8 @@ candidates:
   type: external_link
   domain: www.boell-bw.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3046,8 +3046,8 @@ candidates:
   type: external_link
   domain: www.boell-hamburg.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3070,8 +3070,8 @@ candidates:
   type: external_link
   domain: www.boell-hessen.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3094,8 +3094,8 @@ candidates:
   type: external_link
   domain: www.boell-mv.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3118,8 +3118,8 @@ candidates:
   type: external_link
   domain: www.boell-nrw.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3142,8 +3142,8 @@ candidates:
   type: external_link
   domain: www.boell-rlp.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3166,8 +3166,8 @@ candidates:
   type: external_link
   domain: www.boell-saar.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3190,8 +3190,8 @@ candidates:
   type: external_link
   domain: www.boell-sachsen-anhalt.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3214,8 +3214,8 @@ candidates:
   type: external_link
   domain: www.boell-sh.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3238,8 +3238,8 @@ candidates:
   type: external_link
   domain: www.boell-thueringen.de
   first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
+  last_seen: '2026-12-19'
+  seen_count: 37
   suggested_action: follow_one_time
   notes: ''
   found_from:
@@ -3257,6 +3257,294 @@ candidates:
     page: null
   - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
     context: Thuringia
+    page: null
+- url: https://www.facebook.com/boellstiftung
+  type: external_link
+  domain: www.facebook.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Facebook
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Facebook
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Facebook
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Facebook
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Facebook
+    page: null
+- url: https://www.flickr.com/photos/boellstiftung/sets/
+  type: external_link
+  domain: www.flickr.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Flickr
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Flickr
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Flickr
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Flickr
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Flickr
+    page: null
+- url: https://www.gruene-bundestag.de
+  type: external_link
+  domain: www.gruene-bundestag.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: German Green Party at Bundestag
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: German Green Party at Bundestag
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: German Green Party at Bundestag
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Bundestagsfraktion
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: German Green Party at Bundestag
+    page: null
+- url: https://www.gruene-europa.de
+  type: external_link
+  domain: www.gruene-europa.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Greens in the EU Parliament
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Greens in the EU Parliament
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Greens in the EU Parliament
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Die Grünen im Europäischen Parlament
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Greens in the EU Parliament
+    page: null
+- url: https://www.gruene.de
+  type: external_link
+  domain: www.gruene.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: German Green Party
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: German Green Party
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: German Green Party
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Bündnis 90 / Die Grünen
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: German Green Party
+    page: null
+- url: https://www.instagram.com/boellstiftung
+  type: external_link
+  domain: www.instagram.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Instagram
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Instagram
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Instagram
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Instagram
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Instagram
+    page: null
+- url: https://www.openstreetmap.org/node/4597099723
+  type: external_link
+  domain: www.openstreetmap.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Map
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Map
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Map
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Lageplan
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Map
+    page: null
+- url: https://www.petrakellystiftung.de/
+  type: external_link
+  domain: www.petrakellystiftung.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Bavaria
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Bavaria
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Bavaria
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Bayern
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Bavaria
+    page: null
+- url: https://www.slu-boell.de/
+  type: external_link
+  domain: www.slu-boell.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Lower Saxony
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Lower Saxony
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Lower Saxony
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Niedersachsen
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Lower Saxony
+    page: null
+- url: https://www.weiterdenken.de/
+  type: external_link
+  domain: www.weiterdenken.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Saxony
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Saxony
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Saxony
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Sachsen
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Saxony
+    page: null
+- url: https://www.youtube.com/user/boellstiftung
+  type: external_link
+  domain: www.youtube.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: YouTube
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: YouTube
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: YouTube
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: YouTube
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: YouTube
+    page: null
+- url: https://za.boell.org
+  type: external_link
+  domain: za.boell.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 37
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Cape Town Office - South Africa, Namibia, Zimbabwe
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Cape Town Office - South Africa, Namibia, Zimbabwe
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Cape Town Office - South Africa, Namibia, Zimbabwe
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Büro Kapstadt - Südafrika, Namibia, Simbabwe
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Cape Town Office - South Africa, Namibia, Zimbabwe
     page: null
 - url: https://www.confederationpaysanne.fr/actu.php?id=16679
   type: mastodon
@@ -3409,294 +3697,6 @@ candidates:
     hashtag: souveraineteAlimentaire
     instance: mamot.fr
   suggested_action: follow_one_time
-- url: https://www.facebook.com/boellstiftung
-  type: external_link
-  domain: www.facebook.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Facebook
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Facebook
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Facebook
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Facebook
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Facebook
-    page: null
-- url: https://www.flickr.com/photos/boellstiftung/sets/
-  type: external_link
-  domain: www.flickr.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Flickr
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Flickr
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Flickr
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Flickr
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Flickr
-    page: null
-- url: https://www.gruene-bundestag.de
-  type: external_link
-  domain: www.gruene-bundestag.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: German Green Party at Bundestag
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: German Green Party at Bundestag
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: German Green Party at Bundestag
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Bundestagsfraktion
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: German Green Party at Bundestag
-    page: null
-- url: https://www.gruene-europa.de
-  type: external_link
-  domain: www.gruene-europa.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Greens in the EU Parliament
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Greens in the EU Parliament
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Greens in the EU Parliament
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Die Grünen im Europäischen Parlament
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Greens in the EU Parliament
-    page: null
-- url: https://www.gruene.de
-  type: external_link
-  domain: www.gruene.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: German Green Party
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: German Green Party
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: German Green Party
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Bündnis 90 / Die Grünen
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: German Green Party
-    page: null
-- url: https://www.instagram.com/boellstiftung
-  type: external_link
-  domain: www.instagram.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Instagram
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Instagram
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Instagram
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Instagram
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Instagram
-    page: null
-- url: https://www.openstreetmap.org/node/4597099723
-  type: external_link
-  domain: www.openstreetmap.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Map
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Map
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Map
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Lageplan
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Map
-    page: null
-- url: https://www.petrakellystiftung.de/
-  type: external_link
-  domain: www.petrakellystiftung.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Bavaria
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Bavaria
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Bavaria
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Bayern
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Bavaria
-    page: null
-- url: https://www.slu-boell.de/
-  type: external_link
-  domain: www.slu-boell.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Lower Saxony
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Lower Saxony
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Lower Saxony
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Niedersachsen
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Lower Saxony
-    page: null
-- url: https://www.weiterdenken.de/
-  type: external_link
-  domain: www.weiterdenken.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Saxony
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Saxony
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Saxony
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Sachsen
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Saxony
-    page: null
-- url: https://www.youtube.com/user/boellstiftung
-  type: external_link
-  domain: www.youtube.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: YouTube
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: YouTube
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: YouTube
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: YouTube
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: YouTube
-    page: null
-- url: https://za.boell.org
-  type: external_link
-  domain: za.boell.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 35
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Cape Town Office - South Africa, Namibia, Zimbabwe
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Cape Town Office - South Africa, Namibia, Zimbabwe
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Cape Town Office - South Africa, Namibia, Zimbabwe
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Büro Kapstadt - Südafrika, Namibia, Simbabwe
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Cape Town Office - South Africa, Namibia, Zimbabwe
-    page: null
 - url: https://emdt.noblogs.org/post/2018/05/01/totope-la-taupe-integrale/
   type: external_link
   domain: emdt.noblogs.org
@@ -3892,6 +3892,27 @@ candidates:
   - doc_id: Réseau Billital Maroobé — publications
     context: Youtube
     page: null
+- url: https://de.linkedin.com/company/boellstiftung
+  type: external_link
+  domain: de.linkedin.com
+  first_seen: '2026-06-25'
+  last_seen: '2026-12-19'
+  seen_count: 30
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: LinkedIn
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: LinkedIn
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: LinkedIn
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: LinkedIn
+    page: null
 - url: https://doi.org/10.1017/9781009521581.002
   type: footnote
   domain: doi.org
@@ -4011,27 +4032,6 @@ candidates:
   - doc_id: 6125738a_commitment_toolkit__5_book_-2019-web_spread
     context: http://www.landcoalition.org/en/
     page: 9
-- url: https://de.linkedin.com/company/boellstiftung
-  type: external_link
-  domain: de.linkedin.com
-  first_seen: '2026-06-25'
-  last_seen: '2026-12-13'
-  seen_count: 28
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: LinkedIn
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: LinkedIn
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: LinkedIn
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: LinkedIn
-    page: null
 - url: http://bit
   type: footnote
   domain: bit
@@ -4074,6 +4074,174 @@ candidates:
   - doc_id: b6f4faf4_IHUOnlineEdicao485
     context: Junges, publicada na IHU On-Line, número 469, de 03-08-2015, disponível em http://bit.
     page: 53
+- url: http://boell.de/en/foundation/green-academy
+  type: external_link
+  domain: boell.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 26
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Green Academy
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Green Academy
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Green Academy
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Green Academy
+    page: null
+- url: http://boell.de/en/foundation/research-archive
+  type: external_link
+  domain: boell.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 26
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Research Archive
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Research Archive
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Research Archive
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Research Archive
+    page: null
+- url: http://heimatkunde.boell.de
+  type: external_link
+  domain: heimatkunde.boell.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 26
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Heimatkunde
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Heimatkunde
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Heimatkunde
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Heimatkunde
+    page: null
+- url: http://kommunalwiki.boell.de/index.php/Hauptseite
+  type: external_link
+  domain: kommunalwiki.boell.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 26
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: KommunalWiki
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: KommunalWiki
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: KommunalWiki
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: KommunalWiki
+    page: null
+- url: http://www.gwi-boell.de
+  type: external_link
+  domain: www.gwi-boell.de
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 26
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Gunda-Werner-Institute
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Gunda-Werner-Institute
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Gunda-Werner-Institute
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Gunda-Werner-Institute
+    page: null
+- url: https://br.boell.org/
+  type: external_link
+  domain: br.boell.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 26
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Rio de Janeiro Office - Brazil
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Rio de Janeiro Office - Brazil
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Rio de Janeiro Office - Brazil
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Rio de Janeiro Office - Brazil
+    page: null
+- url: https://centroamerica.boell.org/
+  type: external_link
+  domain: centroamerica.boell.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 26
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Centroamerica Office
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Centroamerica Office
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Centroamerica Office
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Centroamerica Office
+    page: null
+- url: https://fr.boell.org
+  type: external_link
+  domain: fr.boell.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 26
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — publications EN (deep crawl)
+    context: Paris Office - France, Italy
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Paris Office - France, Italy
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Paris Office - France, Italy
+    page: null
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Paris Office - France, Italy
+    page: null
 - url: https://infokiosques.net/zanzara
   type: footnote
   domain: infokiosques.net
@@ -4131,69 +4299,6 @@ candidates:
   - doc_id: d5036c5c_caracterizacion-centros-clacso-colombia
     context: https://scienti.colciencias.gov.co/cvlac/visualizador/gene-
     page: 4
-- url: http://boell.de/en/foundation/green-academy
-  type: external_link
-  domain: boell.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 24
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Green Academy
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Green Academy
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Green Academy
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Green Academy
-    page: null
-- url: http://boell.de/en/foundation/research-archive
-  type: external_link
-  domain: boell.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 24
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Research Archive
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Research Archive
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Research Archive
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Research Archive
-    page: null
-- url: http://heimatkunde.boell.de
-  type: external_link
-  domain: heimatkunde.boell.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 24
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Heimatkunde
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Heimatkunde
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Heimatkunde
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Heimatkunde
-    page: null
 - url: http://joseph.dejacque.free.fr/
   type: footnote
   domain: joseph.dejacque.free.fr
@@ -4209,27 +4314,6 @@ candidates:
   - doc_id: fbbd37a0
     context: 'la plupart sont disponible ici:                http://joseph.dejacque.free.fr/'
     page: 11
-- url: http://kommunalwiki.boell.de/index.php/Hauptseite
-  type: external_link
-  domain: kommunalwiki.boell.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 24
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: KommunalWiki
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: KommunalWiki
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: KommunalWiki
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: KommunalWiki
-    page: null
 - url: http://rcin.org.pl
   type: footnote
   domain: rcin.org.pl
@@ -4311,69 +4395,6 @@ candidates:
   - doc_id: e4f64264
     context: http://rcin.org.pl
     page: 24
-- url: http://www.gwi-boell.de
-  type: external_link
-  domain: www.gwi-boell.de
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 24
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Gunda-Werner-Institute
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Gunda-Werner-Institute
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Gunda-Werner-Institute
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Gunda-Werner-Institute
-    page: null
-- url: https://br.boell.org/
-  type: external_link
-  domain: br.boell.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 24
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Rio de Janeiro Office - Brazil
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Rio de Janeiro Office - Brazil
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Rio de Janeiro Office - Brazil
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Rio de Janeiro Office - Brazil
-    page: null
-- url: https://centroamerica.boell.org/
-  type: external_link
-  domain: centroamerica.boell.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 24
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Centroamerica Office
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Centroamerica Office
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Centroamerica Office
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Centroamerica Office
-    page: null
 - url: https://doi.org/10.1016/j
   type: footnote
   domain: doi.org
@@ -4401,27 +4422,6 @@ candidates:
   - doc_id: 001bb1a7
     context: 2023;434:140183. DOI: 10.1016/j.
     page: 21
-- url: https://fr.boell.org
-  type: external_link
-  domain: fr.boell.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-12-13'
-  seen_count: 24
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — publications EN (deep crawl)
-    context: Paris Office - France, Italy
-    page: null
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Paris Office - France, Italy
-    page: null
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Paris Office - France, Italy
-    page: null
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Paris Office - France, Italy
-    page: null
 - url: https://lemap.be/position/le-climat-a-besoin-de-paysan·nes
   type: mastodon
   found_from:
@@ -4916,6 +4916,73 @@ candidates:
   - doc_id: ddfa4463
     context: http://tandfonline.com/doi/abs/10.1080/03066150.2017.1312355
     page: 13
+- url: https://2022.conferenciaclacso.org/talleres/
+  type: external_link
+  domain: 2022.conferenciaclacso.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: 'Talleres de la Conferencia #CLACSO2022'
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: 'Talleres de la Conferencia #CLACSO2022'
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: 'Talleres de la Conferencia #CLACSO2022'
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: 'Talleres de la Conferencia #CLACSO2022'
+    page: null
+- url: https://aulaclacso.org
+  type: external_link
+  domain: aulaclacso.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: '.st0 { fill: #e1c20a; } .st1 { fill: #fff; } .st2 { fill: #b33c8c; } .st3 { fill: #7db8c0; } .st4 { fill: #c1580f;
+      }'
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: '.st0 { fill: #e1c20a; } .st1 { fill: #fff; } .st2 { fill: #b33c8c; } .st3 { fill: #7db8c0; } .st4 { fill: #c1580f;
+      }'
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: '.st0 { fill: #e1c20a; } .st1 { fill: #fff; } .st2 { fill: #b33c8c; } .st3 { fill: #7db8c0; } .st4 { fill: #c1580f;
+      }'
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: '.st0 { fill: #e1c20a; } .st1 { fill: #fff; } .st2 { fill: #b33c8c; } .st3 { fill: #7db8c0; } .st4 { fill: #c1580f;
+      }'
+    page: null
+- url: https://biblioteca-repositorio.clacso.edu.ar/
+  type: external_link
+  domain: biblioteca-repositorio.clacso.edu.ar
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: Biblioteca Virtual de CLACSO
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: Biblioteca Virtual de CLACSO
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: Biblioteca Virtual de CLACSO
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: Biblioteca Virtual de CLACSO
+    page: null
 - url: https://bit.ly/2GpQhkG
   type: footnote
   domain: bit.ly
@@ -5156,6 +5223,69 @@ candidates:
     hashtag: agroecologie
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://clacso.redalyc.org/
+  type: external_link
+  domain: clacso.redalyc.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: CLACSO-Redalyc
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: CLACSO-Redalyc
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: CLACSO-Redalyc
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: CLACSO-Redalyc
+    page: null
+- url: https://clacso.tv/
+  type: external_link
+  domain: clacso.tv
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: CLACSO TV
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: CLACSO TV
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: CLACSO TV
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: CLACSO TV
+    page: null
+- url: https://conferenciaclacso.org/talleres/
+  type: external_link
+  domain: conferenciaclacso.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: 'Talleres de la Conferencia #CLACSO2025'
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: 'Talleres de la Conferencia #CLACSO2025'
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: 'Talleres de la Conferencia #CLACSO2025'
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: 'Talleres de la Conferencia #CLACSO2025'
+    page: null
 - url: https://doi.org/10.1080/03066150.2017.1312355
   type: footnote
   domain: doi.org
@@ -5284,6 +5414,27 @@ candidates:
   - doc_id: f59d6306
     context: https://infokiosques.net/spip.php?article204
     page: 45
+- url: https://libreria.clacso.org/
+  type: external_link
+  domain: libreria.clacso.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: Librería Latinoamericana
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: Librería Latinoamericana
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: Librería Latinoamericana
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: Librería Latinoamericana
+    page: null
 - url: https://nyeleni.org/spip.php?article310
   type: footnote
   domain: nyeleni.org
@@ -5399,6 +5550,27 @@ candidates:
     hashtag: agroecologie
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://repositorio.clacso.org/index.html
+  type: external_link
+  domain: repositorio.clacso.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: Repositorio de clases
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: Repositorio de clases
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: Repositorio de clases
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: Repositorio de clases
+    page: null
 - url: https://techaro.lol
   type: external_link
   domain: techaro.lol
@@ -5413,6 +5585,153 @@ candidates:
     page: null
   - doc_id: FIAN International — publications
     context: Techaro
+    page: null
+- url: https://www.facebook.com/CLACSO.Oficial
+  type: external_link
+  domain: www.facebook.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: lien depuis https://www.clacso.org/libros/
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: lien depuis https://www.clacso.org/publicaciones/
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
+    page: null
+- url: https://www.instagram.com/clacso_oficial/?hl=es-la
+  type: external_link
+  domain: www.instagram.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: lien depuis https://www.clacso.org/libros/
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: lien depuis https://www.clacso.org/publicaciones/
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
+    page: null
+- url: https://www.linkedin.com/company/consejo-latinoamericano-de-ciencias-sociales/posts/?feedView=all
+  type: external_link
+  domain: www.linkedin.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: lien depuis https://www.clacso.org/libros/
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: lien depuis https://www.clacso.org/publicaciones/
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
+    page: null
+- url: https://www.tiktok.com/@clacso
+  type: external_link
+  domain: www.tiktok.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: lien depuis https://www.clacso.org/libros/
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: lien depuis https://www.clacso.org/publicaciones/
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
+    page: null
+- url: https://www.whatsapp.com/channel/0029VaFhmolAO7RBTve2aq43
+  type: external_link
+  domain: www.whatsapp.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: lien depuis https://www.clacso.org/libros/
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: lien depuis https://www.clacso.org/publicaciones/
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
+    page: null
+- url: https://www.youtube.com/channel/UCcAFzGJh_KTNwel7-gCpDVQ
+  type: external_link
+  domain: www.youtube.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: lien depuis https://www.clacso.org/libros/
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: lien depuis https://www.clacso.org/publicaciones/
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
+    page: null
+- url: https://x.com/_clacso
+  type: external_link
+  domain: x.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 20
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO Libros (acceso abierto)
+    context: lien depuis https://www.clacso.org/libros/
+    page: null
+  - doc_id: CLACSO — Libros en coedición
+    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
+    page: null
+  - doc_id: CLACSO — Publicaciones générales
+    context: lien depuis https://www.clacso.org/publicaciones/
+    page: null
+  - doc_id: CLACSO — búsqueda tierra y communs
+    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
     page: null
 - url: http://agroecologia.espora.org
   type: footnote
@@ -5438,73 +5757,6 @@ candidates:
   - doc_id: d273ba77
     context: 'documenti politici della Via Campesina. La Scuola contadina multimediale è disponibile online su: http://agroecologia.espora.org.'
     page: 6
-- url: https://2022.conferenciaclacso.org/talleres/
-  type: external_link
-  domain: 2022.conferenciaclacso.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: 'Talleres de la Conferencia #CLACSO2022'
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: 'Talleres de la Conferencia #CLACSO2022'
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: 'Talleres de la Conferencia #CLACSO2022'
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: 'Talleres de la Conferencia #CLACSO2022'
-    page: null
-- url: https://aulaclacso.org
-  type: external_link
-  domain: aulaclacso.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: '.st0 { fill: #e1c20a; } .st1 { fill: #fff; } .st2 { fill: #b33c8c; } .st3 { fill: #7db8c0; } .st4 { fill: #c1580f;
-      }'
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: '.st0 { fill: #e1c20a; } .st1 { fill: #fff; } .st2 { fill: #b33c8c; } .st3 { fill: #7db8c0; } .st4 { fill: #c1580f;
-      }'
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: '.st0 { fill: #e1c20a; } .st1 { fill: #fff; } .st2 { fill: #b33c8c; } .st3 { fill: #7db8c0; } .st4 { fill: #c1580f;
-      }'
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: '.st0 { fill: #e1c20a; } .st1 { fill: #fff; } .st2 { fill: #b33c8c; } .st3 { fill: #7db8c0; } .st4 { fill: #c1580f;
-      }'
-    page: null
-- url: https://biblioteca-repositorio.clacso.edu.ar/
-  type: external_link
-  domain: biblioteca-repositorio.clacso.edu.ar
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: Biblioteca Virtual de CLACSO
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: Biblioteca Virtual de CLACSO
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: Biblioteca Virtual de CLACSO
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: Biblioteca Virtual de CLACSO
-    page: null
 - url: https://bsky.app/search?q=%23Agro%C3%A9cologie
   type: mastodon
   found_from:
@@ -5602,90 +5854,18 @@ candidates:
     hashtag: agroecologie
     instance: mamot.fr
   suggested_action: follow_one_time
-- url: https://clacso.redalyc.org/
-  type: external_link
-  domain: clacso.redalyc.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
+- url: https://doi.org/10.26890/amur.0ocj0jxduc
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
   seen_count: 19
   suggested_action: follow_one_time
-  notes: ''
+  notes: confidence=low; doi=10.26890/amur.0ocj0jxduc
   found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: CLACSO-Redalyc
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: CLACSO-Redalyc
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: CLACSO-Redalyc
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: CLACSO-Redalyc
-    page: null
-- url: https://clacso.tv/
-  type: external_link
-  domain: clacso.tv
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: CLACSO TV
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: CLACSO TV
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: CLACSO TV
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: CLACSO TV
-    page: null
-- url: https://conferenciaclacso.org/talleres/
-  type: external_link
-  domain: conferenciaclacso.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: 'Talleres de la Conferencia #CLACSO2025'
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: 'Talleres de la Conferencia #CLACSO2025'
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: 'Talleres de la Conferencia #CLACSO2025'
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: 'Talleres de la Conferencia #CLACSO2025'
-    page: null
-- url: https://libreria.clacso.org/
-  type: external_link
-  domain: libreria.clacso.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: Librería Latinoamericana
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: Librería Latinoamericana
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: Librería Latinoamericana
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: Librería Latinoamericana
-    page: null
+  - doc_id: 8689e793
+    context: JUNE (2016)
+    page: 297
 - url: https://linksta.cc/@petite_hortensia
   type: external_link
   domain: linksta.cc
@@ -5697,174 +5877,6 @@ candidates:
   found_from:
   - doc_id: Infokiosques.net — nouveautés
     context: · sur le site web
-    page: null
-- url: https://repositorio.clacso.org/index.html
-  type: external_link
-  domain: repositorio.clacso.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: Repositorio de clases
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: Repositorio de clases
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: Repositorio de clases
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: Repositorio de clases
-    page: null
-- url: https://www.facebook.com/CLACSO.Oficial
-  type: external_link
-  domain: www.facebook.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: lien depuis https://www.clacso.org/libros/
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: lien depuis https://www.clacso.org/publicaciones/
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
-    page: null
-- url: https://www.instagram.com/clacso_oficial/?hl=es-la
-  type: external_link
-  domain: www.instagram.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: lien depuis https://www.clacso.org/libros/
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: lien depuis https://www.clacso.org/publicaciones/
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
-    page: null
-- url: https://www.linkedin.com/company/consejo-latinoamericano-de-ciencias-sociales/posts/?feedView=all
-  type: external_link
-  domain: www.linkedin.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: lien depuis https://www.clacso.org/libros/
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: lien depuis https://www.clacso.org/publicaciones/
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
-    page: null
-- url: https://www.tiktok.com/@clacso
-  type: external_link
-  domain: www.tiktok.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: lien depuis https://www.clacso.org/libros/
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: lien depuis https://www.clacso.org/publicaciones/
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
-    page: null
-- url: https://www.whatsapp.com/channel/0029VaFhmolAO7RBTve2aq43
-  type: external_link
-  domain: www.whatsapp.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: lien depuis https://www.clacso.org/libros/
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: lien depuis https://www.clacso.org/publicaciones/
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
-    page: null
-- url: https://www.youtube.com/channel/UCcAFzGJh_KTNwel7-gCpDVQ
-  type: external_link
-  domain: www.youtube.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: lien depuis https://www.clacso.org/libros/
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: lien depuis https://www.clacso.org/publicaciones/
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
-    page: null
-- url: https://x.com/_clacso
-  type: external_link
-  domain: x.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 19
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO Libros (acceso abierto)
-    context: lien depuis https://www.clacso.org/libros/
-    page: null
-  - doc_id: CLACSO — Libros en coedición
-    context: lien depuis https://www.clacso.org/libros-de-clacso-en-coedicion/
-    page: null
-  - doc_id: CLACSO — Publicaciones générales
-    context: lien depuis https://www.clacso.org/publicaciones/
-    page: null
-  - doc_id: CLACSO — búsqueda tierra y communs
-    context: lien depuis https://www.clacso.org/?s=tierra+communs&post_type=publication
     page: null
 - url: http://infokiosques.net/
   type: footnote
@@ -6016,18 +6028,24 @@ candidates:
   - doc_id: International Land Coalition — latest
     context: lien depuis https://www.landcoalition.org/en/latest/
     page: null
-- url: https://doi.org/10.26890/amur.0ocj0jxduc
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
+- url: https://creativecommons.org/licenses/by/4.0/
+  type: external_link
+  domain: creativecommons.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
   seen_count: 17
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.26890/amur.0ocj0jxduc
+  notes: ''
   found_from:
-  - doc_id: 8689e793
-    context: JUNE (2016)
-    page: 297
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: these conditions
+    page: null
+  - doc_id: Traficantes de Sueños — 15M (matière)
+    context: CC BY 4.0
+    page: null
+  - doc_id: Traficantes de Sueños — Autogestion / Economía social
+    context: CC BY 4.0
+    page: null
 - url: https://doi.org/10.5406/illinois/9780252036453.003.0007
   type: bibliography
   domain: doi.org
@@ -6520,24 +6538,6 @@ candidates:
     hashtag: ZAD
     instance: mamot.fr
   suggested_action: follow_one_time
-- url: https://creativecommons.org/licenses/by/4.0/
-  type: external_link
-  domain: creativecommons.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-19'
-  seen_count: 16
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: these conditions
-    page: null
-  - doc_id: Traficantes de Sueños — 15M (matière)
-    context: CC BY 4.0
-    page: null
-  - doc_id: Traficantes de Sueños — Autogestion / Economía social
-    context: CC BY 4.0
-    page: null
 - url: https://libcom.org/article/raven-17-use-land
   type: footnote
   domain: libcom.org
@@ -7670,6 +7670,34 @@ candidates:
   - doc_id: cdc8e5cc
     context: 142, 2021, 105455, https://doi.org/10.1016/j.worlddev.2021.105455.
     page: 4
+- url: https://doi.org/10.1057/978-1-137-59792-2
+  type: footnote
+  domain: doi.org
+  first_seen: '2026-10-07'
+  last_seen: '2026-12-19'
+  seen_count: 14
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: 17491f6d
+    context: 'Africa. London: Palgrave Macmillan. https://doi.org/10.1057/978-1-137-59792-2.'
+    page: 48
+  promoted_pdf_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
+  promoted_at: '2026-12-06T01:28:12'
+  promoted_metadata:
+    doi: 10.1057/978-1-137-59792-2
+    title: Housing Market Dynamics in Africa
+    journal: Palgrave Macmillan UK eBooks
+    published_date: '2018-01-01'
+    genre: book
+    html_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
+    source: unpaywall
+  ingest_score: 0
+  ingest_raison: erreur scoring
+  ingest_doc_type: autre
+  ingest_prompt_version: 35499e2322
+  ingest_at: '2026-12-07'
+  ingest_status: rejected
 - url: https://infokiosques.net/spip.php?article1767
   type: footnote
   domain: infokiosques.net
@@ -7928,34 +7956,6 @@ candidates:
   - doc_id: Portal OACA — Libros anarquistas (catégorie)
     context: Creative Commons
     page: null
-- url: https://doi.org/10.1057/978-1-137-59792-2
-  type: footnote
-  domain: doi.org
-  first_seen: '2026-10-07'
-  last_seen: '2026-12-17'
-  seen_count: 13
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: 17491f6d
-    context: 'Africa. London: Palgrave Macmillan. https://doi.org/10.1057/978-1-137-59792-2.'
-    page: 48
-  promoted_pdf_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
-  promoted_at: '2026-12-06T01:28:12'
-  promoted_metadata:
-    doi: 10.1057/978-1-137-59792-2
-    title: Housing Market Dynamics in Africa
-    journal: Palgrave Macmillan UK eBooks
-    published_date: '2018-01-01'
-    genre: book
-    html_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
-    source: unpaywall
-  ingest_score: 0
-  ingest_raison: erreur scoring
-  ingest_doc_type: autre
-  ingest_prompt_version: 35499e2322
-  ingest_at: '2026-12-07'
-  ingest_status: rejected
 - url: https://doi.org/10.1080/03066150.2019.1680542
   type: footnote
   domain: doi.org
@@ -11366,6 +11366,18 @@ candidates:
   - doc_id: Infokiosques.net — Anticapitalisme
     context: Version audio
     page: null
+- url: https://www.fao.org/voluntary-guidelines-small-scale-fisheries/news/news-detail/fao-and-the-government-of-
+  type: bibliography
+  domain: www.fao.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 11
+  suggested_action: follow_one_time
+  notes: confidence=medium
+  found_from:
+  - doc_id: eb38f50a
+    context: (2024)
+    page: 3
 - url: https://www.gwi-boell.de
   type: external_link
   domain: www.gwi-boell.de
@@ -11824,6 +11836,18 @@ candidates:
     year: 2009
     doi: ''
   suggested_action: follow_one_time
+- url: http://www.ceri-sciences-po.org
+  type: bibliography
+  domain: www.ceri-sciences-po.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: confidence=medium
+  found_from:
+  - doc_id: 250ad5aa
+    context: Juin (2001) http://www.ceri-sciences-po.org
+    page: 4
 - url: http://www.eco­action.org/rr/index.html
   type: footnote
   domain: www.eco­action.org
@@ -11845,6 +11869,18 @@ candidates:
   - doc_id: 9063702b
     context: 'Infos sur ces techniques, en anglais: http://www.eco­action.org/rr/index.html'
     page: 5
+- url: http://www.grain.org/briefings/?id=213
+  type: bibliography
+  domain: www.grain.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: confidence=medium
+  found_from:
+  - doc_id: 250ad5aa
+    context: IFAD (2009) GRAIN
+    page: 4
 - url: http://www.projektwerkstatt.de
   type: footnote
   domain: www.projektwerkstatt.de
@@ -12139,6 +12175,30 @@ candidates:
   ingest_prompt_version: 35499e2322
   ingest_at: '2026-12-07'
   ingest_status: rejected
+- url: https://doi.org/10.1093/benz/9780199773787.article.b00045326
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00045326
+  found_from:
+  - doc_id: 4f785d36
+    context: Gaudreault L (2014) Curia
+    page: 194
+- url: https://doi.org/10.18356/9789211064780c007
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.18356/9789211064780c007
+  found_from:
+  - doc_id: e624b425
+    context: July (2004) para 109; Armed Activities on the Territory of the Congo (Democratic Republic of the Congo v
+    page: 96
 - url: https://doi.org/10.2139/ssrn.4748991
   type: openalex
   found_from:
@@ -12300,6 +12360,56 @@ candidates:
     year: 2026
     doi: 10.25316/ir-20546
   suggested_action: follow_one_time
+- url: https://doi.org/10.35802/218348
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.35802/218348
+  found_from:
+  - doc_id: 17491f6d
+    context: 'Ellen M (2001) « Institutions and informal settlements: the planning implications of the Community Land Trust
+      experiment in Kenya »'
+    page: 48
+- url: https://doi.org/10.3917/gmcc.269.0141a
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.3917/gmcc.269.0141a
+  found_from:
+  - doc_id: 4f785d36
+    context: Fouilleron J (2014) Les travailleurs militaires italiens en France pendant la Grande Guerre. « Héros de la pelle
+      et de la truelle » au servi
+    page: 194
+  promoted_pdf_url: https://shs.cairn.info/article/GMCC_269_0141a/pdf?lang=fr
+  promoted_at: '2026-12-09T16:01:52'
+  promoted_metadata:
+    doi: 10.3917/gmcc.269.0141a
+    title: Hubert Heyriès , Les Travailleurs militaires italiens en France pendant la Grande Guerre. « Héros de la pelle et
+      de la truelle » au service de la victoire , Montpellier, Presses universitaires de la Méditerranée (PULM), 2014.
+    journal: Guerres mondiales et conflits contemporains
+    published_date: '2018-03-27'
+    genre: journal-article
+    html_url: https://shs.cairn.info/article/GMCC_269_0141a/pdf?lang=fr
+    source: unpaywall
+- url: https://doi.org/10.4000/books.igpde.4610
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4000/books.igpde.4610
+  found_from:
+  - doc_id: 0f2af602
+    context: 'Verlag (2001) 369 p., p. 217-246 ; Antoine Follain et Gilbert Larguier, « L’État moderne et l’impôt des campagnes
+      : rapport introducti'
+    page: 22
 - url: https://doi.org/10.4000/netcom.2657
   type: openalex
   found_from:
@@ -12436,6 +12546,28 @@ candidates:
   ingest_at: '2026-12-05'
   ingest_status_v1: download_failed:failed_network
   ingest_status: download_failed:failed_network:definitif
+- url: https://doi.org/10.4267/2042/62183
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4267/2042/62183
+  found_from:
+  - doc_id: 0f2af602
+    context: France (2002) 975 p., pp. 97-136
+    page: 22
+  promoted_pdf_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
+  promoted_at: '2026-12-09T16:02:01'
+  promoted_metadata:
+    doi: 10.4267/2042/62183
+    title: Février 2017
+    journal: La Météorologie
+    published_date: '2017-05-01'
+    genre: journal-article
+    html_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
+    source: unpaywall
 - url: https://endatiersmonde.org/2026/05/19/a-fass-boye-migration-et-climat-imposent-une-nouvelle-lecture-des-vulnerabilites/
   type: rss
   found_from:
@@ -12961,6 +13093,18 @@ candidates:
     hashtag: paysannerie
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://pubs.aip.org/aip/acp/article-lookup/doi/10.1063/1.4942988
+  type: bibliography
+  domain: pubs.aip.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: confidence=medium; doi=10.1063/1.4942988
+  found_from:
+  - doc_id: a3529546
+    context: February (2019) —to reflect modern processing, interest, and maintenance costs. 
+    page: 9
 - url: https://scholarsphere.psu.edu/resources/374834da-9ac5-476f-bfc3-88b2cbe7c3f8/downloads/53696
   type: openalex
   found_from:
@@ -13314,18 +13458,6 @@ candidates:
     hashtag: agroecologie
     instance: mamot.fr
   suggested_action: follow_one_time
-- url: https://www.fao.org/voluntary-guidelines-small-scale-fisheries/news/news-detail/fao-and-the-government-of-
-  type: bibliography
-  domain: www.fao.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 10
-  suggested_action: follow_one_time
-  notes: confidence=medium
-  found_from:
-  - doc_id: eb38f50a
-    context: (2024)
-    page: 3
 - url: https://www.frontiersin.org/journals/sustainable-resource-management/articles/10.3389/fsrma.2026.1783142/pdf
   type: openalex
   found_from:
@@ -13731,6 +13863,18 @@ candidates:
     hashtag: agroecologie
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: http://academic.oup.com/ahr/article-pdf/112/1/262/90892/112-1-262.pdf
+  type: bibliography
+  domain: academic.oup.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 9
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1086/ahr.112.1.262
+  found_from:
+  - doc_id: 0f2af602
+    context: Augustiniennes (2005) 539 p., ou pour une présentation condensée, « Le roi doit “vivre du sien”
+    page: 22
 - url: http://gallica.bnf.fr/
   type: footnote
   domain: gallica.bnf.fr
@@ -13793,6 +13937,18 @@ candidates:
     year: 2000
     doi: ''
   suggested_action: follow_one_time
+- url: http://link.springer.com/content/pdf/10.1007/978-94-011-0277-3_15.pdf
+  type: bibliography
+  domain: link.springer.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 9
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1007/978-94-011-0277-3_15
+  found_from:
+  - doc_id: f069fd66
+    context: GADGIL M (1994) Traditional Ecological Knowledge, Biodiversity, Resilience and
+    page: 53
 - url: http://taller.traficantes.net
   type: external_link
   domain: taller.traficantes.net
@@ -13823,18 +13979,6 @@ candidates:
   - doc_id: Traficantes de Sueños — Autogestion / Economía social
     context: Taller de diseño
     page: null
-- url: http://www.ceri-sciences-po.org
-  type: bibliography
-  domain: www.ceri-sciences-po.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 9
-  suggested_action: follow_one_time
-  notes: confidence=medium
-  found_from:
-  - doc_id: 250ad5aa
-    context: Juin (2001) http://www.ceri-sciences-po.org
-    page: 4
 - url: http://www.culturaydeporte.gob.es/cultura/libro-bibliotecas.html
   type: external_link
   domain: www.culturaydeporte.gob.es
@@ -13868,18 +14012,31 @@ candidates:
   - doc_id: f07a2b31_simone_weil_-_ecrits_2_--_politiques
     context: 'Site web: http://www.geocities.com/areqchicoutimi_valin'
     page: 1
-- url: http://www.grain.org/briefings/?id=213
+- url: https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fcatl.30276
   type: bibliography
-  domain: www.grain.org
+  domain: api.wiley.com
   first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  seen_count: 9
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1002/catl.30276
+  found_from:
+  - doc_id: 8689e793
+    context: Law (1779) of 2016, will be suspended
+    page: 297
+- url: https://brill.com/view/book/9789042026315/B9789042026315-s004.xml
+  type: bibliography
+  domain: brill.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
   seen_count: 9
   suggested_action: follow_one_time
-  notes: confidence=medium
+  notes: confidence=medium; doi=10.1163/9789042026315_004
   found_from:
-  - doc_id: 250ad5aa
-    context: IFAD (2009) GRAIN
-    page: 4
+  - doc_id: 0f2af602
+    context: France (2007) 632 p., pp. 11-42 ; Laurent Perrillat et Sébas- tien Savoy, « Typologie de la documentation cadastrale
+      en Savoie (XVIe-X
+    page: 22
 - url: https://bsky.app/search?q=%23AgricultureDurable
   type: mastodon
   found_from:
@@ -13954,6 +14111,28 @@ candidates:
   - doc_id: 85a0da6c_hal_dumas-03864984v1
     context: https://clip.ouvaton.org/quest-ce-que-le-clip/, consulté le 12 mai 2022.
     page: 129
+- url: https://doi.org/10.1016/s0140-6736(01)42597-9
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 9
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1016/s0140-6736(01)42597-9
+  found_from:
+  - doc_id: 5d79cac8
+    context: Paris (2017) 1358 p
+    page: 506
+  promoted_pdf_url: https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252Fs0140-6736%252801%252941828-9.zip/10.1016%252Fs0140-6736%252801%252942597-9.pdf
+  promoted_at: '2026-12-11T19:06:58'
+  promoted_metadata:
+    doi: 10.1016/s0140-6736(01)42597-9
+    title: PARIS.
+    journal: The Lancet
+    published_date: '1902-11-01'
+    genre: journal-article
+    html_url: https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252Fs0140-6736%252801%252941828-9.zip/10.1016%252Fs0140-6736%252801%252942597-9.pdf
+    source: unpaywall
 - url: https://doi.org/10.1080/03056249408704063
   type: openalex
   found_from:
@@ -14028,18 +14207,18 @@ candidates:
   ingest_prompt_version: 35499e2322
   ingest_at: '2026-12-07'
   ingest_status: rejected
-- url: https://doi.org/10.1093/benz/9780199773787.article.b00045326
+- url: https://doi.org/10.1093/oseo/instance.00209852
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-19'
   seen_count: 9
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00045326
+  notes: confidence=low; doi=10.1093/oseo/instance.00209852
   found_from:
-  - doc_id: 4f785d36
-    context: Gaudreault L (2014) Curia
-    page: 194
+  - doc_id: e624b425
+    context: July (2016) para. 9. 60
+    page: 96
 - url: https://doi.org/10.12795/rea.2024.i47.02
   type: openalex
   found_from:
@@ -14075,18 +14254,6 @@ candidates:
     html_url: https://doi.org/10.12795/rea.2024.i47.02
     source: unpaywall
   ingest_status: already_in_catalog
-- url: https://doi.org/10.18356/9789211064780c007
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 9
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.18356/9789211064780c007
-  found_from:
-  - doc_id: e624b425
-    context: July (2004) para 109; Armed Activities on the Territory of the Congo (Democratic Republic of the Congo v
-    page: 96
 - url: https://doi.org/10.2139/ssrn.4077127
   type: openalex
   found_from:
@@ -14137,78 +14304,55 @@ candidates:
     year: 2022
     doi: 10.2139/ssrn.4077127
   suggested_action: follow_one_time
-- url: https://doi.org/10.35802/218348
+- url: https://doi.org/10.3917/kime.rever.2021.01
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-19'
   seen_count: 9
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.35802/218348
+  notes: confidence=low; doi=10.3917/kime.rever.2021.01
   found_from:
-  - doc_id: 17491f6d
-    context: 'Ellen M (2001) « Institutions and informal settlements: the planning implications of the Community Land Trust
-      experiment in Kenya »'
-    page: 48
-- url: https://doi.org/10.3917/gmcc.269.0141a
+  - doc_id: 5d79cac8
+    context: Paris (2004) 416 p. (anthologie)
+    page: 506
+- url: https://doi.org/10.4000/books.pul.40685
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-19'
   seen_count: 9
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.3917/gmcc.269.0141a
+  notes: confidence=low; doi=10.4000/books.pul.40685
   found_from:
   - doc_id: 4f785d36
-    context: Fouilleron J (2014) Les travailleurs militaires italiens en France pendant la Grande Guerre. « Héros de la pelle
-      et de la truelle » au servi
+    context: Louvier P (2012) Terroirs et marchés des vins dans un siècle de crises. 1907-2007 en Languedoc et Rousillon,
+      Gavignaud-Fontaine G., 2012
     page: 194
-  promoted_pdf_url: https://shs.cairn.info/article/GMCC_269_0141a/pdf?lang=fr
-  promoted_at: '2026-12-09T16:01:52'
-  promoted_metadata:
-    doi: 10.3917/gmcc.269.0141a
-    title: Hubert Heyriès , Les Travailleurs militaires italiens en France pendant la Grande Guerre. « Héros de la pelle et
-      de la truelle » au service de la victoire , Montpellier, Presses universitaires de la Méditerranée (PULM), 2014.
-    journal: Guerres mondiales et conflits contemporains
-    published_date: '2018-03-27'
-    genre: journal-article
-    html_url: https://shs.cairn.info/article/GMCC_269_0141a/pdf?lang=fr
-    source: unpaywall
-- url: https://doi.org/10.4000/books.igpde.4610
+- url: https://doi.org/10.4000/books.pusl.23481
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-06'
+  last_seen: '2026-12-19'
+  seen_count: 9
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4000/books.pusl.23481
+  found_from:
+  - doc_id: f069fd66
+    context: BERGMANS B (1993) “ Les droits intellectuels face à la nature ”
+    page: 53
+- url: https://doi.org/10.4000/hms.663
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-19'
   seen_count: 9
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/books.igpde.4610
+  notes: confidence=low; doi=10.4000/hms.663
   found_from:
-  - doc_id: 0f2af602
-    context: 'Verlag (2001) 369 p., p. 217-246 ; Antoine Follain et Gilbert Larguier, « L’État moderne et l’impôt des campagnes
-      : rapport introducti'
-    page: 22
-- url: https://doi.org/10.4267/2042/62183
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 9
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4267/2042/62183
-  found_from:
-  - doc_id: 0f2af602
-    context: France (2002) 975 p., pp. 97-136
-    page: 22
-  promoted_pdf_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
-  promoted_at: '2026-12-09T16:02:01'
-  promoted_metadata:
-    doi: 10.4267/2042/62183
-    title: Février 2017
-    journal: La Météorologie
-    published_date: '2017-05-01'
-    genre: journal-article
-    html_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
-    source: unpaywall
+  - doc_id: 4f785d36
+    context: Bednarsky S (2013) Faire sa médecine au xviiie siècle
+    page: 194
 - url: https://emena.landcoalition.org/en/newsroom/beyond-the-hive/
   type: external_link
   domain: emena.landcoalition.org
@@ -14536,18 +14680,6 @@ candidates:
   ingest_at: '2026-12-05'
   ingest_status_v1: download_failed:failed_network
   ingest_status: download_failed:failed_network:definitif
-- url: https://pubs.aip.org/aip/acp/article-lookup/doi/10.1063/1.4942988
-  type: bibliography
-  domain: pubs.aip.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 9
-  suggested_action: follow_one_time
-  notes: confidence=medium; doi=10.1063/1.4942988
-  found_from:
-  - doc_id: a3529546
-    context: February (2019) —to reflect modern processing, interest, and maintenance costs. 
-    page: 9
 - url: https://reas.red
   type: external_link
   domain: reas.red
@@ -14919,18 +15051,6 @@ candidates:
   - doc_id: Traficantes de Sueños — Autogestion / Economía social
     context: Youtube
     page: null
-- url: http://academic.oup.com/ahr/article-pdf/112/1/262/90892/112-1-262.pdf
-  type: bibliography
-  domain: academic.oup.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 8
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1086/ahr.112.1.262
-  found_from:
-  - doc_id: 0f2af602
-    context: Augustiniennes (2005) 539 p., ou pour une présentation condensée, « Le roi doit “vivre du sien”
-    page: 22
 - url: http://ccrjustice.org/files/Honduras
   type: footnote
   domain: ccrjustice.org
@@ -15297,18 +15417,19 @@ candidates:
   - doc_id: d2026e14
     context: 'Texte intégral: <http://kropot.free.fr/kaczynski-livre.htm'
     page: 23
-- url: http://link.springer.com/content/pdf/10.1007/978-94-011-0277-3_15.pdf
+- url: http://link.springer.com/content/pdf/10.1007/BF00043521.pdf
   type: bibliography
   domain: link.springer.com
   first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-19'
   seen_count: 8
   suggested_action: add_source
-  notes: confidence=high; doi=10.1007/978-94-011-0277-3_15
+  notes: confidence=high; doi=10.1007/bf00043521
   found_from:
-  - doc_id: f069fd66
-    context: GADGIL M (1994) Traditional Ecological Knowledge, Biodiversity, Resilience and
-    page: 53
+  - doc_id: eb38f50a
+    context: February (2024) the Ministry of Agriculture, Animal Industry and Fisheries directed the Small Pelagic Fish Species
+      (SPS) Fisheries to ce
+    page: 3
 - url: http://perso.orange.fr/bouledoguefrançais.cdlb/puceelectro.htm
   type: footnote
   domain: perso.orange.fr
@@ -16109,30 +16230,17 @@ candidates:
   - doc_id: CRAS (Centre de Recherches sur les Alternatives Sociales)
     context: https://abcoemstore.com/product/adobe-acrobat-xi-pro/
     page: null
-- url: https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fcatl.30276
-  type: bibliography
-  domain: api.wiley.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 8
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1002/catl.30276
-  found_from:
-  - doc_id: 8689e793
-    context: Law (1779) of 2016, will be suspended
-    page: 297
-- url: https://brill.com/view/book/9789042026315/B9789042026315-s004.xml
+- url: https://brill.com/view/book/9789004650084/back-3.xml
   type: bibliography
   domain: brill.com
   first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-19'
   seen_count: 8
   suggested_action: follow_one_time
-  notes: confidence=medium; doi=10.1163/9789042026315_004
+  notes: confidence=medium; doi=10.1163/9789004650084_025
   found_from:
   - doc_id: 0f2af602
-    context: France (2007) 632 p., pp. 11-42 ; Laurent Perrillat et Sébas- tien Savoy, « Typologie de la documentation cadastrale
-      en Savoie (XVIe-X
+    context: Oiseau (2017) 271 p., pp. 16-33
     page: 22
 - url: https://bsky.app/search?q=%23CRA
   type: mastodon
@@ -16318,6 +16426,18 @@ candidates:
     hashtag: ZAD
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://clacso.redalyc.org/#/home
+  type: external_link
+  domain: clacso.redalyc.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 8
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: CLACSO — Publicaciones générales
+    context: lien depuis https://www.clacso.org/publicaciones/
+    page: null
 - url: https://contre-attaque.net/2026/10/11/a-la-zad-et-a-nantes-ce-10-octobre-plus-de-2000-personnes-mobilisees-contre-le-projet-de-centre-de-retention/
   type: mastodon
   found_from:
@@ -16567,28 +16687,6 @@ candidates:
   - doc_id: fea39eda_17_838_Trojanek_et_al
     context: https://doi.org/10.1016/j.landurbplan.2015.10.005
     page: 9
-- url: https://doi.org/10.1016/s0140-6736(01)42597-9
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 8
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1016/s0140-6736(01)42597-9
-  found_from:
-  - doc_id: 5d79cac8
-    context: Paris (2017) 1358 p
-    page: 506
-  promoted_pdf_url: https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252Fs0140-6736%252801%252941828-9.zip/10.1016%252Fs0140-6736%252801%252942597-9.pdf
-  promoted_at: '2026-12-11T19:06:58'
-  promoted_metadata:
-    doi: 10.1016/s0140-6736(01)42597-9
-    title: PARIS.
-    journal: The Lancet
-    published_date: '1902-11-01'
-    genre: journal-article
-    html_url: https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252Fs0140-6736%252801%252941828-9.zip/10.1016%252Fs0140-6736%252801%252942597-9.pdf
-    source: unpaywall
 - url: https://doi.org/10.1017/9781009157940
   type: footnote
   domain: doi.org
@@ -16830,18 +16928,6 @@ candidates:
   - doc_id: 7029b8d6_1807
     context: 'dies”. Feminist Economics 1 (1): 53-72. https://doi.org/10.1080/714042214'
     page: 18
-- url: https://doi.org/10.1093/oseo/instance.00209852
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 8
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1093/oseo/instance.00209852
-  found_from:
-  - doc_id: e624b425
-    context: July (2016) para. 9. 60
-    page: 96
 - url: https://doi.org/10.1111/1467-9523.00104
   type: footnote
   domain: doi.org
@@ -17161,6 +17247,18 @@ candidates:
   ingest_prompt_version: 044cf4909d
   ingest_at: '2026-12-05'
   ingest_status: rejected
+- url: https://doi.org/10.32468/inf-pol-mont-eng.excel1.tr4-2026
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 8
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.32468/inf-pol-mont-eng.excel1.tr4-2026
+  found_from:
+  - doc_id: a07c11b5
+    context: October (2026) 2026. 2
+    page: 18
 - url: https://doi.org/10.3846/ijspm.2018.5220
   type: footnote
   domain: doi.org
@@ -17193,55 +17291,6 @@ candidates:
   ingest_prompt_version: 044cf4909d
   ingest_at: '2026-12-05'
   ingest_status: rejected
-- url: https://doi.org/10.3917/kime.rever.2021.01
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 8
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.3917/kime.rever.2021.01
-  found_from:
-  - doc_id: 5d79cac8
-    context: Paris (2004) 416 p. (anthologie)
-    page: 506
-- url: https://doi.org/10.4000/books.pul.40685
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 8
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/books.pul.40685
-  found_from:
-  - doc_id: 4f785d36
-    context: Louvier P (2012) Terroirs et marchés des vins dans un siècle de crises. 1907-2007 en Languedoc et Rousillon,
-      Gavignaud-Fontaine G., 2012
-    page: 194
-- url: https://doi.org/10.4000/books.pusl.23481
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-06'
-  last_seen: '2026-12-17'
-  seen_count: 8
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/books.pusl.23481
-  found_from:
-  - doc_id: f069fd66
-    context: BERGMANS B (1993) “ Les droits intellectuels face à la nature ”
-    page: 53
-- url: https://doi.org/10.4000/hms.663
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 8
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/hms.663
-  found_from:
-  - doc_id: 4f785d36
-    context: Bednarsky S (2013) Faire sa médecine au xviiie siècle
-    page: 194
 - url: https://doi.org/10.4000/netcom.2598
   type: openalex
   found_from:
@@ -17295,6 +17344,28 @@ candidates:
     year: 2017
     doi: 10.4000/netcom.2598
   suggested_action: follow_one_time
+- url: https://doi.org/10.51201/jusst/21/07291
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 8
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.51201/jusst/21/07291
+  found_from:
+  - doc_id: a3529546
+    context: October (2026) hearings at Kumara Krupa Guest House in Bengaluru with Karnataka farmers, the S
+    page: 9
+  promoted_pdf_url: https://jusst.org/wp-content/uploads/2021/07/Residential-Load-Management-System-using-IoT.pdf
+  promoted_at: '2026-12-15T22:52:08'
+  promoted_metadata:
+    doi: 10.51201/jusst/21/07291
+    title: Residential Load Management System using IoT
+    journal: Journal of University of Shanghai for Science and Technology
+    published_date: '2021-07-26'
+    genre: journal-article
+    html_url: https://jusst.org/wp-content/uploads/2021/07/Residential-Load-Management-System-using-IoT.pdf
+    source: unpaywall
 - url: https://doi.org/10.56698/metropolitiques.2226
   type: footnote
   domain: doi.org
@@ -17543,6 +17614,18 @@ candidates:
   - doc_id: e445b21d
     context: 'Available: https://edo.jrc.ec.europa.eu/edov2/php/index.php?id=1000'
     page: 4
+- url: https://eu.boell.org/en/MeatAtlas
+  type: external_link
+  domain: eu.boell.org
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 8
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Meat Atlas 2021
+    page: null
 - url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22016A1019(01
   type: footnote
   domain: eur-lex.europa.eu
@@ -18951,6 +19034,18 @@ candidates:
   - doc_id: 950a4eca
     context: https://www.transparency.org/whatwedo/publication/corruption_perceptions_index_2016.
     page: 20
+- url: https://www.youtube.com/watch?v=iuFSXVMxBnY
+  type: external_link
+  domain: www.youtube.com
+  first_seen: '2026-05-18'
+  last_seen: '2026-12-19'
+  seen_count: 8
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Watch on YouTube
+    page: null
 - url: https://zad.nadir.org/spip.php?article4576
   type: footnote
   domain: zad.nadir.org
@@ -19143,19 +19238,6 @@ candidates:
     year: 2002
     doi: ''
   suggested_action: follow_one_time
-- url: http://link.springer.com/content/pdf/10.1007/BF00043521.pdf
-  type: bibliography
-  domain: link.springer.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 7
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1007/bf00043521
-  found_from:
-  - doc_id: eb38f50a
-    context: February (2024) the Ministry of Agriculture, Animal Industry and Fisheries directed the Small Pelagic Fish Species
-      (SPS) Fisheries to ce
-    page: 3
 - url: http://repository.javeriana.edu.co/bitstream/10554/21097/3/CeballosVarelaCatalina2016.pdf
   type: openalex
   found_from:
@@ -19768,18 +19850,6 @@ candidates:
     hashtag: ZAD
     instance: mamot.fr
   suggested_action: follow_one_time
-- url: https://brill.com/view/book/9789004650084/back-3.xml
-  type: bibliography
-  domain: brill.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 7
-  suggested_action: follow_one_time
-  notes: confidence=medium; doi=10.1163/9789004650084_025
-  found_from:
-  - doc_id: 0f2af602
-    context: Oiseau (2017) 271 p., pp. 16-33
-    page: 22
 - url: https://bsky.app/search?q=%23%C3%A9cologie
   type: mastodon
   found_from:
@@ -20333,18 +20403,6 @@ candidates:
   metadata:
     title: Presentación de CEIPAZ de la propuesta metodológica sobre Mujeres, Paz y Seguridad y triple nexo.
   suggested_action: follow_one_time
-- url: https://clacso.redalyc.org/#/home
-  type: external_link
-  domain: clacso.redalyc.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-27'
-  seen_count: 7
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: CLACSO — Publicaciones générales
-    context: lien depuis https://www.clacso.org/publicaciones/
-    page: null
 - url: https://doi.org/10.22004/ag.econ.12816
   type: openalex
   found_from:
@@ -20443,18 +20501,6 @@ candidates:
   ingest_prompt_version: dcda8e5cc2
   ingest_at: '2026-12-05'
   ingest_status: rejected
-- url: https://doi.org/10.32468/inf-pol-mont-eng.excel1.tr4-2026
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 7
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.32468/inf-pol-mont-eng.excel1.tr4-2026
-  found_from:
-  - doc_id: a07c11b5
-    context: October (2026) 2026. 2
-    page: 18
 - url: https://doi.org/10.37230/cytet.2026.229.8
   type: semantic_scholar
   found_from:
@@ -20688,28 +20734,6 @@ candidates:
   ingest_at: '2026-12-05'
   ingest_status_v1: download_failed:failed_network
   ingest_status: download_failed:failed_network:definitif
-- url: https://doi.org/10.51201/jusst/21/07291
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-17'
-  seen_count: 7
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.51201/jusst/21/07291
-  found_from:
-  - doc_id: a3529546
-    context: October (2026) hearings at Kumara Krupa Guest House in Bengaluru with Karnataka farmers, the S
-    page: 9
-  promoted_pdf_url: https://jusst.org/wp-content/uploads/2021/07/Residential-Load-Management-System-using-IoT.pdf
-  promoted_at: '2026-12-15T22:52:08'
-  promoted_metadata:
-    doi: 10.51201/jusst/21/07291
-    title: Residential Load Management System using IoT
-    journal: Journal of University of Shanghai for Science and Technology
-    published_date: '2021-07-26'
-    genre: journal-article
-    html_url: https://jusst.org/wp-content/uploads/2021/07/Residential-Load-Management-System-using-IoT.pdf
-    source: unpaywall
 - url: https://doi.org/10.52292/csh5520266070
   type: semantic_scholar
   found_from:
@@ -20786,18 +20810,6 @@ candidates:
     title: 'Partenariat Stratégique : ENDA Tiers-Monde et DRC unis pour renforcer la Protection et la Résilience des communautés
       face aux dynamiques migratoires au Sénégal.'
   suggested_action: follow_one_time
-- url: https://eu.boell.org/en/MeatAtlas
-  type: external_link
-  domain: eu.boell.org
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-17'
-  seen_count: 7
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — Meat Atlas (EN)
-    context: Meat Atlas 2021
-    page: null
 - url: https://fe.disroot.org/tag/anarchismus
   type: mastodon
   found_from:
@@ -23303,18 +23315,6 @@ candidates:
   ingest_prompt_version: f84b19acd2
   ingest_at: '2026-12-05'
   ingest_status: rejected
-- url: https://www.youtube.com/watch?v=iuFSXVMxBnY
-  type: external_link
-  domain: www.youtube.com
-  first_seen: '2026-05-18'
-  last_seen: '2026-11-17'
-  seen_count: 7
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
-    context: Watch on YouTube
-    page: null
 - url: https://youtu.be/EK9MvbTXc3o?si=hzvcaG1lKJVlK-pZ
   type: mastodon
   found_from:
@@ -26583,6 +26583,27 @@ candidates:
     hashtag: souveraineteAlimentaire
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://gef.eu/
+  type: external_link
+  domain: gef.eu
+  first_seen: '2026-11-29'
+  last_seen: '2026-12-19'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
+    context: Green European Foundation
+    page: null
+  - doc_id: Böll Stiftung — publications DE (deep crawl)
+    context: Green European Foundation
+    page: null
+  - doc_id: Böll Stiftung — Agriculture Atlas (EN)
+    context: Green European Foundation
+    page: null
+  - doc_id: Böll Stiftung — Meat Atlas (EN)
+    context: Green European Foundation
+    page: null
 - url: https://gimenologues.org/spip.php?article774
   type: footnote
   domain: gimenologues.org
@@ -34482,6 +34503,18 @@ candidates:
     year: 2010
     doi: 10.7892/boris.13241
   suggested_action: follow_one_time
+- url: https://doi.org/10.7934/x25411
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-19'
+  seen_count: 5
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.7934/x25411
+  found_from:
+  - doc_id: 4f785d36
+    context: Tabuce B (2011)
+    page: 194
 - url: https://econpapers.repec.org/RePEc:avg:wpaper:fr13183
   type: openalex
   found_from:
@@ -51745,18 +51778,6 @@ candidates:
   - doc_id: 83fad0f1_1417
     context: the urban commons. Footprint, 9(1), 35-50. https://doi.org/10.7480/footprint.9.1.898
     page: 20
-- url: https://doi.org/10.7934/x25411
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-13'
-  seen_count: 4
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.7934/x25411
-  found_from:
-  - doc_id: 4f785d36
-    context: Tabuce B (2011)
-    page: 194
 - url: https://donatenow.networkforgood.org/viaca
   type: footnote
   domain: donatenow.networkforgood.org
@@ -52618,21 +52639,6 @@ candidates:
   - doc_id: 5b4920df
     context: https://gasap.be/spg-2/
     page: 13
-- url: https://gef.eu/
-  type: external_link
-  domain: gef.eu
-  first_seen: '2026-11-29'
-  last_seen: '2026-12-13'
-  seen_count: 4
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Böll Stiftung — Agriculture & Food (EN topic)
-    context: Green European Foundation
-    page: null
-  - doc_id: Böll Stiftung — publications DE (deep crawl)
-    context: Green European Foundation
-    page: null
 - url: https://globalforestcoalition.org/wp-content/uploads/2013/11/REDD-
   type: footnote
   domain: globalforestcoalition.org
@@ -53992,6 +53998,18 @@ candidates:
     html_url: https://link.springer.com/content/pdf/10.1007%2F978-3-030-28014-7_6.pdf
     source: unpaywall
   ingest_status: already_in_catalog
+- url: https://link.springer.com/content/pdf/10.1007/978-1-349-81631-6.pdf
+  type: bibliography
+  domain: link.springer.com
+  first_seen: '2026-12-13'
+  last_seen: '2026-12-19'
+  seen_count: 4
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1007/978-1-349-81631-6
+  found_from:
+  - doc_id: a3529546
+    context: October (2026) under the chairmanship of Prof
+    page: 9
 - url: https://link.springer.com/content/pdf/10.1007/s12115-017-0206-x.pdf
   type: openalex
   found_from:
@@ -68592,6 +68610,18 @@ candidates:
   ingest_at: '2026-12-05'
   ingest_status_v1: download_failed:failed_network
   ingest_status: download_failed:failed_network:definitif
+- url: https://doi.org/10.1093/benz/9780199773787.article.b00099689
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  seen_count: 3
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00099689
+  found_from:
+  - doc_id: 8689e793
+    context: August (2016)
+    page: 297
 - url: https://doi.org/10.1093/benz/9780199773787.article.b00143343
   type: bibliography
   domain: doi.org
@@ -71426,18 +71456,6 @@ candidates:
   - doc_id: b2986cda
     context: https://libcom.org/library/social-ecology-ecological-humanism
     page: 85
-- url: https://link.springer.com/content/pdf/10.1007/978-1-349-81631-6.pdf
-  type: bibliography
-  domain: link.springer.com
-  first_seen: '2026-12-13'
-  last_seen: '2026-12-17'
-  seen_count: 3
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1007/978-1-349-81631-6
-  found_from:
-  - doc_id: a3529546
-    context: October (2026) under the chairmanship of Prof
-    page: 9
 - url: https://listes.potager.org/postorius/lists/newsletter-fr.nyeleni.org/
   type: external_link
   domain: listes.potager.org
@@ -71659,6 +71677,20 @@ candidates:
   metadata:
     title: 'Contre le républicanisme LGBT+ : la normalité va craquer'
   suggested_action: follow_one_time
+- url: https://lundi.am/Courbet-Besancon-un-musee-une-mairie-un-17-octobre
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Courbet, Besançon, un musée, une mairie, un 17 octobre — Des signes et des rubans Noël Barbe - 14 décembre /
+      Avec une grosse photo en haut , 2 , Histoire
+    timestamp: '2026-12-15T22:40:56'
+  seen_count: 3
+  domain: lundi.am
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Courbet, Besançon, un musée, une mairie, un 17 octobre
+  suggested_action: follow_one_time
 - url: https://lundi.am/De-la-cagoule-de-coton-au-Cone-2-0
   type: rss
   found_from:
@@ -71672,6 +71704,20 @@ candidates:
   last_seen: '2026-10-11'
   metadata:
     title: De la cagoule de coton au « Cône 2.0 »
+  suggested_action: follow_one_time
+- url: https://lundi.am/De-la-misere-en-milieu-universitaire-et-de-la-misere-du-travail
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: De la misère en milieu universitaire et de la misère du travail — 2026-1966 - 14 décembre / Avec une grosse photo
+      en haut , Mouvement , Avec une grosse vidéo en haut , 2
+    timestamp: '2026-12-15T22:40:56'
+  seen_count: 3
+  domain: lundi.am
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  metadata:
+    title: De la misère en milieu universitaire et de la misère du travail
   suggested_action: follow_one_time
 - url: https://lundi.am/Deborder-la-carte-pour-une-mediance-insurgee
   type: rss
@@ -71728,6 +71774,20 @@ candidates:
   last_seen: '2026-11-03'
   metadata:
     title: Dress code Halloween
+  suggested_action: follow_one_time
+- url: https://lundi.am/Du-minitel-et-du-Parti-socialiste-aux-barricades-du-17-octobre
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Du minitel socialiste aux barricades du 17 octobre — Un lundisoir avec Aurélien Bellanger - 14 décembre / lundisoir
+      , 2 , Littérature , Avec une grosse photo en haut
+    timestamp: '2026-12-15T22:40:56'
+  seen_count: 3
+  domain: lundi.am
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Du minitel socialiste aux barricades du 17 octobre
   suggested_action: follow_one_time
 - url: https://lundi.am/Economie-politique-d-un-jeune-artistauteur-d-aujourd-hui-2
   type: rss
@@ -71882,6 +71942,20 @@ candidates:
   metadata:
     title: « La révolte ne se laissera pas enfermer »
   suggested_action: follow_one_time
+- url: https://lundi.am/Le-chevalier-le-riche-et-le-pretre
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: 'Le chevalier, le riche et le prêtre : l''hydre de l''oligarchie — Alessandro Stella - 14 décembre / Positions
+      , Avec une grosse photo en haut , 2'
+    timestamp: '2026-12-15T22:40:56'
+  seen_count: 3
+  domain: lundi.am
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  metadata:
+    title: 'Le chevalier, le riche et le prêtre : l''hydre de l''oligarchie'
+  suggested_action: follow_one_time
 - url: https://lundi.am/Le-deni-persistant-du-langage-animal-1-6-le-syndrome-Pepee
   type: rss
   found_from:
@@ -71895,6 +71969,34 @@ candidates:
   last_seen: '2026-08-09'
   metadata:
     title: 'Le déni persistant du langage animal [1/6] : le syndrome Pépée'
+  suggested_action: follow_one_time
+- url: https://lundi.am/Le-dernier-bout-du-baton-des-Flics
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: '« Le dernier bout du bâton des Flics » — Marseille : conseils de discipline et exclusions, la vengeance administrative
+      contre les lycéen · e · s - 14 décembre / Terreur , Avec une grosse photo en haut , 4'
+    timestamp: '2026-12-15T22:40:56'
+  seen_count: 3
+  domain: lundi.am
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  metadata:
+    title: « Le dernier bout du bâton des Flics »
+  suggested_action: follow_one_time
+- url: https://lundi.am/Le-proces-de-l-uterus
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Le procès de l'utérus — À propos de la condamnation d'Émilie König Agnès De Féo - 14 décembre / Terreur , 4 ,
+      Avec une grosse photo en haut
+    timestamp: '2026-12-15T22:40:56'
+  seen_count: 3
+  domain: lundi.am
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Le procès de l'utérus
   suggested_action: follow_one_time
 - url: https://lundi.am/Le-sacrifice-du-ciel
   type: rss
@@ -72035,6 +72137,33 @@ candidates:
   metadata:
     title: « La Guyane a besoin de respirer »
   suggested_action: follow_one_time
+- url: https://lundi.am/Monter-a-cheval
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Monter à cheval — Un douzième sport pour trouver l'ouverture - 14 décembre / Mouvement , Avec une grosse photo
+      en haut , 2
+    timestamp: '2026-12-15T22:40:56'
+  seen_count: 3
+  domain: lundi.am
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Monter à cheval
+  suggested_action: follow_one_time
+- url: https://lundi.am/Notre-Kolere-Fragments-lyceens
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Notre Kolère - Fragments lycéens — Vidéo - 14 décembre / Avec une grosse photo en haut , Mouvement , 2
+    timestamp: '2026-12-15T22:40:56'
+  seen_count: 3
+  domain: lundi.am
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Notre Kolère - Fragments lycéens
+  suggested_action: follow_one_time
 - url: https://lundi.am/Nous-pourrissons-en-regime-bourgeois-et-policier
   type: rss
   found_from:
@@ -72090,6 +72219,20 @@ candidates:
   last_seen: '2026-10-03'
   metadata:
     title: Paul Martel en travaux
+  suggested_action: follow_one_time
+- url: https://lundi.am/Pluies-de-baffes-contre-Bollore
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: « Pluies de baffes contre Bolloré » — Retour sur dix journées d'actions contre l'empire Bolloré - 14 décembre
+      / Avec une grosse photo en haut , Mouvement , 2
+    timestamp: '2026-12-15T22:40:56'
+  seen_count: 3
+  domain: lundi.am
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  metadata:
+    title: « Pluies de baffes contre Bolloré »
   suggested_action: follow_one_time
 - url: https://lundi.am/Pourquoi-je-ne-celebrerai-plus-le-11-novembre
   type: rss
@@ -72160,6 +72303,20 @@ candidates:
   last_seen: '2026-11-09'
   metadata:
     title: Quels artistes (ne) soutiennent (pas) le soulèvement ?
+  suggested_action: follow_one_time
+- url: https://lundi.am/Recit-de-l-apres-midi-d-audience-au-tribunal-de-Bobigny
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Une après-midi d'audience ordinaire avec Ritchy Thibault — Reportage au tribunal de Bobigny - 14 décembre / Avec
+      une grosse photo en haut , Terreur , 2
+    timestamp: '2026-12-15T22:40:56'
+  seen_count: 3
+  domain: lundi.am
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Une après-midi d'audience ordinaire avec Ritchy Thibault
   suggested_action: follow_one_time
 - url: https://lundi.am/Recit-de-la-manifestation-stop-pesticides-du-3-octobre-15-000
   type: rss
@@ -90181,6 +90338,18 @@ candidates:
   ingest_prompt_version: 45ae65f721
   ingest_at: '2026-12-05'
   ingest_status: rejected
+- url: https://api.elsevier.com/content/article/PII:S0378779617303516?httpAccept=text/xml
+  type: bibliography
+  domain: api.elsevier.com
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  seen_count: 2
+  suggested_action: follow_one_time
+  notes: confidence=medium; doi=10.1016/j.epsr.2017.08.026
+  found_from:
+  - doc_id: 250ad5aa
+    context: Press (2010)
+    page: 4
 - url: https://api.taylorfrancis.com/content/chapters/oa-edit/download?identifierName=doi&identifierValue=10.4324/9781003722212_CH10&type=chapterpdf
   type: openalex
   found_from:
@@ -92998,18 +93167,6 @@ candidates:
     year: 2026
     doi: 10.1093/9780197792155.001.0001
   suggested_action: follow_one_time
-- url: https://doi.org/10.1093/benz/9780199773787.article.b00099689
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  seen_count: 2
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00099689
-  found_from:
-  - doc_id: 8689e793
-    context: August (2016)
-    page: 297
 - url: https://doi.org/10.1111/1468-2427.13236
   type: footnote
   domain: doi.org
@@ -99958,20 +100115,6 @@ candidates:
   metadata:
     title: Corriger les enfants pour mieux rejouer la comédie adulte
   suggested_action: follow_one_time
-- url: https://lundi.am/Courbet-Besancon-un-musee-une-mairie-un-17-octobre
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Courbet, Besançon, un musée, une mairie, un 17 octobre — Des signes et des rubans Noël Barbe - 14 décembre /
-      Avec une grosse photo en haut , 2 , Histoire
-    timestamp: '2026-12-15T22:40:56'
-  seen_count: 2
-  domain: lundi.am
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  metadata:
-    title: Courbet, Besançon, un musée, une mairie, un 17 octobre
-  suggested_action: follow_one_time
 - url: https://lundi.am/Crimes-casse-emeute-et-delinquance-polar-et-encoignures-de-portes
   type: rss
   found_from:
@@ -100013,20 +100156,6 @@ candidates:
   last_seen: '2026-10-23'
   metadata:
     title: De Mai 68 à Octobre 6-7 ?
-  suggested_action: follow_one_time
-- url: https://lundi.am/De-la-misere-en-milieu-universitaire-et-de-la-misere-du-travail
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: De la misère en milieu universitaire et de la misère du travail — 2026-1966 - 14 décembre / Avec une grosse photo
-      en haut , Mouvement , Avec une grosse vidéo en haut , 2
-    timestamp: '2026-12-15T22:40:56'
-  seen_count: 2
-  domain: lundi.am
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  metadata:
-    title: De la misère en milieu universitaire et de la misère du travail
   suggested_action: follow_one_time
 - url: https://lundi.am/De-la-porte-de-Maricarmen-a-la-Puerta-del-Sol
   type: rss
@@ -100124,20 +100253,6 @@ candidates:
   last_seen: '2026-08-06'
   metadata:
     title: Discrimination en travail
-  suggested_action: follow_one_time
-- url: https://lundi.am/Du-minitel-et-du-Parti-socialiste-aux-barricades-du-17-octobre
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Du minitel socialiste aux barricades du 17 octobre — Un lundisoir avec Aurélien Bellanger - 14 décembre / lundisoir
-      , 2 , Littérature , Avec une grosse photo en haut
-    timestamp: '2026-12-15T22:40:56'
-  seen_count: 2
-  domain: lundi.am
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  metadata:
-    title: Du minitel socialiste aux barricades du 17 octobre
   suggested_action: follow_one_time
 - url: https://lundi.am/Economie-politique-d-un-jeune-artistauteur-d-aujourd-hui
   type: rss
@@ -100586,20 +100701,6 @@ candidates:
   metadata:
     title: Les ténèbres, le chaos, la clarté
   suggested_action: follow_one_time
-- url: https://lundi.am/Le-chevalier-le-riche-et-le-pretre
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: 'Le chevalier, le riche et le prêtre : l''hydre de l''oligarchie — Alessandro Stella - 14 décembre / Positions
-      , Avec une grosse photo en haut , 2'
-    timestamp: '2026-12-15T22:40:56'
-  seen_count: 2
-  domain: lundi.am
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  metadata:
-    title: 'Le chevalier, le riche et le prêtre : l''hydre de l''oligarchie'
-  suggested_action: follow_one_time
 - url: https://lundi.am/Le-cinema-deboussole
   type: rss
   found_from:
@@ -100628,20 +100729,6 @@ candidates:
   metadata:
     title: Le communisme primordial ou comment devenir autiste
   suggested_action: follow_one_time
-- url: https://lundi.am/Le-dernier-bout-du-baton-des-Flics
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: '« Le dernier bout du bâton des Flics » — Marseille : conseils de discipline et exclusions, la vengeance administrative
-      contre les lycéen · e · s - 14 décembre / Terreur , Avec une grosse photo en haut , 4'
-    timestamp: '2026-12-15T22:40:56'
-  seen_count: 2
-  domain: lundi.am
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  metadata:
-    title: « Le dernier bout du bâton des Flics »
-  suggested_action: follow_one_time
 - url: https://lundi.am/Le-fils-du-tigre-sort-avec-ses-rayures
   type: rss
   found_from:
@@ -100669,20 +100756,6 @@ candidates:
   last_seen: '2026-07-02'
   metadata:
     title: Le foot est-il un terrain politique ?
-  suggested_action: follow_one_time
-- url: https://lundi.am/Le-proces-de-l-uterus
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Le procès de l'utérus — À propos de la condamnation d'Émilie König Agnès De Féo - 14 décembre / Terreur , 4 ,
-      Avec une grosse photo en haut
-    timestamp: '2026-12-15T22:40:56'
-  seen_count: 2
-  domain: lundi.am
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  metadata:
-    title: Le procès de l'utérus
   suggested_action: follow_one_time
 - url: https://lundi.am/Le-syndrome-Florent-Richard
   type: rss
@@ -100824,20 +100897,6 @@ candidates:
   metadata:
     title: Mémoires ensevelies
   suggested_action: follow_one_time
-- url: https://lundi.am/Monter-a-cheval
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Monter à cheval — Un douzième sport pour trouver l'ouverture - 14 décembre / Mouvement , Avec une grosse photo
-      en haut , 2
-    timestamp: '2026-12-15T22:40:56'
-  seen_count: 2
-  domain: lundi.am
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  metadata:
-    title: Monter à cheval
-  suggested_action: follow_one_time
 - url: https://lundi.am/Natalisme-eugenisme-et-technofascisme
   type: rss
   found_from:
@@ -100867,19 +100926,6 @@ candidates:
   last_seen: '2026-08-08'
   metadata:
     title: Nos corps liés
-  suggested_action: follow_one_time
-- url: https://lundi.am/Notre-Kolere-Fragments-lyceens
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Notre Kolère - Fragments lycéens — Vidéo - 14 décembre / Avec une grosse photo en haut , Mouvement , 2
-    timestamp: '2026-12-15T22:40:56'
-  seen_count: 2
-  domain: lundi.am
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  metadata:
-    title: Notre Kolère - Fragments lycéens
   suggested_action: follow_one_time
 - url: https://lundi.am/Notre-salut-d-Emmanuel-Marre
   type: rss
@@ -100935,20 +100981,6 @@ candidates:
   last_seen: '2026-12-17'
   metadata:
     title: Pêle s'emmêle
-  suggested_action: follow_one_time
-- url: https://lundi.am/Pluies-de-baffes-contre-Bollore
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: « Pluies de baffes contre Bolloré » — Retour sur dix journées d'actions contre l'empire Bolloré - 14 décembre
-      / Avec une grosse photo en haut , Mouvement , 2
-    timestamp: '2026-12-15T22:40:56'
-  seen_count: 2
-  domain: lundi.am
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  metadata:
-    title: « Pluies de baffes contre Bolloré »
   suggested_action: follow_one_time
 - url: https://lundi.am/Poemes-bricoles
   type: rss
@@ -101017,20 +101049,6 @@ candidates:
   last_seen: '2026-05-17'
   metadata:
     title: Quelques réflexions sur la désertion du monde technique
-  suggested_action: follow_one_time
-- url: https://lundi.am/Recit-de-l-apres-midi-d-audience-au-tribunal-de-Bobigny
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Une après-midi d'audience ordinaire avec Ritchy Thibault — Reportage au tribunal de Bobigny - 14 décembre / Avec
-      une grosse photo en haut , Terreur , 2
-    timestamp: '2026-12-15T22:40:56'
-  seen_count: 2
-  domain: lundi.am
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-17'
-  metadata:
-    title: Une après-midi d'audience ordinaire avec Ritchy Thibault
   suggested_action: follow_one_time
 - url: https://lundi.am/Reconfigurations-de-la-droite-colombienne-d-Uribe-a-De-la-Espriella
   type: rss
@@ -103509,6 +103527,21 @@ candidates:
   metadata:
     title: '98 000 hectares de forêt brûlés en 2026 : un record depuis 1976'
   suggested_action: follow_one_time
+- url: https://reporterre.net/A-Bure-apres-la-poubelle-nucleaire-un-data-center
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Enfouir les déchets nucléaires et accueillir un data center : le sacrifice d''un territoire — Un centre de données
+      et/ou supercalculateur pourrait être construit à proximité de Bure, dans la Meuse, où est déjà prévu Cigéo, le centre
+      d''enfouissement de déchets radioactifs. Les riverains crient au scan'
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: 'Enfouir les déchets nucléaires et accueillir un data center : le sacrifice d''un territoire'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/A-Lyon-la-Metropole-de-droite-supprime-le-RSA-pour-jeunes-des-Ecologistes
   type: rss
   found_from:
@@ -103734,6 +103767,21 @@ candidates:
   metadata:
     title: '« Arrêtez de parler de camions » : la Coupe du monde de biathlon mise toujours sur de la neige acheminée par la
       route'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Article-L-Etat-est-impuissant-face-aux-interets-agricoles-pourquoi-l-eau-du-robinet-est
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« L''État est impuissant face aux intérêts agricoles » : pourquoi l''eau du robinet est toujours polluée — Des
+      substances toxiques non recherchées, des cocktails chimiques peu évalués... L'' ONG Générations futures accuse les pouvoirs
+      publics de minimiser la pollution de l''eau aux pesticides. Sur le te'
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: '« L''État est impuissant face aux intérêts agricoles » : pourquoi l''eau du robinet est toujours polluée'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Au-Pays-basque-on-n-a-pas-la-memoire-courte-2-300-personnes-font-barrage-a-un-banquet-de
   type: rss
@@ -104850,6 +104898,21 @@ candidates:
   last_seen: '2026-11-17'
   metadata:
     title: La droite et les lobbies tentent d'empêcher la régulation des data centers en Espagne
+  suggested_action: follow_one_time
+- url: https://reporterre.net/David-Lisnard-le-candidat-de-la-droite-qui-fustige-l-ecototalitarisme-le-wokisme-et-tous
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: David Lisnard, le candidat de la droite qui fustige « l'écototalitarisme, le wokisme et tous ces délires » —
+      Il est désormais connu pour son arrachage de bouchon de bouteille d'eau, afin de symboliser l'« ineptie » des normes
+      environnementales. Le programme écologique de l'ultralibéral David Lisnard
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: David Lisnard, le candidat de la droite qui fustige « l'écototalitarisme, le wokisme et tous ces délires »
   suggested_action: follow_one_time
 - url: https://reporterre.net/De-la-moisissure-pour-depolluer-nos-sols-La-piste-prometteuse-des-champignons
   type: rss
@@ -106823,6 +106886,21 @@ candidates:
   metadata:
     title: '« La convergence des luttes existe ! » : des paysans aux côtés des lycéens'
   suggested_action: follow_one_time
+- url: https://reporterre.net/La-filiere-foie-gras-gavee-d-aides-publiques-en-Nouvelle-Aquitaine
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'La filière foie gras gavée d''aides publiques en Nouvelle-Aquitaine — Les aides publiques maintiennent à flot
+      la filière foie gras de Nouvelle-Aquitaine, qui assure 56 % de la production nationale de canards gras. C''est ce qu''affirme
+      l''Observatoire des subventions et aides agricoles en France. Cette '
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: La filière foie gras gavée d'aides publiques en Nouvelle-Aquitaine
+  suggested_action: follow_one_time
 - url: https://reporterre.net/La-foret-francaise-grandit-mais-va-de-plus-en-plus-mal
   type: rss
   found_from:
@@ -107063,6 +107141,21 @@ candidates:
   metadata:
     title: 'Lancer de cendres : la Commission européenne « condamne fermement » l''action des malades du cancer'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Le-G20-preside-par-Trump-silencieux-sur-le-climat-Lula-refuse-de-signer-la-declaration
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale — Le Brésil
+      a été le seul membre du G20 à ne pas signer la déclaration finale. Le pays a justifié sa décision par le « silence »
+      du document sur le climat. Le G20 a pour membres les 19 États les plus éco'
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: 'Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Le-Giec-reste-en-crise-aucun-accord-n-ayant-ete-trouve-sur-l-agenda-de-publication
   type: rss
   found_from:
@@ -107197,6 +107290,21 @@ candidates:
   last_seen: '2026-11-09'
   metadata:
     title: Le bruit, une « source de stress omniprésent » pour la biodiversité
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Le-calendrier-ecologiste-de-Reporterre-est-disponible-reprenez-le-controle-du-temps
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Toujours pressé ? Reprenez le contrôle de votre temps avec ce calendrier écologiste et révolutionnaire — Avec
+      son calendrier écologiste, Reporterre vous invite à rompre avec l'accélérationnisme ambiant pour faire place à la diversité
+      des rythmes du vivant. Reprendre le contrôle de notre temps, n'est
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Toujours pressé ? Reprenez le contrôle de votre temps avec ce calendrier écologiste et révolutionnaire
   suggested_action: follow_one_time
 - url: https://reporterre.net/Le-changement-climatique-a-bien-favorise-les-feux-de-foret
   type: rss
@@ -107725,6 +107833,21 @@ candidates:
   last_seen: '2026-10-15'
   metadata:
     title: Les frigos de plus de 200 supermarchés visés par une cyberattaque
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Les-futurs-reacteurs-nucleaires-EPR2-devront-mieux-anticiper-les-manques-d-eau
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau — Le nucléaire devra davantage
+      anticiper les tensions sur la ressource en eau. Dans un rapport publié le 16 décembre, le Haut-commissariat à la stratégie
+      et au plan ( HCSP ) estime que le changement climatique ne rend pas
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau
   suggested_action: follow_one_time
 - url: https://reporterre.net/Les-geants-petroliers-ont-double-leurs-profits-depuis-le-debut-de-la-guerre-en-Iran
   type: rss
@@ -108567,6 +108690,21 @@ candidates:
     title: '« On avait un potager avant, mais avec tout ça, on l''a retiré » : les voisins de sites industriels face à l''angoisse
       des pollutions'
   suggested_action: follow_one_time
+- url: https://reporterre.net/On-est-obliges-de-continuer-a-vivre-ici-les-habitants-inquiets-de-la-pollution-apres-l
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Un village soufflé par l''explosion d''une usine d''explosifs : en Serbie, les habitants s''inquiètent de la
+      pollution — L''explosion d''une usine d''explosifs en Serbie a soufflé un village dans la nuit du 11 au 12 décembre
+      et fait 14 morts et près de 2 000 blessés. Les habitants s''organisent pour réparer'
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: 'Un village soufflé par l''explosion d''une usine d''explosifs : en Serbie, les habitants s''inquiètent de la pollution'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/On-est-souvent-les-derniers-a-etre-ecoutes-les-lyceens-des-quartiers-creent-leur-syndicat
   type: rss
   found_from:
@@ -108642,6 +108780,22 @@ candidates:
   last_seen: '2026-11-29'
   metadata:
     title: 'Écoles cernées de pesticides : des parents veulent interdire les épandages près des classes'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/On-nous-a-dit-C-est-la-Bretagne-c-est-comme-ca-sideration-apres-la-decouverte-d-un-gaz
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« On nous a dit : “C''est la Bretagne, c''est comme ça” » : sidération après la découverte d''un gaz radioactif
+      dans une école primaire — 95 plaintes de parents d''élèves ont été déposées dans le Finistère après la découverte de
+      taux importants de radon, un gaz cancérigène, dans une école primaire de Do'
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: '« On nous a dit : “C''est la Bretagne, c''est comme ça” » : sidération après la découverte d''un gaz radioactif
+      dans une école primaire'
   suggested_action: follow_one_time
 - url: https://reporterre.net/On-soutient-les-agriculteurs-en-cas-de-difficultes-les-Amap-un-modele-de-resilience-face
   type: rss
@@ -109533,6 +109687,21 @@ candidates:
     title: '« Sans notre intervention, il n''y aurait quasiment plus de busards en France » : comment agriculteurs et écologistes
       protègent ces oiseaux des champs'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Sardines-maquereaux-et-merlans-les-nouveaux-quotas-de-peche-de-l-UE-manquent-d-ambition
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Sardines, maquereaux et merlans : l''UE s''accorde sur de nouveaux quotas de pêche — Après de longues heures
+      de négociation, les pays de l''Union européenne ont trouvé un accord, dans la nuit de mardi à mercredi 16 décembre,
+      sur les quotas de pêche de 2027. Concernant la sole du golfe de Gascogne, dont'
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: 'Sardines, maquereaux et merlans : l''UE s''accorde sur de nouveaux quotas de pêche'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Se-disant-victimes-d-un-apartheid-environnemental-les-Palestiniens-d-Israel-attendent-peu-des-elections-legislatives
   type: rss
   found_from:
@@ -109850,6 +110019,22 @@ candidates:
   metadata:
     title: 'Un Loto pour sauver les forêts incendiées : la fausse bonne idée du gouvernement'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Un-acharnement-incroyable-Valerie-Murat-condamnee-en-appel-pour-avoir-alerte-sur-les
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« Un acharnement incroyable » : Valérie Murat condamnée en appel pour avoir alerté sur les pesticides dans le
+      vin — Valérie Murat, qui avait alerté sur la présence de pesticides dans des vins labellisés, a été déboutée par la
+      cour d''appel de Bordeaux, le 15 décembre, confirmant sa condamnation pour '
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: '« Un acharnement incroyable » : Valérie Murat condamnée en appel pour avoir alerté sur les pesticides dans le
+      vin'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Un-amendement-du-RN-reautorise-la-location-de-passoires-thermiques
   type: rss
   found_from:
@@ -109909,6 +110094,21 @@ candidates:
   last_seen: '2026-11-27'
   metadata:
     title: Un chêne de 400 ans échappe pour la troisième fois à un projet immobilier
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Un-commissaire-enqueteur-radie-apres-un-avis-defavorable-sur-un-projet-eolien-d-EDF
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Un commissaire-enquêteur radié après un avis défavorable sur un projet éolien d'EDF — Gabriel Ullmann semble
+      décidément être un commissaire-enquêteur qui dérange. Cette fonction essentielle à la démocratie environnementale consiste
+      à mener des enquêtes publiques sur les grands projets d'aménagement.
+    timestamp: '2026-12-17T09:18:18'
+  seen_count: 2
+  domain: reporterre.net
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Un commissaire-enquêteur radié après un avis défavorable sur un projet éolien d'EDF
   suggested_action: follow_one_time
 - url: https://reporterre.net/Un-enfant-de-12-ans-renvoye-de-son-college-pour-son-tee-shirt-Palestine
   type: rss
@@ -142503,21 +142703,6 @@ candidates:
   metadata:
     title: 78 % des rivières perdent de l'oxygène, notamment à cause du réchauffement climatique
   suggested_action: follow_one_time
-- url: https://reporterre.net/A-Bure-apres-la-poubelle-nucleaire-un-data-center
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: 'Enfouir les déchets nucléaires et accueillir un data center : le sacrifice d''un territoire — Un centre de données
-      et/ou supercalculateur pourrait être construit à proximité de Bure, dans la Meuse, où est déjà prévu Cigéo, le centre
-      d''enfouissement de déchets radioactifs. Les riverains crient au scan'
-    timestamp: '2026-12-17T09:18:18'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-  metadata:
-    title: 'Enfouir les déchets nucléaires et accueillir un data center : le sacrifice d''un territoire'
-  suggested_action: follow_one_time
 - url: https://reporterre.net/A-cause-de-l-IA-une-ruee-vers-le-gaz-fossile-debute-en-France
   type: rss
   found_from:
@@ -142608,21 +142793,6 @@ candidates:
   metadata:
     title: Des militants écologistes privés de manifestation par une mesure antiterroriste
   suggested_action: follow_one_time
-- url: https://reporterre.net/Article-L-Etat-est-impuissant-face-aux-interets-agricoles-pourquoi-l-eau-du-robinet-est
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: '« L''État est impuissant face aux intérêts agricoles » : pourquoi l''eau du robinet est toujours polluée — Des
-      substances toxiques non recherchées, des cocktails chimiques peu évalués... L'' ONG Générations futures accuse les pouvoirs
-      publics de minimiser la pollution de l''eau aux pesticides. Sur le te'
-    timestamp: '2026-12-17T09:18:18'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-  metadata:
-    title: '« L''État est impuissant face aux intérêts agricoles » : pourquoi l''eau du robinet est toujours polluée'
-  suggested_action: follow_one_time
 - url: https://reporterre.net/Attentat-de-Trappes-Il-faut-penser-ce-qui-relie-les-actes-de-racisme-quotidien-et-ce-type-d-evenements-extremes
   type: rss
   found_from:
@@ -142712,6 +142882,21 @@ candidates:
   last_seen: '2026-06-25'
   metadata:
     title: Avec la canicule moins de nucléaire, mais plus de gaz
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« Il a tenté » : le départ d''António Guterres laisse l''ONU sans boussole pour le climat — Malgré ses positions
+      fortes sur l''urgence climatique et la fin des énergies fossiles, António Guterres quitte la tête des Nations unies
+      sur un constat d''échec. Dix ans après son arrivée, le multilatéralisme cli'
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: '« Il a tenté » : le départ d''António Guterres laisse l''ONU sans boussole pour le climat'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Avec-sa-sale-gueule-il-est-le-bouc-emissaire-ideal-a-la-rencontre-du-silure-le-geant-de
   type: rss
@@ -143328,21 +143513,6 @@ candidates:
   metadata:
     title: David Lisnard, des relents trumpistes sans un mot sur l'écologie
   suggested_action: follow_one_time
-- url: https://reporterre.net/David-Lisnard-le-candidat-de-la-droite-qui-fustige-l-ecototalitarisme-le-wokisme-et-tous
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: David Lisnard, le candidat de la droite qui fustige « l'écototalitarisme, le wokisme et tous ces délires » —
-      Il est désormais connu pour son arrachage de bouchon de bouteille d'eau, afin de symboliser l'« ineptie » des normes
-      environnementales. Le programme écologique de l'ultralibéral David Lisnard
-    timestamp: '2026-12-17T09:18:18'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-  metadata:
-    title: David Lisnard, le candidat de la droite qui fustige « l'écototalitarisme, le wokisme et tous ces délires »
-  suggested_action: follow_one_time
 - url: https://reporterre.net/De-CNews-aux-Relay-pourquoi-des-activistes-s-en-prennent-a-Bollore
   type: rss
   found_from:
@@ -143387,6 +143557,21 @@ candidates:
   last_seen: '2026-06-30'
   metadata:
     title: Des jardins sans gazon ? Ça existe, et c'est réussi !
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Des-meduses-geantes-devant-une-centrale-nucleaire-la-justice-desavoue-EDF-qui-reclamait-800-000-euros-a-Greenpeace
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Des méduses géantes devant une centrale nucléaire : la justice désavoue EDF face à Greenpeace — Combien coûte
+      une blessure d''amour-propre chez EDF ? Un demi-million d''euros, à en croire l''électricien. Nettement moins, selon
+      le tribunal correctionnel de Dunkerque (Nord), qui a débouté l''entreprise de'
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: 'Des méduses géantes devant une centrale nucléaire : la justice désavoue EDF face à Greenpeace'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Des-pesticides-interdits-retrouves-dans-des-epices-Ducros-du-riz-Taureau-Aile-et-du-the
   type: rss
@@ -143509,6 +143694,21 @@ candidates:
     title: Enfants mariés, grossesses non désirées... Les catastrophes climatiques ont des conséquences « dramatiques » pour
       les filles
   suggested_action: follow_one_time
+- url: https://reporterre.net/Entasses-dans-des-cages-et-blesses-une-ONG-reclame-l-interdiction-de-la-vente-de-saumon-norvegien
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Entassés dans des cages et blessés : une ONG réclame l''interdiction de la vente de saumon norvégien — À l''approche
+      des fêtes de fin d''année, l'' ONG européenne de défense des consommateurs Foodwatch appelle à retirer des rayons des
+      supermarchés le saumon provenant de Norvège. Elle a rendu publiques l'
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: 'Entassés dans des cages et blessés : une ONG réclame l''interdiction de la vente de saumon norvégien'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Essais-nucleaires-l-Algerie-reclame-a-la-France-l-emplacement-des-dechets-radioactifs
   type: rss
   found_from:
@@ -143601,6 +143801,21 @@ candidates:
   metadata:
     title: 'Expulsion d''Andreas Malm : « Une mesure antiterroriste appliquée à un universitaire venu donner une conférence »'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Face-aux-82-data-centers-imposes-par-Macron-la-resistance-prend-de-l-ampleur
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Face aux 82 data centers imposés par Macron, la résistance prend de l''ampleur — Des opposants ont perturbé
+      le débat public sur un projet de data center pharaonique, initié par l''Élysée, dans la Somme. La veille, neuf villes
+      de Seine-Saint-Denis ont voté un moratoire. Les signes d''une résistance qui '
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Face aux 82 data centers imposés par Macron, la résistance prend de l'ampleur
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Face-aux-canicules-faisons-corps-avec-les-arbres
   type: rss
   found_from:
@@ -143630,6 +143845,21 @@ candidates:
   last_seen: '2026-11-19'
   metadata:
     title: 'Fatima Ouassak et Alice Coffin : « On ne veut pas laisser l''écologie à Hugo Clément »'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Financements-du-velo-un-coup-de-canif-gouvernemental-qui-met-les-associations-a-mal
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« Un coup de massue pour l''équipe » : la fédération de défense du vélo en liquidation judiciaire — Victime
+      d''un choix budgétaire du gouvernement, le bras opérationnel de la Fédération française des usagères et usagers de la
+      bicyclette se voit privé d''une grande partie de ses moyens. Un coup terrible'
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: '« Un coup de massue pour l''équipe » : la fédération de défense du vélo en liquidation judiciaire'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Fleurs-bio-et-francaises-une-filiere-qui-se-developpe-a-la-debrouille
   type: rss
@@ -143930,6 +144160,21 @@ candidates:
   metadata:
     title: 'L''IA pour accélérer la course au pétrole : TotalEnergies et Mistral AI signent un accord à 100 millions'
   suggested_action: follow_one_time
+- url: https://reporterre.net/L-eau-du-robinet-est-marron-a-Mayotte-la-crainte-de-troubles-neurologiques-chez-les
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« L''eau est marron » : une nouvelle crise éprouve une population déjà privée d''eau à Mayotte — À Mayotte,
+      un tiers des habitants sont privés d''eau du robinet, qui vire au vert ou au marron. En cause, les taux de manganèse
+      multipliés par six, dans un territoire qui rationne l''eau depuis dix ans. Tsim'
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: '« L''eau est marron » : une nouvelle crise éprouve une population déjà privée d''eau à Mayotte'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/L-extreme-droite-francaise-participe-a-un-sommet-antiwoke-et-anticlimat-a-Londres
   type: rss
   found_from:
@@ -144020,6 +144265,21 @@ candidates:
   metadata:
     title: « Le débat sur la climatisation est une diversion »
   suggested_action: follow_one_time
+- url: https://reporterre.net/La-consommation-mondiale-de-charbon-atteint-un-record-en-2026
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: La consommation mondiale de charbon atteint un record en 2026 — La consommation de charbon a atteint un nouveau
+      record en 2026 pour la sixième année consécutive, a annoncé l'Agence internationale de l'énergie ( AIE ). Cette hausse
+      est due à la guerre au Moyen-Orient. Cette énergie fossile très pollu
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: La consommation mondiale de charbon atteint un record en 2026
+  suggested_action: follow_one_time
 - url: https://reporterre.net/La-cooperative-citoyenne-d-electricite-un-modele-qui-fait-ses-preuves-jusque-dans-les
   type: rss
   found_from:
@@ -144064,21 +144324,6 @@ candidates:
   last_seen: '2026-10-07'
   metadata:
     title: La droite tente de parler d'écologie (et c'est un fiasco)
-  suggested_action: follow_one_time
-- url: https://reporterre.net/La-filiere-foie-gras-gavee-d-aides-publiques-en-Nouvelle-Aquitaine
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: 'La filière foie gras gavée d''aides publiques en Nouvelle-Aquitaine — Les aides publiques maintiennent à flot
-      la filière foie gras de Nouvelle-Aquitaine, qui assure 56 % de la production nationale de canards gras. C''est ce qu''affirme
-      l''Observatoire des subventions et aides agricoles en France. Cette '
-    timestamp: '2026-12-17T09:18:18'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-  metadata:
-    title: La filière foie gras gavée d'aides publiques en Nouvelle-Aquitaine
   suggested_action: follow_one_time
 - url: https://reporterre.net/La-loi-d-urgence-agricole-ignore-la-realite-climatique
   type: rss
@@ -144155,35 +144400,35 @@ candidates:
   metadata:
     title: La préfecture interdit les rassemblements aux abords des lycées à Strasbourg
   suggested_action: follow_one_time
-- url: https://reporterre.net/Le-G20-preside-par-Trump-silencieux-sur-le-climat-Lula-refuse-de-signer-la-declaration
+- url: https://reporterre.net/Le-Conseil-constitutionnel-valide-la-loi-d-usage-d-armes-par-les-forces-de-l-Etat
   type: rss
   found_from:
   - source: 'RSS feed: Reporterre — RSS principal'
-    context: 'Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale — Le Brésil
-      a été le seul membre du G20 à ne pas signer la déclaration finale. Le pays a justifié sa décision par le « silence »
-      du document sur le climat. Le G20 a pour membres les 19 États les plus éco'
-    timestamp: '2026-12-17T09:18:18'
+    context: Le Conseil constitutionnel valide la loi d'usage d'armes par les forces de l'État — Le Conseil constitutionnel
+      a validé, le 17 décembre, la loi contestée instaurant une présomption d'usage légal des armes par les forces de l'État,
+      que les parlementaires de gauche avaient qualifiée de « permis de tue
+    timestamp: '2026-12-19T08:55:38'
   seen_count: 1
   domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
   metadata:
-    title: 'Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale'
+    title: Le Conseil constitutionnel valide la loi d'usage d'armes par les forces de l'État
   suggested_action: follow_one_time
-- url: https://reporterre.net/Le-calendrier-ecologiste-de-Reporterre-est-disponible-reprenez-le-controle-du-temps
+- url: https://reporterre.net/Le-RN-se-repeint-en-vert-en-Guadeloupe-100-communication-zero-action
   type: rss
   found_from:
   - source: 'RSS feed: Reporterre — RSS principal'
-    context: Toujours pressé ? Reprenez le contrôle de votre temps avec ce calendrier écologiste et révolutionnaire — Avec
-      son calendrier écologiste, Reporterre vous invite à rompre avec l'accélérationnisme ambiant pour faire place à la diversité
-      des rythmes du vivant. Reprendre le contrôle de notre temps, n'est
-    timestamp: '2026-12-17T09:18:18'
+    context: Le RN fait semblant d'être écolo pour séduire les électeurs guadeloupéens — Accès à l'eau, algues, agriculture...
+      Le parti d'extrême droite mise sur les sujets environnementaux pour attirer la population. Mais cette opération séduction
+      cache souvent des discours vides et des choix antiécologiques. P
+    timestamp: '2026-12-19T08:55:38'
   seen_count: 1
   domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
   metadata:
-    title: Toujours pressé ? Reprenez le contrôle de votre temps avec ce calendrier écologiste et révolutionnaire
+    title: Le RN fait semblant d'être écolo pour séduire les électeurs guadeloupéens
   suggested_action: follow_one_time
 - url: https://reporterre.net/Le-cap-Ferret-evacue-des-milliers-d-hectares-en-fumee-l-incendie-de-Gironde-rappelle-le
   type: rss
@@ -144229,6 +144474,21 @@ candidates:
   last_seen: '2026-09-29'
   metadata:
     title: '« Je suis arrivée au bout des gestes individuels » : les marches pour le climat relancent le rapport de force'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Le-glyphosate-reautorise-pour-les-sept-prochaines-annees
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Le glyphosate réautorisé pour les sept prochaines années — Le glyphosate reste autorisé jusqu'en 2033, a appris
+      France Inter. Depuis 2015, l'herbicide est classé comme « cancérogène probable » par le Centre international de recherche
+      sur le cancer ( CIRC ). L'avocate des associations environnemental
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Le glyphosate réautorisé pour les sept prochaines années
   suggested_action: follow_one_time
 - url: https://reporterre.net/Le-monde-entier-regarde-ce-que-vous-faites-Greta-Thunberg-rejoint-les-lyceens-de-Seine-Saint-Denis
   type: rss
@@ -144320,6 +144580,21 @@ candidates:
   metadata:
     title: 'Légitime défense des policiers : la pétition à 730 000 signatures enterrée par l''Assemblée'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Les-7-coups-fourres-du-budget-2027
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie — Après des mois d'atermoiements, le budget 2027
+      devrait être définitivement adopté. Subventions à l'avion, taxe sous couvert de « verdissement », baisses de crédits
+      pesant sur l'écologie… Il dissimule de nombreux reculs. Le rejet probab
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Les-Securites-sociales-ecologiques-peuvent-nous-sortir-du-desastre
   type: rss
   found_from:
@@ -144366,6 +144641,21 @@ candidates:
     title: '« Plus ils sont petits, plus ils sont toxiques » : comment les déchets de l''agro-industrie finissent en microplastiques
       dans les champs'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Les-deputes-autorisent-la-location-de-passoires-thermiques-en-cas-de-renovation
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Les députés autorisent la location de passoires thermiques en cas de rénovation — La saga de la location des
+      passoires thermiques se poursuit. Le 16 décembre, les députés ont adopté en nouvelle lecture, par 239 voix contre 54,
+      le projet de loi de relance et de décentralisation du logement. L'interdi
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Les députés autorisent la location de passoires thermiques en cas de rénovation
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Les-ecogestes-reprise-en-main-de-son-quotidien-ou-depolitisation-de-l-ecologie
   type: rss
   found_from:
@@ -144395,21 +144685,6 @@ candidates:
   last_seen: '2026-06-30'
   metadata:
     title: Les forêts françaises stockent moins de CO2 à cause de mauvais choix politiques
-  suggested_action: follow_one_time
-- url: https://reporterre.net/Les-futurs-reacteurs-nucleaires-EPR2-devront-mieux-anticiper-les-manques-d-eau
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau — Le nucléaire devra davantage
-      anticiper les tensions sur la ressource en eau. Dans un rapport publié le 16 décembre, le Haut-commissariat à la stratégie
-      et au plan ( HCSP ) estime que le changement climatique ne rend pas
-    timestamp: '2026-12-17T09:18:18'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-  metadata:
-    title: Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau
   suggested_action: follow_one_time
 - url: https://reporterre.net/Les-precurseuses-de-l-ecologie-Rosa-Luxemburg-icone-revolutionnaire-et-naturaliste
   type: rss
@@ -144759,37 +145034,6 @@ candidates:
   metadata:
     title: Pour 64 000 Français, l'automne a débuté sans eau potable au robinet
   suggested_action: follow_one_time
-- url: https://reporterre.net/On-est-obliges-de-continuer-a-vivre-ici-les-habitants-inquiets-de-la-pollution-apres-l
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: 'Un village soufflé par l''explosion d''une usine d''explosifs : en Serbie, les habitants s''inquiètent de la
-      pollution — L''explosion d''une usine d''explosifs en Serbie a soufflé un village dans la nuit du 11 au 12 décembre
-      et fait 14 morts et près de 2 000 blessés. Les habitants s''organisent pour réparer'
-    timestamp: '2026-12-17T09:18:18'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-  metadata:
-    title: 'Un village soufflé par l''explosion d''une usine d''explosifs : en Serbie, les habitants s''inquiètent de la pollution'
-  suggested_action: follow_one_time
-- url: https://reporterre.net/On-nous-a-dit-C-est-la-Bretagne-c-est-comme-ca-sideration-apres-la-decouverte-d-un-gaz
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: '« On nous a dit : “C''est la Bretagne, c''est comme ça” » : sidération après la découverte d''un gaz radioactif
-      dans une école primaire — 95 plaintes de parents d''élèves ont été déposées dans le Finistère après la découverte de
-      taux importants de radon, un gaz cancérigène, dans une école primaire de Do'
-    timestamp: '2026-12-17T09:18:18'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-  metadata:
-    title: '« On nous a dit : “C''est la Bretagne, c''est comme ça” » : sidération après la découverte d''un gaz radioactif
-      dans une école primaire'
-  suggested_action: follow_one_time
 - url: https://reporterre.net/On-va-rester-aussi-longtemps-que-possible-des-ecureuils-tentent-de-bloquer-l-A412
   type: rss
   found_from:
@@ -144864,6 +145108,21 @@ candidates:
   last_seen: '2026-11-19'
   metadata:
     title: 'PFAS : le combat du député vert Nicolas Thierry récompensé par un prix international'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Parrainage-de-flamant-rose-microscope-et-jeu-militant-notre-selection-de-cadeaux-de-Noel
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: 'Parrainage de flamant rose, revues naturalistes et jeu militant : notre sélection de cadeaux de Noël — Qu''offrir
+      à Noël pour éviter les Lego et autres figurines en plastique ? La rédaction de Reporterre a établi une liste de cadeaux
+      d''éveil à la nature pour les petits, et de bonnes idées de jeux de '
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: 'Parrainage de flamant rose, revues naturalistes et jeu militant : notre sélection de cadeaux de Noël'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Partir-seule-tracer-sa-route-ces-livres-feministes-pour-passer-a-l-acte
   type: rss
@@ -144970,6 +145229,21 @@ candidates:
   metadata:
     title: 'Pollution de l''eau : quand détruire coûte moins cher que respecter les règles'
   suggested_action: follow_one_time
+- url: https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Aider les ours en plantant des arbres fruitiers ? Un défi dans les Pyrénées — En Ariège, des bénévoles de l'association
+      Ferus plantent des arbres fruitiers pour tenter de construire une cohabitation plus apaisée entre l'ours, majoritairement
+      végétarien, et les éleveurs. Le Couserans (Ariège), report
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Aider les ours en plantant des arbres fruitiers ? Un défi dans les Pyrénées
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Pour-extraire-son-sable-Lafarge-devore-les-meandres-de-la-Seine
   type: rss
   found_from:
@@ -145045,6 +145319,21 @@ candidates:
   metadata:
     title: Près de 80 morts au Népal et en Inde après des pluies diluviennes et des glissements de terrain
   suggested_action: follow_one_time
+- url: https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '16 000 gardes à vue depuis octobre : le mouvement lycéen bravera-t-il la répression ce samedi ? — Les appels
+      à battre le pavé fleurissent sur les murs et en ligne ce samedi 19 décembre. Mais combien, parmi les milliers de jeunes
+      passés par la garde à vue ou les conseils de discipline cet automne, os'
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: '16 000 gardes à vue depuis octobre : le mouvement lycéen bravera-t-il la répression ce samedi ?'
+  suggested_action: follow_one_time
 - url: https://reporterre.net/Pro-A69-pesticides-et-megabassines-Ces-senateurs-en-pointe-contre-l-ecologie
   type: rss
   found_from:
@@ -145074,6 +145363,21 @@ candidates:
   last_seen: '2026-06-30'
   metadata:
     title: Quand la marche nourrit, guérit et émancipe
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir) — Après la fonte
+      des glaces, émergent de tous nouveaux écosystèmes dont les scientifiques se délectent et qu'il faut protéger. Trois
+      documentaires qui nous permettent de contempler la problématique de (très
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)
   suggested_action: follow_one_time
 - url: https://reporterre.net/Que-mon-cancer-soit-comptabilise-comme-cause-par-les-pesticides-le-combat-d-un-agriculteur-malade
   type: rss
@@ -145165,6 +145469,21 @@ candidates:
   last_seen: '2026-05-19'
   metadata:
     title: 'Redressement judiciaire de FNE Rhône : le tribunal valide le plan de l''association'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Rejets-toxiques-odeur-d-oeufs-pourris-la-face-sombre-des-usines-LVMH-en-France
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: Derrière les sacs Louis Vuitton, des usines françaises aux rejets toxiques et à l'odeur d'œuf pourri — Une commune
+      accablée par une odeur « insupportable » de putréfaction et de soufre, une autre affectée par des substances hautement
+      toxiques... Grâce à des documents exclusifs, Reporterre révèle des
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: Derrière les sacs Louis Vuitton, des usines françaises aux rejets toxiques et à l'odeur d'œuf pourri
   suggested_action: follow_one_time
 - url: https://reporterre.net/Renoncer-au-velo-la-France-ne-peut-pas-se-le-permettre-l-alerte-de-40-deputes-et
   type: rss
@@ -145271,21 +145590,6 @@ candidates:
   last_seen: '2026-06-25'
   metadata:
     title: Sans le changement climatique, la canicule aurait été plus fraîche de 2,4 °C à Paris
-  suggested_action: follow_one_time
-- url: https://reporterre.net/Sardines-maquereaux-et-merlans-les-nouveaux-quotas-de-peche-de-l-UE-manquent-d-ambition
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: 'Sardines, maquereaux et merlans : l''UE s''accorde sur de nouveaux quotas de pêche — Après de longues heures
-      de négociation, les pays de l''Union européenne ont trouvé un accord, dans la nuit de mardi à mercredi 16 décembre,
-      sur les quotas de pêche de 2027. Concernant la sole du golfe de Gascogne, dont'
-    timestamp: '2026-12-17T09:18:18'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-  metadata:
-    title: 'Sardines, maquereaux et merlans : l''UE s''accorde sur de nouveaux quotas de pêche'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Scandale-du-chlordecone-Nous-faisons-face-a-un-Etat-tricheur-empoisonneur-et-criminel
   type: rss
@@ -145542,22 +145846,6 @@ candidates:
   metadata:
     title: 'École à distance, pirogues bloquées : un « super El Niño » bouleverse la vie des Guyannais'
   suggested_action: follow_one_time
-- url: https://reporterre.net/Un-acharnement-incroyable-Valerie-Murat-condamnee-en-appel-pour-avoir-alerte-sur-les
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: '« Un acharnement incroyable » : Valérie Murat condamnée en appel pour avoir alerté sur les pesticides dans le
-      vin — Valérie Murat, qui avait alerté sur la présence de pesticides dans des vins labellisés, a été déboutée par la
-      cour d''appel de Bordeaux, le 15 décembre, confirmant sa condamnation pour '
-    timestamp: '2026-12-17T09:18:18'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-  metadata:
-    title: '« Un acharnement incroyable » : Valérie Murat condamnée en appel pour avoir alerté sur les pesticides dans le
-      vin'
-  suggested_action: follow_one_time
 - url: https://reporterre.net/Un-an-apres-l-incendie-le-monde-paysan-tente-peniblement-de-se-relever-dans-les-Corbieres
   type: rss
   found_from:
@@ -145632,21 +145920,6 @@ candidates:
   last_seen: '2026-12-09'
   metadata:
     title: 'Un choix irraisonné : Macron veut créer 8 EPR2 sur des sites déjà vulnérables au chaos climatique'
-  suggested_action: follow_one_time
-- url: https://reporterre.net/Un-commissaire-enqueteur-radie-apres-un-avis-defavorable-sur-un-projet-eolien-d-EDF
-  type: rss
-  found_from:
-  - source: 'RSS feed: Reporterre — RSS principal'
-    context: Un commissaire-enquêteur radié après un avis défavorable sur un projet éolien d'EDF — Gabriel Ullmann semble
-      décidément être un commissaire-enquêteur qui dérange. Cette fonction essentielle à la démocratie environnementale consiste
-      à mener des enquêtes publiques sur les grands projets d'aménagement.
-    timestamp: '2026-12-17T09:18:18'
-  seen_count: 1
-  domain: reporterre.net
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-  metadata:
-    title: Un commissaire-enquêteur radié après un avis défavorable sur un projet éolien d'EDF
   suggested_action: follow_one_time
 - url: https://reporterre.net/Un-diplome-pour-trouver-des-solutions-au-chaos-climatique-les-humanites-environnementales
   type: rss
@@ -145767,6 +146040,21 @@ candidates:
   last_seen: '2026-07-27'
   metadata:
     title: 'Une première : la justice ordonne la destruction de 4 mégabassines illégales'
+  suggested_action: follow_one_time
+- url: https://reporterre.net/Une-profanation-David-Lisnard-baptise-un-engin-de-chantier-sous-le-nom-de-la-militante-ecolo-Rachel-Carson
+  type: rss
+  found_from:
+  - source: 'RSS feed: Reporterre — RSS principal'
+    context: '« Une profanation » : David Lisnard baptise un engin de chantier sous le nom de la militante écolo Rachel Carson
+      — David Lisnard fait décidément parler de lui. Le maire de Cannes (Alpes-Maritimes) et candidat à l''élection présidentielle
+      pour son parti libéral-conservateur Nouvelle Énergie a inauguré'
+    timestamp: '2026-12-19T08:55:38'
+  seen_count: 1
+  domain: reporterre.net
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+  metadata:
+    title: '« Une profanation » : David Lisnard baptise un engin de chantier sous le nom de la militante écolo Rachel Carson'
   suggested_action: follow_one_time
 - url: https://reporterre.net/Une-usine-de-pesticides-mise-a-l-arret-par-200-militants-dans-le-Gard
   type: rss

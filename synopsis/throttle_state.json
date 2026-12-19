@@ -122,9 +122,9 @@
     "Böll Stiftung — Agriculture Atlas (EN)": {
       "url": "https://www.boell.de/en/agriculture-atlas-2019",
       "domain": "www.boell.de",
-      "last_fetch": "2026-11-17T11:31:05Z",
-      "last_fetch_attempts": 6,
-      "last_doc_count": 44,
+      "last_fetch": "2026-12-19T08:54:59Z",
+      "last_fetch_attempts": 7,
+      "last_doc_count": 45,
       "consecutive_low_yield": 0,
       "current_interval_days": 30,
       "last_status_code": 200,
@@ -139,9 +139,9 @@
     "Böll Stiftung — Meat Atlas (EN)": {
       "url": "https://www.boell.de/en/meat-atlas",
       "domain": "www.boell.de",
-      "last_fetch": "2026-11-17T11:31:20Z",
-      "last_fetch_attempts": 6,
-      "last_doc_count": 44,
+      "last_fetch": "2026-12-19T08:55:26Z",
+      "last_fetch_attempts": 7,
+      "last_doc_count": 45,
       "consecutive_low_yield": 0,
       "current_interval_days": 30,
       "last_status_code": 200,
@@ -239,8 +239,8 @@
     "Archive.org — Cuba (ES, réforme agraire & coopératives)": {
       "url": "https://archive.org/advancedsearch.php?q=cuba+AND+language%3A%22spa%22+AND+%28cooperativ*+OR+campesin*+OR+agrari*+OR+%22reforma+agraria%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=30",
       "domain": "archive.org",
-      "last_fetch": "2026-11-17T11:31:30Z",
-      "last_fetch_attempts": 6,
+      "last_fetch": "2026-12-19T08:55:29Z",
+      "last_fetch_attempts": 7,
       "last_doc_count": 7,
       "consecutive_low_yield": 0,
       "current_interval_days": 30,
@@ -324,8 +324,8 @@
     "Reporterre — RSS principal": {
       "url": "https://reporterre.net/spip.php?page=backend",
       "domain": "reporterre.net",
-      "last_fetch": "2026-12-17T09:18:37Z",
-      "last_fetch_attempts": 60,
+      "last_fetch": "2026-12-19T08:55:58Z",
+      "last_fetch_attempts": 61,
       "last_doc_count": 30,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
@@ -341,9 +341,9 @@
     "Lundi.am — RSS principal": {
       "url": "https://lundi.am/spip.php?page=backend",
       "domain": "lundi.am",
-      "last_fetch": "2026-12-17T09:19:06Z",
-      "last_fetch_attempts": 60,
-      "last_doc_count": 19,
+      "last_fetch": "2026-12-19T08:56:28Z",
+      "last_fetch_attempts": 61,
+      "last_doc_count": 10,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
       "last_status_code": 200,
@@ -692,8 +692,8 @@
     "CLACSO — Publicaciones générales": {
       "url": "https://www.clacso.org/publicaciones/",
       "domain": "www.clacso.org",
-      "last_fetch": "2026-11-27T11:48:26Z",
-      "last_fetch_attempts": 9,
+      "last_fetch": "2026-12-19T08:56:45Z",
+      "last_fetch_attempts": 10,
       "last_doc_count": 105,
       "consecutive_low_yield": 0,
       "current_interval_days": 21,
@@ -1324,7 +1324,7 @@
     "infokiosques.net": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-11T19:01:38Z",
+      "robots_txt_cached_at": "2026-12-19T08:54:29Z",
       "robots_disallow": [
         "/ecrire/",
         "/lib/",
@@ -1338,7 +1338,7 @@
     "www.boell.de": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-11T19:02:05Z",
+      "robots_txt_cached_at": "2026-12-19T08:54:30Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1387,7 +1387,7 @@
     "libcom.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-11T19:02:06Z",
+      "robots_txt_cached_at": "2026-12-19T08:55:26Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1429,7 +1429,7 @@
     "crimethinc.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-11T19:02:06Z",
+      "robots_txt_cached_at": "2026-12-19T08:55:27Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1438,7 +1438,7 @@
     "cras31.info": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-11T19:02:07Z",
+      "robots_txt_cached_at": "2026-12-19T08:55:27Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1447,7 +1447,7 @@
     "theanarchistlibrary.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-11T19:02:07Z",
+      "robots_txt_cached_at": "2026-12-19T08:55:28Z",
       "robots_disallow": [
         "/edit/",
         "/bookbuilder/",
@@ -1462,7 +1462,7 @@
     "archive.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-11T19:02:07Z",
+      "robots_txt_cached_at": "2026-12-19T08:55:28Z",
       "robots_disallow": [
         "/control/",
         "/report/"
@@ -1694,7 +1694,7 @@
       "robots_txt_cached_at": "2026-11-13T10:35:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-17T09:19:06Z",
+      "robots_unavailable_at": "2026-12-19T08:56:28Z",
       "robots_unavailable_reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>"
     },
     "www.sinpermiso.info": {
@@ -1849,8 +1849,8 @@
       "robots_txt_cached_at": "2026-12-11T19:03:37Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": null,
-      "robots_unavailable_reason": null
+      "robots_unavailable_at": "2026-12-19T08:56:45Z",
+      "robots_unavailable_reason": "HTTP 502"
     },
     "www.kpa.or.id": {
       "last_request_at": null,

@@ -1463,7 +1463,7 @@
       ],
       "versions": [],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "score_initial": 1,
       "score_final": 1,
       "collected_date": "2026-06-30_16-59",
@@ -5248,7 +5248,7 @@
       "score_initial": 3,
       "score_final": null,
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "lang": "en",
       "title": "Thersitis (2018.11.16) Προβολή της ταινίας \"King and Country\" (1964)"
     },
@@ -13005,7 +13005,7 @@
       "isbn": "",
       "hal_id": "",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "archive_url": "http://web.archive.org/web/20260221074341/https://infokiosques.net/IMG/pdf/ni_ici_ni_ailleurs-nb-recale_pour_massicot-v2_.pdf",
       "title": "Ni ici ni ailleurs ! — version noir et blanc page par page",
       "enrich_abandon": {
@@ -13259,7 +13259,7 @@
       "isbn": "",
       "hal_id": "",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "archive_url": "http://web.archive.org/web/20260221074341/https://infokiosques.net/IMG/pdf/ni_ici_ni_ailleurs-couleur-cahier-24pa4-2024_.pdf",
       "title": "Ni ici ni ailleurs ! — version cahier couleur",
       "enrich_abandon": {
@@ -13342,7 +13342,7 @@
       "isbn": "",
       "hal_id": "",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "archive_url": "http://web.archive.org/web/20260205082305/https://infokiosques.net/IMG/pdf/barricade_ton_squat-cahier-18pa4-2025.pdf",
       "title": "Barricade ton squat — version cahier",
       "enrich_abandon": {
@@ -13425,7 +13425,7 @@
       "doi": "",
       "isbn": "",
       "hal_id": "",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-04T04:10:04Z",
       "title": "Barricade ton squat — version page par page"
     },
@@ -14588,7 +14588,7 @@
       "isbn": "",
       "hal_id": "",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Fanged Noumena"
     },
     "46b9bf44": {
@@ -15123,7 +15123,7 @@
       "score_initial": 0,
       "score_final": 7,
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "lang": "en",
       "collected_date": "2026-06-25_14-34",
       "doc_type": "autre",
@@ -18891,8 +18891,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-01T20:42:15Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Petit Petit guide de panification 3 — le guide du four et du matériel de la boulange",
       "download_status": "ok",
       "enrich_abandon": {
@@ -21104,7 +21104,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "summary": "Version format fil (20p, 2018) de la brochure du Climate Collective traduite par les Brigades d'Actions Paysannes. Critique de la dépossession des terres paysannes, souveraineté alimentaire, agroécologie. Appel à une action collective de masse en Europe du Nord (2019) contre l'agriculture industrielle.",
       "citations": [
         "« Le système agricole industriel dépossède les paysan·ne·s de leurs terres et crée des méga-plantations en monoculture. »",
@@ -21295,7 +21295,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Faites vos jeux !",
       "cover": "covers/47315908.jpg",
       "meta": {
@@ -21642,7 +21642,7 @@
       },
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "archive_url": "http://web.archive.org/web/20220419015428/https://infokiosques.net/IMG/pdf/que-reste-t-il-du-champ-des-possibles-sur-la-ZAD-cahier.pdf",
       "title": "Que reste-t-il du champ des possibles sur la ZAD ?",
       "summary": "Ce texte anonyme d'un paysan boulanger bio impliqué dans les luttes territoriales offre une critique lucide de la trajectoire de la ZAD de Notre-Dame-des-Landes après l'abandon du projet d'aéroport en janvier 2018. Entre 2009 et 2018, la ZAD avait incarné une expérience rare : construire des cabanes, pratiquer l'agriculture sans normes capitalistes, élever des chèvres sans identification électronique. Après le succès et face aux expulsions d'avril 2018, une partie du mouvement accepte les Conventions d'Occupation Précaires (COP) — un système étatique de régularisation administrative. Le texte décortique le piège de cette stratégie : les COP sont non renouvelables, révocables, obligent à rapporter les occupations « illicites », et soumettent la sécurité foncière à une « normalisation » des activités. Cette normalisation signifie devenir exploitant agricole certifié (normes sanitaires strictes, identification électronique, cotisations sociales 3000€+/an), ce qui implique endettement, rentabilité contrainte, et disparition des formes de vie expérimentales. Seules 11 COP sont signées sur 40 demandes, couvrant 170 ha sur 1500. Le texte réserve sa critique la plus tranchante au projet de « fonds de dotation » pour l'achat des terres : élitiste, inoffensif au capitalisme agricole, il contraste radicalement avec une réforme agraire populaire (Via Campesina) qui remettrait en cause l'industrialisation agricole. La distinction centrale : d'un côté, la normalisation pragmatique qui assure la survie matérielle mais renonce à l'ambition politique ; de l'autre, l'horizon d'une réforme agraire radicale sécurisant l'accès à la terre sans endettement. Ce texte pose les questions critiques que les luttes auraient dû se poser : Qu'est-ce qui définit un territoire anticapitaliste ? Comment construire une liberté foncière durable sans tomber dans les pièges de la régularisation d'État ou l'élitisme philanthropique ?"
@@ -21908,7 +21908,7 @@
       },
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "archive_url": "https://web.archive.org/web/20260727112709/https://infokiosques.net/IMG/pdf/Cultiver_ou_mourir-pageparpage.pdf",
       "title": "Cultiver ou mourir",
       "summary": "Cette brochure documenti la lutte en cours du village de Kulon Progo (région de Yogyakarta, Indonésie) contre l'expansion minière de l'entreprise PTJMM, qui menace d'exproprier les terres côtières cultivées par des milliers de paysans et paysannes depuis décennies. Le document combine un diagnostic politique de l'extraction minière en Indonésie avec une histoire ethnographique du village et de ses pratiques agricoles. Les habitants de Kulon Progo pratiquent depuis trente ans une agriculture côtière de faible impact environnemental, cultivant sur les sables du littoral du riz, des patates douces, des pommes de terre, des haricots et des piments rouges — un savoir-faire collectif qui représente bien plus que des revenus économiques : c'est le cœur de l'identité culturelle et de l'autonomie des 42 000 personnes menacées. La brochure documente les méthodes d'accaparement employées : corruption institutionnelle, intimidation par mercenaires, fausses licences, violences physiques et répression policière, cautionnées par les gouvernements locaux et nationaux. Elle met en lumière les conséquences écologiques irréversibles (destruction des forêts, érosion côtière, exposition aux tsunamis) et sociales (pauvreté forcée, perte de moyens de subsistance) de l'extractivisme. Le texte insiste que cette lutte ne concerne pas seulement la propriété foncière, mais la survie d'une culture, d'une autonomie alimentaire et d'un environnement. Publié par le collectif Unrest avec l'approbation de l'organisation locale PPLP-KP, le document est un acte de solidarité politique destiné à exposer mondialement ces pratiques comme « illégales et corrompues ».",
@@ -22294,7 +22294,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "archive_url": "https://web.archive.org/web/20260625103315/https://infokiosques.net/IMG/pdf/zadissidences3-52p-A5-fil.pdf",
       "cover": "covers/095f8db9.jpg",
       "meta": {
@@ -22452,7 +22452,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "archive_url": "https://web.archive.org/web/20260625103428/https://infokiosques.net/IMG/pdf/zadissidences2-24p-A4-cahier.pdf",
       "cover": "covers/073089a1.jpg",
       "meta": {
@@ -22890,7 +22890,7 @@
       ],
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "archive_url": "http://web.archive.org/web/20221005213247/https://infokiosques.net/IMG/pdf/la_fin_de_la_zad-cahier.pdf",
       "title": "La fin de la ZAD, le début de quoi ?",
       "enrichment": {
@@ -23398,7 +23398,7 @@
       },
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "archive_url": "http://web.archive.org/web/20260101181457/https://infokiosques.net/IMG/pdf/zaddissidences-36p-A4-fil.pdf",
       "title": "ZADissidences 1",
       "summary": "« ZADissidences » est une compilation de textes critiques parus dans le Zadnews entre janvier et avril 2018, couvrant la période de l'abandon du projet d'aéroport de Notre-Dame-des-Landes (17 janvier) jusqu'à l'expulsion du 9 avril 2018 et ses suites. Le document rassemble des « voix off » du mouvement d'occupation ZAD, exprimant des positions politiques hétérodoxes face à la normalisation perçue du mouvement. L'enjeu central qui traverse ces textes est la D281, une route traversant la ZAD transformée en « route des chicanes » équipée d'obstacles, de cabanes-vigies et de lieux de vie collectifs. Le document met en avant les conflits internes majeurs autour de trois questions : (1) la stratégie de négociation avec l'État menée par certaines composantes autoproclamées du mouvement (notamment le CMDO), perçue comme une capitulation progressive ; (2) la cohabitation avec les agriculteurs locaux dont les tracteurs circulaient difficilement sur la route transformée ; (3) les mécanismes autoritaires et élitistes de prise de décision au sein du mouvement, notamment l'accaparement de la « légitimité de penser la lutte ». Après l'expulsion du 9 avril (60 arrestations, 200 blessés, destruction de la plupart des cabanes de l'est), l'AG des usages décide de négocier avec la préfecture, aboutissant à une quarantaine de demandes individuelles de légalisation. Les textes critiquent cette marche forcée vers le réformisme et la bureaucratisation, opposant le refus total de négocier avec l'État aux stratégies d'accommodement. Le document valorise explicitement les positions critiques et minoritaires comme traces historiques face aux « vainqueurs » et à la mythification de l'unité du mouvement."
@@ -23459,7 +23459,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Il \"movimento\" è morto, viva la... riforma ! (version italienne)",
       "enrichment": {
         "summary": "Ce texte critique, écrit en automne 2017 à la ZAD de Notre-Dame-des-Landes, analyse les dynamiques internes d'un mouvement d'occupation collective confronté à sa propre institutionnalisation. L'auteur dénonce le glissement progressif d'une lutte pour l'autonomie territoriale vers des positions réformistes, c'est-à-dire vers un retour à la normalité étatique et capitaliste maquillé en victoire politique. Le document reste pertinent pour la thématique foncière et territoriale car il expose comment les mouvements d'occupation de terre (même urbains ou péri-urbains) reproduisent les hiérarchies de pouvoir qu'ils prétendent combattre, et comment les élites politiques au sein de ces mouvements peuvent négocier un retour à l'ordre tout en conservant une aura « alternative ». Le texte se concentre sur deux phases critiques : d'abord les tensions internes entre une aile citoyenne-institutionnelle (Coordination des opposants, COPAIN) et une aile autonome (occupants), puis l'offensive de « nettoyage » où le mouvement lui-même démantèle ses propres structures (la route D281, la cabane « Lama Fâché »). L'auteur met en lumière comment les assemblées générales, censées être démocratiques et émancipatrices, deviennent des outils de domination. C'est une anatomie du riformisme : non pas une défaite imposée de l'extérieur, mais un retournement politique volontaire porté par des acteurs du mouvement eux-mêmes. Pour les luttes foncières et territoriales, le texte offre une lecture avertie des risques de normalisation et de compromis quand l'accent n'est pas mis sur les objectifs transformateurs à long terme — en particulier, quand on ne clarifie pas collectivement ce qu'on entend par autonomie, autogestion, et ce qui distingue une vraie libération d'un simple changement de gestion du territoire.",
@@ -23622,7 +23622,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Il \"movimento\" è morto, viva la... riforma ! (version italienne)",
       "enrichment": {
         "summary": "Ce texte est une critique interne virulente du mouvement d'occupation de la ZAD de Notre-Dame-des-Landes, écrite en automne 2017 par un occupant se distançant du groupe dominant CMDO (Comité pour le Maintien des Occupations). L'auteur analyse comment, sous le couvert d'une « composition » politique présentée comme harmonieuse et unifiée, un petit groupe d'une trentaine d'occupants — disposant des ressources matérielles majeures (fermes, maisons, outils collectifs) — a progressivement pris le contrôle du mouvement sans que cela soit explicitement assumé. Le texte dénonce le réformisme qui, malgré l'apparence radicale du mouvement, s'infiltre graduellement : après l'annonce du retrait du projet d'aéroport (janvier 2018), la lutte basculne vers une « normalisation » et une institutionnalisation silencieuse. L'auteur distingue soigneusement les conflits matériels quotidiens (affectifs, territoriaux) des conflits politiques profonds : les différentes composantes du mouvement n'ont pas les mêmes intérêts, ni la même capacité à combattre le système qui rend nécessaire l'aéroport. La notion de « composition » révèle ainsi comment l'invisibilisation des conflits internes favorise systématiquement ceux qui contrôlent les ressources. Ce travail critique s'inscrit dans une généalogie plus large de la « tendance systématique, génétique de la gauche » à retourner à la normalité et à l'avallo de l'État. L'enjeu : nommer les dynamiques de pouvoir qui traversent aussi les luttes censément autonomes et horizontales, afin que d'autres occupations puissent les reconnaître et s'en défendre.",
@@ -23809,7 +23809,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "The Movement is Dead, Long Live… Reform ! (version anglaise)",
       "enrichment": {
         "summary": "Ce texte est un témoignage critique d'une participante au mouvement du ZAD de Notre-Dame-des-Landes, écrit en automne 2017, quelques mois avant l'abandon officiel du projet d'aéroport par le gouvernement français en janvier 2018. L'autrice dénonce les mécanismes cachés de pouvoir au sein du mouvement, critiquant notamment comment des groupes politiques — particulièrement les Tiqqunistes — ont progressivement réorienté une lutte initialement radicale vers une négociation institutionnelle avec l'État. Le point de rupture principal est la transition soudaine du mouvement d'occupation, qui refusait catégoriquement de remplir des demandes individuelles de projets agricoles formels, vers l'acceptation de ces demandes et leur présentation à la préfecture. L'autrice critique aussi la mythification écologiste du ZAD (« Mother Nature », « retour à la terre » bourgeois-bohème) et insiste sur le fait que le bocage est un paysage totalement humain et productif, non une « nature vierge ». Elle dénonce comment le mouvement a progressivement accepté des compromis successifs — le dégagement de la route, la démolition de cabanes — sous la pression de leadeurs qui opéraient dans l'invisibilité et la manipulation. Le texte propose ainsi une généalogie critique des luttes pour la terre, montrant comment elles peuvent être récupérées par des élites politiques qui opèrent à travers le consensus forcé plutôt que la transparence. C'est un appel à la clarté des conflits internes et à l'importance du débat critique dans les mouvements sociaux.",
@@ -26138,7 +26138,7 @@
         "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 7:30pm (UTC)\n stderr="
       },
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-04T04:10:04Z",
       "archive_url": "https://web.archive.org/web/20260625150500/https://infokiosques.net/IMG/pdf/jeanne_squatteuse_enracinee-40p-A4-fil.pdf",
       "title": "Jeanne, squatteuse enracinée"
@@ -29860,8 +29860,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-10-31T09:38:19Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Plantons le thym, la montagne fleurira",
       "cover": "covers/6081d442.jpg",
       "meta": {
@@ -60268,7 +60268,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Suggestions for improving the management of public business in the House of Commons"
     },
     "dd4541eb": {
@@ -61086,7 +61086,7 @@
       },
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Get Your Own Home the Co-operative Way",
       "author": "Elsie N. Danenberg",
       "summary": "Ce document est un guide pratique datant de 1949 par Elsie Danenberg sur les coopératives de logement aux États-Unis. Il raconte comment plus de 30 000 familles à revenus modestes ont construit leurs propres maisons en se regroupant en associations coopératives, plutôt que chacun de son côté. Le principe fondamental est la substitution de la propriété collective et mutualisée à l'achat individuel spéculatif : au lieu que chaque famille achète seule un lot auprès d'un promoteur, le groupe achète collectivement un grand terrain, divise les lots, négocie les matériaux et services en bloc, et gère l'ensemble de façon mutuelle. Le résultat : des économies substantielles de 'hundreds to thousands of dollars' par maison, réalisées par trois mécanismes explicites : (1) l'achat en bloc de terre est moins coûteux que des achats fragmentés ; (2) l'élimination du 'speculative profit of the real-estate promoter' ; (3) l'accès à des terres en retard d'impôts. Le texte articule une histoire du mouvement coopératif mondial (depuis Rochdale) et une mécanique technique de financement (statuts, hypothèques FHA/VA, réserves), avant de proposer 15+ études de cas aux États-Unis (Pennsylvanie, Californie, New York, Wisconsin, etc.), souvent sponsorisées par des syndicats ou organisations de vétérans. Les auteurs ne cachent pas les tensions : la propriété véritablement collective comporte un risque existentiel collectif ('if the co-operative should fail, the individual would lose everything'), et plusieurs projets ont dû basculer vers des modèles mixtes pour obtenir le financement. Le texte pose aussi que le 'work-together principle' doit s'apprendre : 'Co-operators are made, not born.' Historiquement, ce document capture un moment où le modèle coopératif/community land trust était viable et en expansion nord-américaine, avant la consolidation de l'industrie immobilière de masse."
@@ -61535,7 +61535,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Council Meeting Minutes : Oct. 16, 1979"
     },
     "42de4ca6": {
@@ -62865,7 +62865,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-04T04:10:04Z",
       "title": "Acta XXVI Asamblea General Ordinaria. Buenos Aires, Argentina – 17 y 18 de noviembre de 2018",
       "enrichment": {
@@ -63422,7 +63422,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Acta Comité Directivo Nº 113",
       "enrichment": {
         "summary": "Ce document est un procès-verbal administratif de la 113e réunion du Comité Directif de CLACSO (Conseil latino-américain des sciences sociales), tenue les 29-30 septembre 2025 à Buenos Aires. Il traite exclusivement de questions de gouvernance institutionnelle, de financement, d'organisation interne et d'agenda de recherche prioritaire de ce réseau de centres d'études. Le contenu porte sur : les changements de représentation régionale au sein du comité, les enjeux budgétaires (en particulier les réductions drastiques de la coopération suédoise ASDI : 40% de coupes en février 2025, suivi d'une deuxième réduction en juillet), la restructuration administrative interne (création d'une zone de Projets et Coopération, nouvelle zone de Renforcement et Articulation), et l'agenda de recherche proposé pour les prochaines années, qui inclut : reconfigurations politiques, démocraties en crise, transitions justes, technologies numériques, féminisme, et reconfigurations du monde du travail. Le document ne contient aucune mention substantive de foncier, de propriété d'usage, de communs agricoles, de paysannerie, de réforme agraire, de luttes pour la terre, d'agroécologie politique, ou de toute autre thématique central à la veille documentaire spécifiée.",
@@ -64479,8 +64479,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-23T11:54:35Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Acta Comité Directivo Nº 98",
       "enrichment": {
         "summary": "Document administratif rapportant les procédures d'adhésion et les décisions statutaires de la 98ème session du Comité Directivo de CLACSO (Consejo Latinoamericano de Ciencias Sociales), tenue à Buenos Aires les 15-16 novembre 2018. Le contenu se limite à : approbation des états comptables au 30 juin 2018, examen et vote sur les candidatures d'institutions pour rejoindre CLACSO en qualité de centre membre plein, centre associé ou réseau associé. Le document énumère les institutions approuvées (10 centres membres plens, 3 institutions associées, 4 réseaux associés), celles auxquelles des recommandations ont été adressées (4 avec conditions spécifiques d'amélioration), et celles dont les postulations ont été rejetées (4 institutions). Les justifications des rejets mentionnent l'inadéquation au profil de CLACSO ou l'insuffisance d'expérience institutionnelle. Quelques notes mineures en fin de séance soulèvent la question de l'affiliation individuelle (non résolue) et suggèrent une révision plus rigoureuse des postulations futures. Le document est entièrement procédurier et ne touche à aucun contenu de recherche substantif.",
@@ -65195,8 +65195,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-23T11:54:35Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Acta Comité Directivo Nº 86",
       "enrichment": {
         "summary": "Ce document est le procès-verbal (acta) du 86e Périodé de Sessions Ordinaires du Comité Directif de CLACSO (Conseil Latino-américain des Sciences Sociales), tenu à Lima du 4 au 6 juin 2012. Il s'agit d'un compte-rendu administratif documentant : l'approbation de l'ordre du jour, la validation du compte-rendu précédent, la présentation du bilan d'activités du premier semestre 2012, l'approbation d'un nouveau plan de travail 2013-2016 intitulé « Connaissance pour un monde durable » (avec une réduction de 60 % des financements de l'ASDI), et l'état d'avancement de l'organisation d'une conférence latino-américaine et caribéenne de sciences sociales prévue au Mexique. Le document énumère aussi les partenaires institutionnels impliqués (UNESCO, OEI, universités latino-américaines), les défis de financement face aux coupes dans la coopération internationale, et les programmes de recherche postuniversitaires. C'est un document purement institutionnel et administratif sans rapport direct au foncier, aux communs, à la paysannerie ou aux luttes pour la terre.",
@@ -66385,8 +66385,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-17T11:41:19Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Acta Comité Directivo Nº 67",
       "enrichment": {
         "summary": "Ce document est le procès-verbal de la 67e session du Comité Directeur de CLACSO (Conseil Latinoaméricain de Sciences Sociales), tenue à La Havane en octobre 2003. Il couvre entièrement la gouvernance administrative interne de cette institution régionale académique : approbation du procès-verbal précédent, élection du Président de session (Ciska Raventós), élection du Secrétaire Exécutif (reconduction d'Atilio Boron), organisation de la XXIe Assemblée générale et de la IIIe Conférence latino-américaine de sciences sociales, rapports sur les activités des différentes aires et programmes (groupes de travail, programme régional de bourses), approbation de deux nouvelles initiatives (programme régional de postdoctoral via campus virtuel et programme de bourses financé par la Fondation internationale suédoise pour le développement des sciences), et présentation des rapports financiers et états comptables pour les exercices clos en juin 2002 et juin 2003. Aucun contenu du document ne traite de propriété foncière, communs, paysannerie, agroécologie, libération des terres ou thèmes connexes de la thématique veille.",
@@ -66903,7 +66903,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Acta Comité Directivo Nº 111",
       "enrichment": {
         "summary": "Ce document est un procès-verbal (acta) de la 111e réunion ordinaire du Comité Directif du CLACSO, tenue à La Havane (Cuba) les 28-29 septembre 2024. Il s'agit d'un document administratif et institutionnel consacré à la gestion interne d'une grande organisation académique latino-américaine : ordre du jour, rapports de gestion, états financiers, procédures électorales pour le renouvellement de la direction exécutive, exécution budgétaire, ratification de règlements, accords de partenariat (avec Oxfam, ONU Femmes, IDRC, Agence de Coopération Française), dynamique des groupes de travail (annonce de 300 livres publiés), mise en place d'un protocole contre la violence de genre, et débat sur les perspectives régionales. Le document mentionne brièvement un forum international sur les activisme et mouvements sociaux en Amérique latine et Caraïbes (à l'occasion de 65 ans de la Révolution cubaine), mais n'en détaille pas le contenu thématique. Aucun passage substantiel ne traite de foncier, propriété d'usage, communs, paysannerie, agroécologie, libération des terres, ou mouvements autochtones—domaines qui structurent la thématique de veille. Le document reste entièrement dans une logistique institutionnelle : nominations, budgets, accréditations, ratifications statutaires.",
@@ -67635,8 +67635,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-23T11:54:35Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Acta Comité Directivo Nº 99",
       "enrichment": {
         "summary": "Ce document est le procès-verbal du 99e Comité Directif de CLACSO (Conseil latino-américain des sciences sociales), réuni à San Salvador en mars 2019. Il s'agit d'une acta administrative détaillant l'ordre du jour, la présentation des nouveaux membres du Comité (2019-2021), les rapports de la Secrétaire Exécutive, et les décisions procédurales sur la gestion des futures réunions. Le document énumère les domaines d'expertise de chaque membre du Comité Directif, qui couvrent un large spectre de recherche en sciences sociales (sociologie, psychologie, économie, géographie, sciences politiques). Plusieurs axes pertinents pour une veille foncière sont mentionnés : deux membres brésiliens (Bernardo Mançano Fernández et Mónica Dias Martins) ont pour champs respectifs la réforme agraire, le campesinado, la souveraineté alimentaire et les politiques agraires; un membre péruvien (Augusto Castro Carpio) travaille sur le territoire; un observateur uruguayen (Alberto Riella) sur la sociologie rurale. Cependant, le contenu substantif du document reste purement administratif et procédural — il ne traite pas directement des enjeux de propriété foncière, de communs, de luttes de libération des terres, ou d'agroécologie politique. L'intérêt du document pour une veille foncière est donc indirect : il atteste de la présence institutionnelle, au sein d'une grande organisation académique latino-américaine, de chercheur·ses travaillant sur la réforme agraire et la paysannerie, mais sans explorer ces questions en profondeur.",
@@ -68245,8 +68245,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-23T11:54:35Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Acta Comité Directivo Nº 89",
       "enrichment": {
         "summary": "Ce document est le procès-verbal du 89e Comité Directeur de CLACSO (Consejo Latinoamericano de Ciencias Sociales), réuni à Buenos Aires du 17-19 mars 2014. Il s'agit d'un acte administratif de gouvernance interne : approbation des comptes financiers audités (2012-2013), présentation du rapport d'activités 2013, désignation d'un officier de conformité selon la Loi 25.246 argentina contre le blanchiment d'argents, et incorporation de 15 nouvelles institutions membres (universités, centres de recherche, fondations d'Amérique latine et des États-Unis). Le document énumère trois défis stratégiques pour CLACSO : la diversification du partenariat, l'élargissement de son caractère public, et une plus grande participation aux débats politiques régionaux (UNASUR, MERCOSUR, CELAC). Le président exécutif, Pablo Gentili, et la direction académique, Fernanda Saforcada, pilotent cette session. C'est exclusivement un document de gouvernance institutionnelle, sans contenu thématique.",
@@ -68486,8 +68486,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-23T11:54:35Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Acta Comité Directivo Nº 85",
       "enrichment": {
         "summary": "Actes de la 85e session ordinaire du Comité Directif de CLACSO (Conseil latino-américain des sciences sociales), tenue à Montevideo les 23 et 24 novembre 2011. Le document consigne les discussions administratives et stratégiques de cette organisation internationale de sciences sociales : approbation des actes précédents, bilans financiers et d'activités, visites de représentants des agences de coopération suédoise (ASDI) et norvégienne (NORAD), préparation de projets futurs, et relations avec UNESCO. Les débats portent principalement sur la diversification du financement international, la mesure de l'impact politique des recherches et des politiques publiques émises par les chercheur·ses affilié·es à CLACSO, et l'adaptation stratégique de l'organisation face aux changements des priorités des bailleurs de fonds européens. Aucun élément du contenu ne touche directement aux thématiques de veille concernant la terre, le foncier, les communs, la paysannerie, l'agroécologie ou les mouvements de libération des terres.",
@@ -77790,7 +77790,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-04T04:10:04Z",
       "title": "The history and proceedings of the House of Commons from the Restoration to the present time, containing the most remarkable motions, speeches, resolves, reports and conferences. v. 1-14; 1660-80--1742-43"
     },
@@ -77938,7 +77938,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Report of the Land Revenue Reforms Committee, Madras"
     },
     "997ca18e": {
@@ -80208,7 +80208,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "The Community Land Trust Model",
       "enrichment": {
         "summary": "Le texte présente les Community Land Trusts (CLTs) comme un mécanisme institutionnel et légal de propriété démocratique collective de la terre, permettant de soustraire durablement les terres à la spéculation marchande.\n\nL'auteur retrace une généalogie riche des CLTs : origines dans le mouvement coopératif britannique et chartiste du XIXe siècle ; formulation par Ebenezer Howard avec Letchworth Garden City (1903) via le système de « société foncière coopérative » destinée à capturer la valeur pour l'intérêt communautaire ; redécouverte en Inde par Vinoba Bhave et les coopératives Gramdan (« don du village »), qui ont mobilisé plus d'un million d'acres de terres offertes en « trusteeship villageois » ; établissement aux États-Unis en 1967 par le mouvement des droits civiques pour offrir l'accès à des terres agricoles abordables aux métayers afro-américains en Géorgie ; enfin renouveau en Écosse dans les années 1990 par des crofters (petits fermiers écossais) pour l'achat collectif de terres auprès de propriétaires absentéistes, légitimé par le Land Reform (Scotland) Act 2003.\n\nDeux cas pionniers sont détaillés : Stonesfield Community Trust (Oxfordshire, depuis 1983), fondée par l'activiste local Tony Croft, qui a mobilisé subventions et prêts éthiques pour développer des habitations abordables et des unités de travail ; Isle of Ghiga Heritage Trust (Hébrides, depuis 2001), qui a racheté collectivement l'île aux absentéistes et développé fermes laitières, parcs éoliens communautaires, logements et tourisme rural.\n\nLes CLTs capturent en perpétuité la valeur endogène de la terre pour la communauté : la terre est retirée du marché et séparée de l'usage productif, éliminant l'impact des appréciations foncières spéculatives. Les activités incluent : développement de logements abordables, espaces de travail, installations communautaires, gestion d'espaces verts et accès au foncier agricole pour nouveaux entrants. Les bénéfices clés sont l'intendance durable, l'accessibilité financière, la cohésion sociale sans déplacement (anti-gentrification), la flexibilité adaptative et l'accumulation communautaire de valeur.\n\nLe dispositif repose sur des structures non lucratives (sociétés de garantie limitée, sociétés industrielles de prévoyance), une gouvernance démocratique locale, et un financement hybride (dons, prix réduits, conditions de planification, investisseurs éthiques). L'approche reste réformiste et institutionnelle, tournée vers l'intégration dans les cadres légaux existants, et faiblement engagée avec les mouvements paysans radicaux d'agroécologie politique ou les luttes autochtones pour la réparation foncière.",
@@ -103723,7 +103723,7 @@
         }
       ],
       "link_status": "dead",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Descargar Libro [PDF]"
     },
     "e8306e97": {
@@ -112334,7 +112334,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "14cd7f81": {
       "id": "14cd7f81",
@@ -112501,7 +112501,7 @@
       "download_status": "ok",
       "title": "The Great Awakening : New Modes of Life amidst Capitalist Ruins",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "bcf898b8": {
       "id": "bcf898b8",
@@ -113277,7 +113277,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Leucorrhoea and other varieties of gynaecological catarrh : a treatise on the catarrhal affections of the genital canal of women, their medical and surgical treatment"
     },
     "c8e0149d": {
@@ -113600,7 +113600,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Memorie Trevigiane : sulle opere di disegno dal mille e cento al mille ottocento : per servire alla storia delle belle arti d'Italia"
     },
     "4ac8d932": {
@@ -114026,7 +114026,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Il teatro moderno applaudito ossia raccolta di tragedie, commedie, drammi e farse che godono presentemente del più alto favore sui pubblici teatri, cosi italiani, come stranieri; corredata di notizie storico critiche e del Giornale dei teatri di Venezia. Tomo 1 61 Il cappello parlante commedia del signor Camillo Federici"
     },
     "0ef492e7": {
@@ -114464,7 +114464,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": null
     },
     "2851cd2e": {
@@ -114503,7 +114503,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": null
     },
     "dea6b347": {
@@ -114620,7 +114620,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Castore e Polluce : melodramma serio in due atti"
     },
     "2211e5b5": {
@@ -200201,7 +200201,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "cover": "covers/bd44bc8e.jpg",
       "meta": {
         "page_count": 20,
@@ -200521,7 +200521,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "COM Revista Que Pasa 34 202201"
     },
     "fa9d8879": {
@@ -200717,7 +200717,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Maquiavelo, Discurso Sobre La Primera Decada De Tito Livio"
     },
     "fb76b5a1": {
@@ -200972,7 +200972,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Del Asesinato de la Naturaleza como una de las Bellas Artes"
     },
     "ae48bc23": {
@@ -201119,7 +201119,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "La cultura libre como producción y gestión de bienes comunes"
     },
     "28e34a18": {
@@ -201168,7 +201168,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Economías sociales y economías para los Bienes Comunes"
     },
     "8734f142": {
@@ -201494,7 +201494,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Producción cultural y prácticas instituyentes : líneas de ruptura en la crítica institucional"
     },
     "7c6cfa84": {
@@ -201645,7 +201645,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Aurora Intermitente (2011) Feria del Libro de Madrid"
     },
     "8ee3f263": {
@@ -202489,7 +202489,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Descripción Declaración de Hurto y Sacrificio de Ganado Mayor"
     },
     "5a67e366": {
@@ -203851,7 +203851,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Cuba en 1860. Cuadro de sus adelantos en la población, la agricultura, el comercio y las rentas públicas"
     },
     "c5c7a71e": {
@@ -204907,7 +204907,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": null
     },
     "5cc49ae7": {
@@ -205451,7 +205451,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Guide to federal electoral districts : excerpts : 2003 boundaries = Guide des circonscriptions fédérales : extraits : limites de 2003"
     },
     "ecd1c31c": {
@@ -205529,7 +205529,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": null
     },
     "781475ba": {
@@ -205646,7 +205646,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": null
     },
     "63bd3819": {
@@ -205685,7 +205685,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": null
     },
     "613c98e0": {
@@ -205724,7 +205724,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "House of Commons procedure : its reform"
     },
     "1f7dc216": {
@@ -205763,7 +205763,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": null
     },
     "c843fcc2": {
@@ -206112,7 +206112,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": null
     },
     "56b60cdc": {
@@ -206812,7 +206812,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Board of Directors 2018-08-02 — Minutes"
     },
     "599a42ed": {
@@ -207044,7 +207044,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Board of Directors 2018-04-05 — Minutes"
     },
     "7751308c": {
@@ -210151,7 +210151,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "Zaira; dramma tragico in musica in due atti, da rappresentarsi all'occasione dell'apertura del Teatro nuovo Carcano, l'autunno 1803, anno II. repubblicano"
     },
     "a4e7c388": {
@@ -212376,7 +212376,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": "The Microorganisms in the Air of the House of Commons"
     },
     "c6f5ba83": {
@@ -213209,7 +213209,7 @@
       "download_status": "ok",
       "title": "Beyond the Ruins of the Creative City",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "e1092cb1": {
       "id": "e1092cb1",
@@ -213824,7 +213824,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "title": null
     },
     "18ee7f66": {
@@ -213900,7 +213900,7 @@
       "download_status": "ok",
       "title": "Board of Directors 2019-04-25 — Agenda",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "d6345745": {
       "id": "d6345745",
@@ -214991,7 +214991,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "746d0615": {
       "id": "746d0615",
@@ -215151,7 +215151,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "bb38e214": {
       "id": "bb38e214",
@@ -215300,7 +215300,7 @@
       "download_status": "ok",
       "title": "Reimagining Radical Democracy in the Global South",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "525682e1": {
       "id": "525682e1",
@@ -215338,7 +215338,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "d59b4d56": {
       "id": "d59b4d56",
@@ -215376,7 +215376,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "a8a0b5e3": {
       "id": "a8a0b5e3",
@@ -215414,7 +215414,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "300caa53": {
       "id": "300caa53",
@@ -215452,7 +215452,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "2900ad93": {
       "id": "2900ad93",
@@ -215490,7 +215490,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "860fa2af": {
       "id": "860fa2af",
@@ -215528,7 +215528,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "9eab7d51": {
       "id": "9eab7d51",
@@ -215566,7 +215566,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "fa312271": {
       "id": "fa312271",
@@ -215604,7 +215604,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "4c547d9f": {
       "id": "4c547d9f",
@@ -215642,7 +215642,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "b1da430e": {
       "id": "b1da430e",
@@ -215680,7 +215680,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "c9009b8b": {
       "id": "c9009b8b",
@@ -215718,7 +215718,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "8550e49e": {
       "id": "8550e49e",
@@ -215815,7 +215815,7 @@
       "download_status": "ok_via_variant",
       "title": "Value/s — a MACAO Zine",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "25e1cbec": {
       "id": "25e1cbec",
@@ -216009,7 +216009,7 @@
       "download_status": "ok_via_variant",
       "title": "Revolución en punto cero. Trabajo doméstico, reproducción y luchas feministas",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "c215f10b": {
       "id": "c215f10b",
@@ -216085,7 +216085,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "a705762f": {
       "id": "a705762f",
@@ -216498,7 +216498,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "d0b61f57": {
       "id": "d0b61f57",
@@ -216536,7 +216536,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "f669a575": {
       "id": "f669a575",
@@ -216574,7 +216574,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "bf2b2395": {
       "id": "bf2b2395",
@@ -216649,7 +216649,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "755c2f51": {
       "id": "755c2f51",
@@ -216766,7 +216766,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "cb9badaf": {
       "id": "cb9badaf",
@@ -216842,7 +216842,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "2765e1c0": {
       "id": "2765e1c0",
@@ -216880,7 +216880,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "b7d73649": {
       "id": "b7d73649",
@@ -216918,7 +216918,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "e07fc3fd": {
       "id": "e07fc3fd",
@@ -216956,7 +216956,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "c6123859": {
       "id": "c6123859",
@@ -216994,7 +216994,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "def8fc50": {
       "id": "def8fc50",
@@ -217032,7 +217032,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "99625fe1": {
       "id": "99625fe1",
@@ -217108,7 +217108,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "c64bfd2e": {
       "id": "c64bfd2e",
@@ -217535,7 +217535,7 @@
       "download_status": "ok",
       "title": "Honduras Beyond the numbers- Femicide",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "221912f9": {
       "id": "221912f9",
@@ -219937,7 +219937,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "91fdcb3f": {
       "id": "91fdcb3f",
@@ -219975,7 +219975,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "96fb51f1": {
       "id": "96fb51f1",
@@ -227226,7 +227226,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "ed265e94": {
       "id": "ed265e94",
@@ -227792,7 +227792,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "2b83b023": {
       "id": "2b83b023",
@@ -229039,7 +229039,7 @@
       "download_status": "ok_via_variant",
       "title": "Governing the global climate commons_ The political economy of state and local action, after the U.S. flip-flop on the Paris Agreement",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "18ecb64a": {
       "id": "18ecb64a",
@@ -229115,7 +229115,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "79e0d402": {
       "id": "79e0d402",
@@ -229153,7 +229153,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "a7025fb3": {
       "id": "a7025fb3",
@@ -229306,7 +229306,7 @@
       "download_status": "ok_via_variant",
       "title": "Climate justice, commons, and degrowth",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "abfc25b0": {
       "id": "abfc25b0",
@@ -229418,7 +229418,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "e96d23db": {
       "id": "e96d23db",
@@ -229456,7 +229456,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "00a26efc": {
       "id": "00a26efc",
@@ -229499,7 +229499,7 @@
       "download_status": "ok",
       "title": "Caliban and the Witch",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "enrich_abandon": {
         "reason": "doublon de 203d86c4",
         "date": "2026-12-05"
@@ -229541,7 +229541,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "fbadd7d9": {
       "id": "fbadd7d9",
@@ -229579,7 +229579,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "919e1e17": {
       "id": "919e1e17",
@@ -229617,7 +229617,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "ac52ca4d": {
       "id": "ac52ca4d",
@@ -229655,7 +229655,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "46097cc7": {
       "id": "46097cc7",
@@ -229693,7 +229693,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "0f06f6d1": {
       "id": "0f06f6d1",
@@ -229731,7 +229731,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "4f674031": {
       "id": "4f674031",
@@ -229769,7 +229769,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "8e240a36": {
       "id": "8e240a36",
@@ -229807,7 +229807,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "253b84de": {
       "id": "253b84de",
@@ -229845,7 +229845,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "a3fb7242": {
       "id": "a3fb7242",
@@ -229883,7 +229883,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "d54c109f": {
       "id": "d54c109f",
@@ -229921,7 +229921,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "f551224a": {
       "id": "f551224a",
@@ -229959,7 +229959,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "2811f75c": {
       "id": "2811f75c",
@@ -229997,7 +229997,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "d67c0cd7": {
       "id": "d67c0cd7",
@@ -230035,7 +230035,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "5f25b0bd": {
       "id": "5f25b0bd",
@@ -230073,7 +230073,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "7c603549": {
       "id": "7c603549",
@@ -230111,7 +230111,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "034a5f83": {
       "id": "034a5f83",
@@ -230149,7 +230149,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "062fdab5": {
       "id": "062fdab5",
@@ -230187,7 +230187,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "ff767c54": {
       "id": "ff767c54",
@@ -230263,7 +230263,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "a9094a2b": {
       "id": "a9094a2b",
@@ -230416,7 +230416,7 @@
       "download_status": "ok_via_variant",
       "title": "Microsoft PowerPoint — Primitive Accumulation.pptx",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "c2fb5d51": {
       "id": "c2fb5d51",
@@ -230505,7 +230505,7 @@
       "download_status": "ok_via_variant",
       "title": "Hess, C. y Ostrom, E. (coords.) : Los Bienes Comunes del Conocimiento, Madrid, 2016.",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "01f2e722": {
       "id": "01f2e722",
@@ -232712,7 +232712,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "d793c1b9": {
       "id": "d793c1b9",
@@ -233158,7 +233158,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "c3d443aa": {
       "id": "c3d443aa",
@@ -235636,7 +235636,7 @@
       ],
       "download_status": "failed_404_after_variants",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "enrich_abandon": {
         "reason": "téléchargement impossible : failed_network",
         "date": "2026-12-05"
@@ -235715,7 +235715,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "a1b41c27": {
       "id": "a1b41c27",
@@ -235753,7 +235753,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "fc6b3e54": {
       "id": "fc6b3e54",
@@ -235870,7 +235870,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "ae7e7a15": {
       "id": "ae7e7a15",
@@ -235946,7 +235946,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "c295006b": {
       "id": "c295006b",
@@ -236133,7 +236133,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "2ba4b110": {
       "id": "2ba4b110",
@@ -236208,7 +236208,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "c122dbdb": {
       "id": "c122dbdb",
@@ -236283,7 +236283,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "b4b5e5d1": {
       "id": "b4b5e5d1",
@@ -236512,7 +236512,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "f8760639": {
       "id": "f8760639",
@@ -236550,7 +236550,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "6f31930c": {
       "id": "6f31930c",
@@ -236626,7 +236626,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "51662c0d": {
       "id": "51662c0d",
@@ -236776,7 +236776,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "5de34435": {
       "id": "5de34435",
@@ -236814,7 +236814,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "f1551c38": {
       "id": "f1551c38",
@@ -236852,7 +236852,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "4cd6ce51": {
       "id": "4cd6ce51",
@@ -237056,7 +237056,7 @@
       "download_status": "ok_via_variant",
       "title": "Caliban And The Witch",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "enrich_abandon": {
         "reason": "téléchargement impossible : failed_network",
         "date": "2026-12-05"
@@ -237206,7 +237206,7 @@
       "download_status": "ok_via_variant",
       "title": "Caliban y la bruja",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "c4185065": {
       "id": "c4185065",
@@ -237319,7 +237319,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "69c38da2": {
       "id": "69c38da2",
@@ -237394,7 +237394,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "fc0fab8f": {
       "id": "fc0fab8f",
@@ -237513,7 +237513,7 @@
       "download_status": "ok_via_variant",
       "title": "La obediencia rentable",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "83e37da3": {
       "id": "83e37da3",
@@ -237666,7 +237666,7 @@
       "download_status": "ok_via_variant",
       "title": "Reporte De La Elite Version Para Jovenes",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z"
+      "link_checked": "2026-12-19T08:59:59Z"
     },
     "88910329": {
       "id": "88910329",
@@ -240472,7 +240472,7 @@
       "archive_url": "https://web.archive.org/web/20261201203601/https://viacampesina.org/en/wp-content/uploads/sites/2/2026/11/Download-the-Full-version_The-Mortgaged-Loaf.pdf",
       "title": "The Mortgaged Loaf",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "content_hash": "4e8cedda0606e000072e7d6714468d55c72bffb35b82af90d1960b8c0eb22c56",
       "references": [
         {
@@ -240654,7 +240654,7 @@
       "archive_url": "https://web.archive.org/web/20261201203622/https://viacampesina.org/en/wp-content/uploads/sites/2/2026/11/Karnataka_Sugarcane_Crisis_Fact-Sheet.pdf",
       "title": "Karnataka_Sugarcane_Crisis_Fact Sheet",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "content_hash": "b658125997bc701dad463492205c67cc2470974c60d28f436dd202fca3034541",
       "references": [
         {
@@ -240989,7 +240989,7 @@
       "archive_url": "https://web.archive.org/web/20261201203634/https://viacampesina.org/en/wp-content/uploads/sites/2/2026/11/Colombian-Peace-Agreement-English-Translation.pdf",
       "title": "Colombian-Peace-Agreement-English-Translation",
       "link_status": "ok",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_checked": "2026-12-19T08:59:59Z",
       "content_hash": "03ff15a18a0d7730f13b52b59503ed906831756357220450023ae6c7756cbc5d",
       "references": [
         {
@@ -273483,12 +273483,12 @@
     }
   },
   "meta": {
-    "last_updated": "2026-12-17T09:29:23+00:00",
+    "last_updated": "2026-12-19T09:05:09+00:00",
     "total_docs": 2588,
     "total_downloaded": 1651,
     "total_published": 1080,
     "score_distribution": {
-      "0": 1021,
+      "0": 1019,
       "1": 201,
       "2": 152,
       "3": 96,
@@ -273513,7 +273513,7 @@
       "9": 203,
       "10": 1
     },
-    "last_archive_run": "2026-12-17T09:29:23+00:00",
+    "last_archive_run": "2026-12-19T09:05:09+00:00",
     "archived_total": 1015
   }
 }
