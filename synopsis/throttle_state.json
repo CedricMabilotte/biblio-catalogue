@@ -325,25 +325,25 @@
       "url": "https://reporterre.net/spip.php?page=backend",
       "domain": "reporterre.net",
       "last_fetch": "2026-12-21T10:07:48Z",
-      "last_fetch_attempts": 62,
+      "last_fetch_attempts": 63,
       "last_doc_count": 30,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
-      "last_status_code": 200,
-      "last_http_error": null,
+      "last_status_code": 204,
+      "last_http_error": "HTTP 204",
       "last_html_fingerprint": null,
       "last_etag": null,
       "last_modified": null,
       "cooldown_until": null,
-      "consecutive_failures": 0,
-      "last_failure_at": null
+      "consecutive_failures": 1,
+      "last_failure_at": "2026-12-23T09:35:55Z"
     },
     "Lundi.am — RSS principal": {
       "url": "https://lundi.am/spip.php?page=backend",
       "domain": "lundi.am",
-      "last_fetch": "2026-12-21T10:08:25Z",
-      "last_fetch_attempts": 62,
-      "last_doc_count": 10,
+      "last_fetch": "2026-12-23T09:36:26Z",
+      "last_fetch_attempts": 63,
+      "last_doc_count": 16,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
       "last_status_code": 200,
@@ -358,8 +358,8 @@
     "MST Brésil — RSS principal": {
       "url": "https://mst.org.br/feed/",
       "domain": "mst.org.br",
-      "last_fetch": "2026-12-15T22:41:39Z",
-      "last_fetch_attempts": 16,
+      "last_fetch": "2026-12-23T09:36:56Z",
+      "last_fetch_attempts": 17,
       "last_doc_count": 10,
       "consecutive_low_yield": 0,
       "current_interval_days": 7,
@@ -390,8 +390,8 @@
     "International Land Coalition — latest": {
       "url": "https://www.landcoalition.org/en/latest/",
       "domain": "www.landcoalition.org",
-      "last_fetch": "2026-12-15T22:42:29Z",
-      "last_fetch_attempts": 16,
+      "last_fetch": "2026-12-23T09:37:32Z",
+      "last_fetch_attempts": 17,
       "last_doc_count": 10,
       "consecutive_low_yield": 0,
       "current_interval_days": 7,
@@ -422,8 +422,8 @@
     "Cultural Survival — RSS": {
       "url": "https://www.culturalsurvival.org/rss.xml",
       "domain": "www.culturalsurvival.org",
-      "last_fetch": "2026-12-15T22:42:54Z",
-      "last_fetch_attempts": 16,
+      "last_fetch": "2026-12-23T09:38:43Z",
+      "last_fetch_attempts": 17,
       "last_doc_count": 10,
       "consecutive_low_yield": 0,
       "current_interval_days": 7,
@@ -875,9 +875,9 @@
     "European Shepherds Network — publications": {
       "url": "https://shepherdnet.eu/",
       "domain": "shepherdnet.eu",
-      "last_fetch": "2026-11-21T10:43:28Z",
-      "last_fetch_attempts": 6,
-      "last_doc_count": 10,
+      "last_fetch": "2026-12-23T09:38:15Z",
+      "last_fetch_attempts": 7,
+      "last_doc_count": 11,
       "consecutive_low_yield": 0,
       "current_interval_days": 30,
       "last_status_code": 200,
@@ -1486,7 +1486,7 @@
     "reporterre.net": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:40:23Z",
+      "robots_txt_cached_at": "2026-12-23T09:35:55Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1495,7 +1495,7 @@
     "lundi.am": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:40:47Z",
+      "robots_txt_cached_at": "2026-12-23T09:35:55Z",
       "robots_disallow": [
         "/ecrire/",
         "/lib/",
@@ -1508,7 +1508,7 @@
     "mst.org.br": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:41:13Z",
+      "robots_txt_cached_at": "2026-12-23T09:36:26Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1517,7 +1517,7 @@
     "www.landcoalition.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:41:57Z",
+      "robots_txt_cached_at": "2026-12-23T09:36:56Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1565,7 +1565,7 @@
     "www.culturalsurvival.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:42:30Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:15Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1623,7 +1623,7 @@
     "endatiersmonde.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:42:54Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:43Z",
       "robots_disallow": [
         "/wp-content/uploads/wc-logs/",
         "/wp-content/uploads/woocommerce_transient_files/",
@@ -1637,7 +1637,7 @@
     "www.troisiemesvoix.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:43:25Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:44Z",
       "robots_disallow": [
         "/.github/",
         "/.phan/",
@@ -1660,7 +1660,7 @@
     "www.cnt.es": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:43:44Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:45Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1669,7 +1669,7 @@
     "portaloaca.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:44:09Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:46Z",
       "robots_disallow": [
         "/wp-admin/"
       ],
@@ -1680,7 +1680,7 @@
     "www.portaloaca.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:44:40Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:48Z",
       "robots_disallow": [
         "/wp-admin/"
       ],
@@ -1694,13 +1694,13 @@
       "robots_txt_cached_at": "2026-11-13T10:35:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-21T10:08:25Z",
+      "robots_unavailable_at": "2026-12-23T09:38:49Z",
       "robots_unavailable_reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>"
     },
     "www.sinpermiso.info": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:45:20Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:49Z",
       "robots_disallow": [
         "/busqueda",
         "/includes/",
@@ -1747,7 +1747,7 @@
     "enlacezapatista.ezln.org.mx": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:45:45Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:50Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1767,7 +1767,7 @@
     "www.cloc-viacampesina.net": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:46:53Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:51Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1776,8 +1776,10 @@
     "www.fian.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:47:21Z",
-      "robots_disallow": [],
+      "robots_txt_cached_at": "2026-12-23T09:38:52Z",
+      "robots_disallow": [
+        "/wp-admin/"
+      ],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
       "robots_unavailable_reason": null
@@ -1785,7 +1787,7 @@
     "www.clacso.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:47:35Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1837,7 +1839,7 @@
     "www.ceipaz.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:47:35Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1846,11 +1848,11 @@
     "www.celag.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-11T19:03:37Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:54Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-21T10:08:25Z",
-      "robots_unavailable_reason": "HTTP 502"
+      "robots_unavailable_at": null,
+      "robots_unavailable_reason": null
     },
     "www.kpa.or.id": {
       "last_request_at": null,
@@ -1862,7 +1864,7 @@
     "maroobe.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:42:29Z",
+      "robots_txt_cached_at": "2026-12-23T09:37:32Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1871,7 +1873,7 @@
     "shepherdnet.eu": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:42:30Z",
+      "robots_txt_cached_at": "2026-12-23T09:37:33Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1920,7 +1922,7 @@
     "books.openedition.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:48:33Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:55Z",
       "robots_disallow": [
         "/admin",
         "/catalogue",
@@ -1942,7 +1944,7 @@
     "nyeleni.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:48:34Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:55Z",
       "robots_disallow": [
         "/wp-content/uploads/wpo/wpo-plugins-tables-list.json"
       ],
@@ -1953,7 +1955,7 @@
     "traficantes.net": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-15T22:48:35Z",
+      "robots_txt_cached_at": "2026-12-23T09:38:58Z",
       "robots_disallow": [
         "/includes/",
         "/misc/",

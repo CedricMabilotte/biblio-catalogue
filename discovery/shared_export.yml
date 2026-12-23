@@ -121,7 +121,7 @@ project_keywords:
 - Ernährungssouveränität
 - Agrarökologie
 - bäuerliche Landwirtschaft
-exported_at: '2026-12-21T10:23:29.489650+00:00'
+exported_at: '2026-12-23T09:50:15.044333+00:00'
 sources:
 - url: https://infokiosques.net/
   label: Infokiosques.net — nouveautés
@@ -336,10 +336,10 @@ sources:
 - url: https://shepherdnet.eu/
   label: European Shepherds Network — publications
   type: deep_html
-  fertility: 10.0
-  runs: 2
-  docs_dl: 20
-  docs_seen: 20
+  fertility: 7.0
+  runs: 3
+  docs_dl: 21
+  docs_seen: 21
 - url: https://www.culturalsurvival.org/rss.xml
   label: Cultural Survival — RSS
   type: rss

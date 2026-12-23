@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-23_09-35",
+  "sources_scanned": 1,
+  "documents_found": 1,
+  "documents_scored": 1,
+  "documents_downloaded": 1,
+  "results": [
+    {
+      "url": "https://nyeleni.org/DOWNLOADS/Nyeleni%2520forum%25202025%2520/ES_KANDY%2520DECLARATION.pdf",
+      "filename": "ES_KANDY%20DECLARATION.pdf",
+      "format": "pdf",
+      "source": "European Shepherds Network — publications",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/63144ba7_ES_KANDY%20DECLARATION.pdf",
+      "link_text": "Download the Kandy Declaration",
+      "context_seen": "Download the Kandy Declaration",
+      "bib": {
+        "doc_date": "2025-11-07",
+        "lang": "es",
+        "editeur": "Canva",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "ca4680b845f18e9a4b9d8e9dd21d9ebef24002183d31a233368aaaf1842a43ed",
+      "meta": {
+        "page_count": 9,
+        "pdf_title": "Copia di KANDY DECLARATION",
+        "pdf_author": "Centro Internazionale Crocevia",
+        "pdf_creator": "Canva"
+      },
+      "cover": "covers/63144ba7.jpg",
+      "archive_url": "https://web.archive.org/web/20261223093806/https://nyeleni.org/DOWNLOADS/Nyeleni%20forum%202025%20/ES_KANDY%20DECLARATION.pdf",
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    }
+  ],
+  "interrupted": null,
+  "claude_session_limit_hit": false
+}

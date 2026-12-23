@@ -1077,7 +1077,7 @@
       "download_status": "ok",
       "versions": [],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "archive_url": "http://web.archive.org/web/20240623001243/https://infokiosques.net/IMG/pdf/C7H16-cahier.pdf",
       "score_initial": 0,
       "score_final": 1,
@@ -9611,7 +9611,7 @@
       "hal_id": "",
       "versions": [],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "download_status": "already_present",
       "enrichment": {
         "summary": "Ce document de l'association Survie propose une analyse du lien entre racisme systémique, colonialisme et néocolonialisme français. Il expose comment le racisme moderne a été construit entre le 16e et le 19e siècle pour justifier l'esclavage et la colonisation, puis s'est perpétué dans les structures de l'État français contemporain — notamment dans les politiques menées en Afrique, dans les territoires jamais décolonisés (Kanaky Nouvelle-Calédonie, Mayotte) et dans le traitement des personnes descendantes de colonisé·es en France. Le texte repose sur une critique : l'idéologie française de « grandeur » occulte que la richesse et la puissance françaises reposent sur l'exploitation des peuples colonisés et néocolonisés, dont les vies sont systématiquement moins considérées du fait du racisme structural. Le document contextualise cette domination sur longue durée (depuis le 16e siècle et l'esclavage atlantique) et établit que le racisme n'est pas une idéologie biologique figée, mais une construction sociale réactualisée (passage du racisme biologique au racisme culturel), qui continue d'avoir des effets concrets mesurables : discrimination à l'emploi, au logement, au soin, contrôle et violences policières, etc. L'enjeu posé est celui d'un antiracisme politique — défini comme lutte contre le racisme en tant que système structurel, et non simple condamnation morale d'actes individuels — et d'une perspective décoloniale capable de déconstruire les mythes persistants hérités de la colonisation. Le document s'inscrit dans un projet de renforcement mutuel entre mouvements anticoloniaux, antiracistes et décoloniaux actuels.",
@@ -11345,7 +11345,7 @@
       "doi": "",
       "isbn": "9789877229547",
       "hal_id": "",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "archive_url": "http://web.archive.org/web/20220425212051/https://www.clacso.org/wp-content/uploads/2021/08/Marx-al-Sur.pdf",
       "title": "Karl Marx al Sur",
@@ -13996,8 +13996,8 @@
       "doi": "",
       "isbn": "",
       "hal_id": "",
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z",
       "archive_url": "http://web.archive.org/web/20250509031045/https://infokiosques.net/IMG/pdf/la-maison-du-peuple-toulouse-mai-2023-cahier.pdf",
       "title": "La Maison du Peuple, Toulouse, mai 2023"
     },
@@ -17476,8 +17476,8 @@
       "doi": "",
       "isbn": "0000512060",
       "hal_id": "",
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T16:40:04Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z",
       "archive_url": "http://web.archive.org/web/20221025053531/https://www.clacso.org/wp-content/uploads/2020/08/caracterizacion-centros-clacso-colombia.pdf",
       "title": "Descargar archivo [PDF]",
       "enrichment": {
@@ -17595,7 +17595,7 @@
       "isbn": "",
       "hal_id": "",
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "archive_url": "http://web.archive.org/web/20250520192826/https://clacso.org/wp-content/uploads/2023/05/Folleto-ESP-2023.pdf",
       "title": "",
       "enrich_abandon": {
@@ -17817,7 +17817,7 @@
       "isbn": "",
       "hal_id": "",
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "archive_url": "http://web.archive.org/web/20250806213323/https://www.clacso.org/wp-content/uploads/2025/08/ACTA_28_ASAMBLEA_ORDINARIA_JUNIO_2025.pdf",
       "title": "Acta XXVIII Asamblea General Ordinaria. Bogotá, Colombia – 7 y 8 de junio de 2025",
       "enrichment": {
@@ -17954,7 +17954,7 @@
       "doi": "",
       "isbn": "",
       "hal_id": "",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Asamblea General Extraordinaria. Ciudad de México – 5 de junio de 2022",
       "enrichment": {
@@ -21449,7 +21449,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Faites vos jeux !",
       "download_status": "failed_network",
@@ -21703,7 +21703,7 @@
         }
       ],
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "archive_url": "http://web.archive.org/web/20220419015421/https://infokiosques.net/IMG/pdf/que-reste-t-il-du-champ-des-possibles-sur-la-ZAD-pageparpage.pdf",
       "title": "Que reste-t-il du champ des possibles sur la ZAD ?"
@@ -22087,7 +22087,7 @@
         "prompt_version": "289726ea87"
       },
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "archive_url": "http://web.archive.org/web/20240513034040/https://infokiosques.net/IMG/pdf/Cultiver_ou_mourir-cahier.pdf",
       "title": "Cultiver ou mourir",
@@ -24865,7 +24865,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Les Bure à cuire n°1",
       "cover": "covers/0861d0b3.jpg",
       "meta": {
@@ -27566,8 +27566,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T16:40:04Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Rolande_et_Anne-Claude_du_comité_de_Blain-40p-A5-livret",
       "cover": "covers/1fbea3f9.jpg",
       "meta": {
@@ -28274,8 +28274,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Mario_barbier_de_Bussoleno-24p-A5-livret",
       "cover": "covers/01336ad4.jpg",
       "meta": {
@@ -28503,7 +28503,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "En un quart d’heure c’est fait !",
       "cover": "covers/30dd9387.jpg",
       "meta": {
@@ -29138,8 +29138,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "\"Mes brebis comme des machines\"",
       "cover": "covers/51240b12.jpg",
       "meta": {
@@ -29517,7 +29517,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "download_status": "ok",
       "enrichment": {
         "summary": "James C. Scott, professeur à Yale depuis les années 1970, se consacre à l'analyse des formes de résistance des peuples colonisés et marginalisés face à la domination de l'État. Ce texte récapitule son ouvrage « Zomia ou l'art de ne pas être gouverné », traduit en français en 2013, qui propose une réécriture de l'histoire moderne autour d'un concept clé : Zomia.\n\nZomia désigne un espace géographique et politique de 2,5 millions de km² s'étendant sur neuf États d'Asie du Sud-Est (Chine, Birmanie, Inde, Bangladesh, Bhoutan, Thaïlande, Laos, Vietnam, Cambodge), peuplé d'environ 100 millions de personnes appartenant à des minorités ethniques et linguistiques variées. Le terme signifie « gens de la montagne » en tibéto-birman. Loin d'être un simple vestige géographique, Zomia représente un phénomène politique volontaire : depuis deux millénaires, les communautés de cette région refusent systématiquement leur intégration aux États-nations, échappant ainsi au contrôle des gouvernements, au travail forcé, à l'impôt et à la conscription.\n\nContrairement au discours occidental qui qualifie ces peuples de « primitifs » ou « archaïques », Scott les conçoit comme des communautés de « fugitifs » ayant activement réorganisé leurs sociétés en réaction aux projets de construction étatique des vallées fertiles. Certains ont même abandonné l'écriture pour éviter l'appropriation de leur mémoire et identité. Ces caractéristiques — nomadisme, organisation segmentée, résistance à l'écrit — ne sont pas des marqueurs de retard culturel, mais des adaptations politiques et stratégiques destinées à prévenir leur capture par l'État.\n\nL'analyse historique souligne un contexte crucial : jusqu'au début du XIXe siècle, les limitations technologiques et démographiques confinaient les empires continentaux à un rayon de 300 km de contrôle effectif. Les montagnes formaient des barrières naturelles à l'expansion du pouvoir. Cette géographie politique a permis l'émergence d'espaces de repli pour les populations récalcitrantes.\n\nL'ouvrage s'inscrit dans la continuité de Pierre Clastres et sa théorie de la « société contre l'État ». Il remet en question les évidences politiques modernes : la « civilisation » est-elle nécessairement souhaitable ? Peut-il exister des sociétés sans État ? L'intégration forcée représente-t-elle le « progrès » ? En montrant que Zomia demeure la dernière région du monde dont les peuples n'ont pas été complètement intégrés à des États-nations, Scott propose une contre-histoire de la modernité qui valorise les stratégies d'insoumission des populations marginalisées.",
@@ -29702,7 +29702,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Plantons le thym, la montagne fleurira",
       "cover": "covers/c8e1f2ff.jpg",
       "meta": {
@@ -30095,7 +30095,7 @@
       },
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "archive_url": "http://web.archive.org/web/20251125030749/https://infokiosques.net/IMG/pdf/radicaux_urbains_paysans_revolution_anglaise-40p-A4-cahier.pdf",
       "title": "Radicaux urbains, paysans : la révolution anglaise",
       "author": "Gerrard Winstanley",
@@ -30359,7 +30359,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Il campo del controllo",
       "cover": "covers/f59d6306.jpg",
@@ -30482,7 +30482,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Das Feld der Kontrolle",
       "cover": "covers/17ab4bd0.jpg",
       "meta": {
@@ -31080,7 +31080,7 @@
       ],
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "archive_url": "http://web.archive.org/web/20221209005221/https://infokiosques.net/IMG/pdf/Escartons-cahier.pdf",
       "title": "La République des Escartons",
       "enrichment": {
@@ -31314,7 +31314,7 @@
       ],
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "enrichment": {
         "summary": "Livret consacré aux campagnes et au monde rural, probablement en lien avec des luttes paysannes ou des alternatives agricoles. Le format cahier A5 de 16 pages en noir et blanc suggère une publication militante de terrain. Sans accès au PDF, le contenu précis reste à confirmer, mais le titre et le contexte de la collection indiquent un document traitant de la paysannerie, de la vie rurale ou des luttes pour la terre.",
         "citations": [],
@@ -31969,7 +31969,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "summary": "Version complète de la brochure de René Riesel « Aveux complets des véritables mobiles du crime commis au CIRAD » (2001), publiée par les Schizoïdes Associés / Infokiosques. Discours politique de Riesel au tribunal, critique radicale du génie génétique agricole comme éradication des paysanneries, refus de tout moratoire ou régulation. Inclut le contexte de la Caravane intercontinentale avec des paysans indiens.",
       "citations": [
         "« Les applications agricoles du génie génétique achèvent de réduire l'autonomie des agriculteurs, précipitent l'éradication des paysanneries. »",
@@ -32351,7 +32351,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "download_status": "ok",
       "enrichment": {
@@ -63676,7 +63676,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Comité Directivo Nº 110",
       "enrichment": {
@@ -63831,7 +63831,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Acta Comité Directivo Nº 108",
       "enrichment": {
         "summary": "Ce document est le procès-verbal du 108e Período de Sesiones Ordinarias du Comité Directivo de CLACSO (Conseil Latino-Américain des Sciences Sociales), réuni à Santo Domingo le 22-23 avril 2023. Il s'agit d'un acte administratif documentant les rapports de gestion de la Secrétairerie Exécutive, le travail des centres membres et les initiatives de recherche de l'organisation pour les six mois précédents. Le texte énumère la participation de CLACSO à des conférences régionales (Forums sur les soins et les politiques de la vie, Conférence régionale de l'ONU sur les femmes), les collaborations institutionnelles avec ONU Femmes, OXFAM, FES et CEPAL, ainsi que l'activité des Groupes de Travail (87 GTs sélectionnés pour 2023-2025, 4 700 membres dans 46 pays). Parmi les projets mentionnés, figure une recherche sur les « Cuidados en contexto de ruralidad en América Latina y el Caribe » en collaboration avec ONU Femmes, ainsi qu'une étude sur les « Políticas Públicas de Cuidado en el Caribe ». Bien que l'organisation aborde des questions sociales structurantes (care, droits humains, démocratie), le document reste d'ordre institutionnel et administratif, sans engagement direct sur les enjeux fonciers, agraires ou de libération des terres.",
@@ -64595,7 +64595,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Comité Directivo Nº 96",
       "enrichment": {
@@ -64710,7 +64710,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Comité Directivo Nº 94",
       "enrichment": {
@@ -65851,7 +65851,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Comité Directivo Nº 76",
       "enrichment": {
@@ -65974,7 +65974,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Comité Directivo Nº 74",
       "enrichment": {
@@ -66628,7 +66628,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Comité Directivo Nº 63",
       "enrichment": {
@@ -67167,7 +67167,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Comité Directivo Nº 107",
       "enrichment": {
@@ -68372,7 +68372,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Comité Directivo Nº 87",
       "enrichment": {
@@ -68619,7 +68619,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Acta Comité Directivo Nº 83",
       "enrichment": {
         "summary": "Ce document capture l'acte administratif du 83e Période de Sessions Ordinaires du Comité Directeur de CLACSO (Conseil latino-américain de sciences sociales), tenu à Saint-Domingue les 24-26 novembre 2010. Son noyau pertinent réside dans la création de deux groupes de travail directement liés à la thématique foncière et agraire : le GT 8 « Développement Rural : Disputes Territoriales, Paysans et Décolonialité » (coordonné par Claudia Pilar Lizárraga Aranibar de Bolivie et Carlos Andrés Rodríguez Wallenius du Mexique) et le GT 12 « Économie solidaire et transformation sociale : une perspective décoloniale » (coordonné par Ivonne Farah Henrich de Bolivie et Boris Wolfang Marañón Pimentel du Mexique). Le document révèle une tension institutionnelle importante : la direction de CLACSO (Emir Sader, secrétaire exécutif) insiste sur l'obligation des groupes de travail de se connecter aux politiques publiques concrètes, tandis que certains membres du CD (Olga Zarza, José Vicente Tavares Dos Santos) demandent une approche plus politique et moins bureaucratique, articulée à la « coyunture actuelle » latino-américaine et à la « relation avec les mouvements sociaux, politiques et culturels ». Le document énumère 14 nouveaux groupes de travail selon des critères incluant l'excellence académique, l'innovation, l'équilibre de genre, et explicitement l'articulation avec les politiques publiques et les mouvements sociaux.",
@@ -69034,7 +69034,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Comité Directivo Nº 77",
       "enrichment": {
@@ -69400,7 +69400,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Acta Comité Directivo Nº 72",
       "enrichment": {
         "summary": "Procès-verbal administratif de la 72e session du Comité Directivo de CLACSO (Conseil Latino-américain des Sciences Sociales), tenue en mars 2006 à Buenos Aires. Le document traite exclusivement de questions institutionnelles : renouvellement des cotisations de financement (Asdi, NORAD), gestion des bourses académiques, situation des centres membres, approbation ou renouvellement de 23 groupes de travail thématiques, et désignation d'Atilio Boron à la direction du programme de Posgrado. Parmi les groupes de travail approuvés ou renouvelés, trois portent des noms susceptibles d'une pertinence lointaine avec la thématique foncière : « Ecología Política », « Movimientos Indígenas en América Latina » et « Desarrollo rural ». Cependant, le document n'offre aucune description du contenu de ces groupes ni de leurs recherches. Il s'agit d'un acta purement procédural : élections, approbations formelles, rapports de situation, gestion administrative. Aucune discussion substantive n'est engagée sur les enjeux fonciers, la propriété collective, l'accès à la terre, la paysannerie, les communs ou les mouvements de libération foncière.",
@@ -70246,7 +70246,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Informe de Gestión [2022-2023]"
     },
     "3cf6d9f0": {
@@ -70334,7 +70334,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Resumen Ejecutivo [2019-2022]",
       "enrichment": {
@@ -70457,7 +70457,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Informe de Gestión 2021",
       "enrichment": {
@@ -70602,8 +70602,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-05T11:36:25Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Informe de Gestión 2020"
     },
     "8b5b026a": {
@@ -70681,7 +70681,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Informe de Gestión 2019"
     },
@@ -70964,7 +70964,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Informe de Gestión 2016",
       "enrichment": {
@@ -71203,7 +71203,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Informe de Gestión 2015",
       "enrichment": {
         "summary": "Ce document est un rapport de gestion institutionnelle (2015) du CLACSO (Conseil latino-américain de sciences sociales), réseau regroupant 432 centres de recherche et plus de 700 programmes de posgrado en sciences sociales et humanités à travers l'Amérique Latine, les Caraïbes, les États-Unis et l'Europe. Le rapport détaille l'expansion institutionnelle du conseil (inclusion de 39 nouveaux centres membres), ses objectifs généraux (promotion de la recherche et formation, consolidation démocratique, droits humains, développement durable), et ses initiatives internationales de coopération académique (partenariats avec CODESRIA, ACSS, UNESCO, agences scandinaves). Le texte fourni couvre principalement la structure organisationnelle et les projets de portée généraliste (SILEU pour l'évaluation universitaire en sciences sociales) sans développer le contenu substantif des programmes. Aucune mention explicite des enjeux fonciers, de la paysannerie, de l'agroécologie, des communs ou de la libération des terres ne figure dans les sections visibles. Le document mentionne l'existence de « Proyectos Temáticos » incluant un axe « Sur-Sur » et un programme sur « Pobreza y Desigualdades » (pauvreté et inégalités), mais sans détails de contenu. Seule la référence à Aníbal Quijano et à sa pensée de la « Colonialidad/Descolonialidad del Poder » frôle tangentiellement les enjeux de décolonisation, hors du cadre foncier spécifique.",
@@ -71323,7 +71323,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Informe de",
       "enrichment": {
@@ -71444,7 +71444,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Informe de Gestión 2013",
       "enrichment": {
         "summary": "Le document est le rapport annuel de gestion 2013 de CLACSO (Consejo Latinoamericano de Ciencias Sociales), une fédération de 356 centres de recherche et 651 programmes de master/doctorat répartis dans 25 pays d'Amérique latine, des Caraïbes, d'Europe et des États-Unis. Le rapport détaille les réalisations institutionnelles de l'année : lancement de la Librería Latinoamericana y Caribeña (plateforme d'accès ouvert à ~800 publications en sciences sociales), création du portail CLACSO.TV pour la diffusion audiovisuelle, participation à des colloques académiques internationaux (ISSC/WSSF à Paris, LASA à Washington D.C.), accueil du Président brésilien Luiz Inácio Lula da Silva à Buenos Aires, et organisation du IX Forum des ministres du Développement social d'Amérique latine. Le document énumère également les structures internes (Secretaría Ejecutiva, Aires de Becas, Groupes de travail, Posgrados, Acceso Abierto) et list les représentants institutionnels, sans contenu substantif de recherche. Aucune analyse de problématiques foncières, paysannes ou liées aux communs ne figure dans le texte fourni.",
@@ -71832,7 +71832,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Informe de Gestión 2011",
       "enrichment": {
         "summary": "Ce rapport de gestion 2011 de CLACSO (Conseil latino-américain des sciences sociales) est un document administratif décrivant les activités, objectifs et résultats de cette institution de coordination de centres de recherche en Amérique latine et Caraïbes. Le document mentionne explicitement 'bienes comunes' (biens communs) comme l'une des deux grandes thématiques structurant le Programme régional de bourses de recherche en 2011, aux côtés du 'régimen de acumulación' (régime d'accumulation). Sur 158 candidatures reçues dans les concours de bourses CLACSO-ASDI 2011, 64 projets se rapportaient à la thématique des biens communs. Au terme de la sélection, 31 bourses ont été attribuées au total, dont 16 sur le thème 'bienes comunes'. Le rapport détaille les processus de sélection académique, d'évaluation par des spécialistes et de suivi de la recherche financée. L'institution réaffirme son engagement envers 'un Conocimiento para un mundo sustentable' (une connaissance pour un monde durable) via l'accès libre à la production académique, la formation de chercheurs, et le renforcement du réseau régional. Les objectifs institutionnels mentionnés visent à amplifier l'incidence des recherches sur les politiques publiques et les actions sociales. Bien que le document soit essentiellement administratif et technique, il signale l'existence d'une dynamique académique légitime autour des communs en Amérique latine et la capacité institutionnelle à financer et structurer la recherche sur ce thème.",
@@ -71970,7 +71970,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Informe de Gestión 2010",
       "enrichment": {
@@ -72130,8 +72130,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-23T11:54:35Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Informe de Gestión Trianual (2007-2009)",
       "enrichment": {
         "summary": "Ce document est un rapport de gestion institutionnel couvrant la période 2007-2009 du CLACSO (Consejo Latinoamericano de Ciencias Sociales), présenté lors de l'Assemblée générale de Cochabamba en octobre 2009. Le rapport résume les activités et réalisations d'une organisation académique régionale regroupant 259 institutions dans 25 pays d'Amérique latine et des Caraïbes. Les sections visibles détaillent principalement : l'équipe de direction exécutive (Emir Sader, Pablo Gentili), les programmes de bourses et de recherche, les groupes de travail, les formations académiques à distance, le réseau de bibliothèques virtuelles, et la production éditoriale. Le rapport met l'accent sur quatre principes directeurs : l'engagement envers la pensée critique, la décentralisation et la participation, la transparence et la responsabilité financière, et la durabilité institutionnelle. Il souligne les succès dans l'expansion des programmes de formation, la création d'un réseau de cycles supérieurs connectant plus de 500 masters et doctorats, et la consolidation de programmes d'observation sociale et d'études sur la pauvreté. Le document évoque aussi les défis de financement pérenne, avec un renouvellement du soutien de l'Agencia Sueca de Desarrollo Internacional (ASDI) et l'Agencia Noruega de Investigación y Desarrollo (NORAD) pour la période 2009-2012. Aucun passage du texte fourni ne traite de questions foncières, agraires, de propriété d'usage, de communs, d'accès à la terre, ou de mouvements paysans.",
@@ -72246,7 +72246,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Informe de Gestión 2009",
       "enrichment": {
@@ -72368,7 +72368,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Informe de Gestión 2008",
       "enrichment": {
@@ -72481,7 +72481,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Informe de Gestión 2007",
       "enrichment": {
         "summary": "Ce document est un rapport institutionnel de gestion du CLACSO (Conseil latino-américain des sciences sociales) pour l'année 2007. Il synthétise les activités administratives et académiques de l'organisation : programmes de bourses de recherche, groupes de travail, campus virtuel, études sur la pauvreté, coopération académique intercontinentale (notamment Sud-Sud avec partenaires africains et asiatiques), et observatoire social. Le rapport insiste sur la consolidation du réseau académique, le renforcement des sciences sociales dans les pays où elles sont fragiles, et la réadéquation administrative. Bien que le texte mentionne un engagement envers les « luttes populaires pour une société plus juste » et la « démocratisation de l'État », il s'agit d'un positionnement politique général de l'organisation. Le cœur du document reste purement administratif et académique : formation de jeunes chercheurs, échanges entre institutions, gestion financière et procédures institutionnelles. Aucune mention spécifique de terre, de propriété foncière, d'agriculture, de paysannerie, de réforme agraire, de mouvements pour la libération des terres, ou de tout autre sujet directement lié à la thématique de veille sur les communs fonciers, la propriété d'usage ou les luttes agraires.",
@@ -72613,7 +72613,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Informe CLACSOTV 2018",
       "enrichment": {
@@ -72747,7 +72747,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Estatuto de CLACSO",
       "enrich_abandon": {
         "reason": "doublon de e8653344",
@@ -72839,7 +72839,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Reglamento general de asambleas ordinarias y extraordinarias",
       "enrichment": {
@@ -72930,7 +72930,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Estatuto institucional actualmente vigente",
       "enrichment": {
@@ -73856,7 +73856,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "dead",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "informaciones sobre dicho proceso"
     },
@@ -77607,7 +77607,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Impartial reflections upon the question, for equalizing the duties, upon the trade, between Great Britain and Ireland",
       "enrichment": {
         "summary": "Ce texte est un plaidoyer de 1784 du Lord Mountmorres pour l'égalisation des tarifs commerciaux entre la Grande-Bretagne et l'Irlande. S'appuyant sur une pétition de marchands dublinois (Chamber of Commerce) et sur des données de commerce de 1702 à 1772, l'auteur dénonce l'asymétrie économique qui structure le rapport colonial: tandis que l'Irlande ouvre librement ses ports à la GB (tarif de 6 pence), celle-ci impose des tarifs prohibitifs sur les manufactures irlandaises (40 shillings et plus). Le texte souligne une forme de domination politique directe: par des ordres du Parlement, la GB a autrefois exterminé l'industrie lainière irlandaise. L'auteur utilise une rhétorique virulente, comparant ce rapport à celui d'un despote qui réserve ses caprices à sa propre famille. Cependant, ce plaidoyer reste inscrit dans une logique strictement mercantile. Les acteurs sont des marchands urbains, les enjeux sont les tarifs douaniers et les balances commerciales. Le texte ne mentionne pas la terre, la propriété foncière, la paysannerie, l'agriculture, les communs fonciers ni la libération foncière. C'est une critique de l'extraction économique coloniale, non une réflexion sur les enjeux fonciers ou agraires qui structurent la thématique de cette veille.",
@@ -104866,8 +104866,8 @@
       "score_final": 6,
       "cover": "covers/360fd55b.png",
       "versions": [],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T16:40:04Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z",
       "doc_date": "2019-01-08",
       "archive_url": "https://web.archive.org/web/20260927090548/https://brill.com/downloadpdf/journals/bjgs/2/1/article-p1_15.pdf"
     },
@@ -106742,8 +106742,8 @@
       },
       "cover": "covers/684ffd64.jpg",
       "versions": [],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T16:40:04Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z",
       "doc_date": "2021-12-27",
       "archive_url": "http://web.archive.org/web/20220706130621/https://revistas.icanh.gov.co/index.php/rca/article/download/2130/1807"
     },
@@ -106884,8 +106884,8 @@
       },
       "cover": "covers/217fb88d.jpg",
       "versions": [],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T16:40:04Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z",
       "doc_date": "2018-06-12",
       "archive_url": "http://web.archive.org/web/20260609064831/https://revistas.icanh.gov.co/index.php/rca/article/download/464/392"
     },
@@ -107009,7 +107009,7 @@
       "link_status": "ok",
       "archive_url": "http://web.archive.org/web/20240709173042/https://revistas.urosario.edu.co/index.php/sociojuridicos/article/download/7641/7690",
       "doc_date": "2022-08-25",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "a1543a19": {
       "id": "a1543a19",
@@ -195390,7 +195390,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z"
     },
     "5dc5c8ff": {
@@ -195448,7 +195448,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-07T12:50:56Z",
       "title": "Acta Comité Directivo Nº 114"
     },
@@ -204829,7 +204829,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": null
     },
     "f148d466": {
@@ -206190,7 +206190,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "The history and proceedings of the House of Commons from the Restoration to the present time, containing the most remarkable motions, speeches, resolves, reports and conferences. v. 1-14; 1660-80--1742-43"
     },
     "45efa733": {
@@ -210752,7 +210752,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_checked": "2026-12-23T09:45:22Z",
       "title": "Opuscoli tre teologici. Uno col titolo. Discorso accademico sopra la celebre questione, se, non peccando Adamo, il Verbo Divino si sarebbe incarnato? ... L'altro col titolo. Argomento per componere il panegirico dell'Immacolata Concezzione della Madre di Dio. Il terzo col titolo. Dissertazione accademica sopra le sacre parole de"
     },
     "2e8c04f0": {
@@ -216304,7 +216304,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "11cf1f70": {
       "id": "11cf1f70",
@@ -217070,7 +217070,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "0767169a": {
       "id": "0767169a",
@@ -228638,7 +228638,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "5fbe6e93": {
       "id": "5fbe6e93",
@@ -228713,7 +228713,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "46b4f48a": {
       "id": "46b4f48a",
@@ -230225,7 +230225,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "870da0ae": {
       "id": "870da0ae",
@@ -230543,7 +230543,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "50de6347": {
       "id": "50de6347",
@@ -230581,7 +230581,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "3e56bb98": {
       "id": "3e56bb98",
@@ -234754,7 +234754,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "3f954335": {
       "id": "3f954335",
@@ -237244,7 +237244,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "d3a4f93c": {
       "id": "d3a4f93c",
@@ -237704,7 +237704,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "3b5b4de1": {
       "id": "3b5b4de1",
@@ -237854,7 +237854,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "245b95f3": {
       "id": "245b95f3",
@@ -237892,7 +237892,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "e752b1d6": {
       "id": "e752b1d6",
@@ -238004,7 +238004,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "2d4dcae9": {
       "id": "2d4dcae9",
@@ -238042,7 +238042,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "41e094b6": {
       "id": "41e094b6",
@@ -263732,8 +263732,8 @@
           "page": 12
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T16:40:04Z"
+      "link_status": "ok",
+      "link_checked": "2026-12-23T09:45:22Z"
     },
     "1e70bd7f": {
       "id": "1e70bd7f",
@@ -274843,15 +274843,66 @@
       ],
       "link_status": "ok",
       "link_checked": "2026-12-21T10:14:50Z"
+    },
+    "0f849126": {
+      "id": "0f849126",
+      "url": "https://nyeleni.org/DOWNLOADS/Nyeleni%252520forum%2525202025%252520/ES_KANDY%252520DECLARATION.pdf",
+      "filename": "ES_KANDY%20DECLARATION.pdf",
+      "format": "pdf",
+      "source": "European Shepherds Network — publications",
+      "first_seen": "2026-12-23_09-35",
+      "latest_run": "2026-12-23_09-35",
+      "collected_date": "2026-12-23_09-35",
+      "score_initial": 8,
+      "score_final": null,
+      "latest_score": 8,
+      "doc_type": "autre",
+      "recit_de_lutte": false,
+      "doc_date": "2025-11-07",
+      "lang": "es",
+      "editeur": "Canva",
+      "doi": "",
+      "isbn": "",
+      "hal_id": "",
+      "versions": [],
+      "downloaded": true,
+      "saved_as": "docs/63144ba7_ES_KANDY%20DECLARATION.pdf",
+      "runs": [
+        {
+          "date": "2026-12-23_09-35",
+          "score": 8,
+          "raison": "auto_download (source fiable)",
+          "context_seen": "Download the Kandy Declaration",
+          "link_text": "Download the Kandy Declaration",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
+        }
+      ],
+      "cover": "covers/63144ba7.jpg",
+      "meta": {
+        "page_count": 9,
+        "pdf_title": "Copia di KANDY DECLARATION",
+        "pdf_author": "Centro Internazionale Crocevia",
+        "pdf_creator": "Canva"
+      },
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      },
+      "download_status": "ok",
+      "archive_url": "https://web.archive.org/web/20261223093806/https://nyeleni.org/DOWNLOADS/Nyeleni%20forum%202025%20/ES_KANDY%20DECLARATION.pdf",
+      "title": "Copia di KANDY DECLARATION",
+      "link_status": "dead",
+      "link_checked": "2026-12-23T09:45:22Z"
     }
   },
   "meta": {
-    "last_updated": "2026-12-21T10:18:08+00:00",
-    "total_docs": 2624,
-    "total_downloaded": 1651,
-    "total_published": 1080,
+    "last_updated": "2026-12-23T09:47:41+00:00",
+    "total_docs": 2625,
+    "total_downloaded": 1652,
+    "total_published": 1081,
     "score_distribution": {
-      "0": 1059,
+      "0": 1055,
       "1": 201,
       "2": 152,
       "3": 96,
@@ -274859,7 +274910,7 @@
       "5": 47,
       "6": 22,
       "7": 28,
-      "8": 863,
+      "8": 864,
       "9": 93,
       "10": 7
     },
@@ -274876,7 +274927,7 @@
       "9": 203,
       "10": 1
     },
-    "last_archive_run": "2026-12-21T10:18:08+00:00",
+    "last_archive_run": "2026-12-23T09:47:41+00:00",
     "archived_total": 1019
   }
 }
