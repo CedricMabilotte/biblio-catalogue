@@ -1,4 +1,4 @@
-last_updated: '2026-12-23T09:45:16'
+last_updated: '2026-12-25T10:01:06'
 total_candidates: 9213
 candidates:
 - url: https://shs.cairn.info
@@ -4500,6 +4500,21 @@ candidates:
   - doc_id: d5036c5c_caracterizacion-centros-clacso-colombia
     context: https://scienti.colciencias.gov.co/cvlac/visualizador/gene-
     page: 4
+- url: https://emmaclit.com/2025/06/28/al-shifa-un-hopital-a-gaza/
+  type: external_link
+  domain: emmaclit.com
+  first_seen: '2026-10-09'
+  last_seen: '2026-12-25'
+  seen_count: 25
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: · sur le site web
+    page: null
+  - doc_id: Infokiosques.net — Anticolonialismes
+    context: · sur le site web
+    page: null
 - url: http://joseph.dejacque.free.fr/
   type: footnote
   domain: joseph.dejacque.free.fr
@@ -4623,21 +4638,6 @@ candidates:
   - doc_id: 001bb1a7
     context: 2023;434:140183. DOI: 10.1016/j.
     page: 21
-- url: https://emmaclit.com/2025/06/28/al-shifa-un-hopital-a-gaza/
-  type: external_link
-  domain: emmaclit.com
-  first_seen: '2026-10-09'
-  last_seen: '2026-12-21'
-  seen_count: 24
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: · sur le site web
-    page: null
-  - doc_id: Infokiosques.net — Anticolonialismes
-    context: · sur le site web
-    page: null
 - url: https://www.twitch.tv/oamgui
   type: mastodon
   found_from:
@@ -4781,6 +4781,33 @@ candidates:
   - doc_id: Infokiosques.net — nouveautés
     context: · sur le site web
     page: null
+- url: https://doi.org/10.26890/amur.0ocj0jxduc
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 23
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.26890/amur.0ocj0jxduc
+  found_from:
+  - doc_id: 8689e793
+    context: JUNE (2016)
+    page: 297
+- url: https://ifirelles.wordpress.com
+  type: external_link
+  domain: ifirelles.wordpress.com
+  first_seen: '2026-10-17'
+  last_seen: '2026-12-25'
+  seen_count: 23
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: notre site internet
+    page: null
+  - doc_id: Infokiosques.net — Anticolonialismes
+    context: · sur le site web
+    page: null
 - url: http://contreinfo7.internetdown.org/spip.php?article143
   type: external_link
   domain: contreinfo7.internetdown.org
@@ -4880,33 +4907,6 @@ candidates:
   - doc_id: 3949fcb0
     context: Exploring data justice with agri-food movements. Big Data & Society, 12(1). https://doi.
     page: 39
-- url: https://doi.org/10.26890/amur.0ocj0jxduc
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 22
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.26890/amur.0ocj0jxduc
-  found_from:
-  - doc_id: 8689e793
-    context: JUNE (2016)
-    page: 297
-- url: https://ifirelles.wordpress.com
-  type: external_link
-  domain: ifirelles.wordpress.com
-  first_seen: '2026-10-17'
-  last_seen: '2026-12-21'
-  seen_count: 22
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: notre site internet
-    page: null
-  - doc_id: Infokiosques.net — Anticolonialismes
-    context: · sur le site web
-    page: null
 - url: https://ladernierelettre.fr/brochure/ah-ca-inra-ca-inra/
   type: external_link
   domain: ladernierelettre.fr
@@ -6347,6 +6347,34 @@ candidates:
     hashtag: agroecologie
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://doi.org/10.1057/978-1-137-59792-2
+  type: footnote
+  domain: doi.org
+  first_seen: '2026-10-07'
+  last_seen: '2026-12-25'
+  seen_count: 17
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: 17491f6d
+    context: 'Africa. London: Palgrave Macmillan. https://doi.org/10.1057/978-1-137-59792-2.'
+    page: 48
+  promoted_pdf_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
+  promoted_at: '2026-12-06T01:28:12'
+  promoted_metadata:
+    doi: 10.1057/978-1-137-59792-2
+    title: Housing Market Dynamics in Africa
+    journal: Palgrave Macmillan UK eBooks
+    published_date: '2018-01-01'
+    genre: book
+    html_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
+    source: unpaywall
+  ingest_score: 0
+  ingest_raison: erreur scoring
+  ingest_doc_type: autre
+  ingest_prompt_version: 35499e2322
+  ingest_at: '2026-12-07'
+  ingest_status: rejected
 - url: https://doi.org/10.5406/illinois/9780252036453.003.0007
   type: bibliography
   domain: doi.org
@@ -6790,34 +6818,6 @@ candidates:
     hashtag: ZAD
     instance: mamot.fr
   suggested_action: follow_one_time
-- url: https://doi.org/10.1057/978-1-137-59792-2
-  type: footnote
-  domain: doi.org
-  first_seen: '2026-10-07'
-  last_seen: '2026-12-23'
-  seen_count: 16
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: 17491f6d
-    context: 'Africa. London: Palgrave Macmillan. https://doi.org/10.1057/978-1-137-59792-2.'
-    page: 48
-  promoted_pdf_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
-  promoted_at: '2026-12-06T01:28:12'
-  promoted_metadata:
-    doi: 10.1057/978-1-137-59792-2
-    title: Housing Market Dynamics in Africa
-    journal: Palgrave Macmillan UK eBooks
-    published_date: '2018-01-01'
-    genre: book
-    html_url: https://link.springer.com/content/pdf/10.1057/978-1-137-59792-2.pdf?pdf=button
-    source: unpaywall
-  ingest_score: 0
-  ingest_raison: erreur scoring
-  ingest_doc_type: autre
-  ingest_prompt_version: 35499e2322
-  ingest_at: '2026-12-07'
-  ingest_status: rejected
 - url: https://libcom.org/article/raven-17-use-land
   type: footnote
   domain: libcom.org
@@ -8615,6 +8615,18 @@ candidates:
     hashtag: ZAD
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://www.fao.org/voluntary-guidelines-small-scale-fisheries/news/news-detail/fao-and-the-government-of-
+  type: bibliography
+  domain: www.fao.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 14
+  suggested_action: follow_one_time
+  notes: confidence=medium
+  found_from:
+  - doc_id: eb38f50a
+    context: (2024)
+    page: 3
 - url: http://info.nodo50.org/
   type: external_link
   domain: info.nodo50.org
@@ -8627,6 +8639,18 @@ candidates:
   - doc_id: Portal OACA — Libros anarquistas (catégorie)
     context: Nodo50
     page: null
+- url: http://www.ceri-sciences-po.org
+  type: bibliography
+  domain: www.ceri-sciences-po.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 13
+  suggested_action: follow_one_time
+  notes: confidence=medium
+  found_from:
+  - doc_id: 250ad5aa
+    context: Juin (2001) http://www.ceri-sciences-po.org
+    page: 4
 - url: http://www.foei.org/es/
   type: external_link
   domain: www.foei.org
@@ -8645,6 +8669,18 @@ candidates:
   - doc_id: Tierra.org — Biodiversidad
     context: lien depuis https://www.tierra.org/06_biodiversidad/02actualidad-biodiversidad/
     page: null
+- url: http://www.grain.org/briefings/?id=213
+  type: bibliography
+  domain: www.grain.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 13
+  suggested_action: follow_one_time
+  notes: confidence=medium
+  found_from:
+  - doc_id: 250ad5aa
+    context: IFAD (2009) GRAIN
+    page: 4
 - url: http://www.youtube.com/user/AmigosdelaTierra
   type: external_link
   domain: www.youtube.com
@@ -8769,6 +8805,59 @@ candidates:
     html_url: https://www.tandfonline.com/doi/pdf/10.1080/03066150.2020.1755840?needAccess=true
     source: unpaywall
   ingest_status: already_in_catalog
+- url: https://doi.org/10.1093/benz/9780199773787.article.b00045326
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 13
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00045326
+  found_from:
+  - doc_id: 4f785d36
+    context: Gaudreault L (2014) Curia
+    page: 194
+- url: https://doi.org/10.35802/218348
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 13
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.35802/218348
+  found_from:
+  - doc_id: 17491f6d
+    context: 'Ellen M (2001) « Institutions and informal settlements: the planning implications of the Community Land Trust
+      experiment in Kenya »'
+    page: 48
+- url: https://doi.org/10.4267/2042/62183
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 13
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4267/2042/62183
+  found_from:
+  - doc_id: 0f2af602
+    context: France (2002) 975 p., pp. 97-136
+    page: 22
+  promoted_pdf_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
+  promoted_at: '2026-12-09T16:02:01'
+  promoted_metadata:
+    doi: 10.4267/2042/62183
+    title: Février 2017
+    journal: La Météorologie
+    published_date: '2017-05-01'
+    genre: journal-article
+    html_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
+    source: unpaywall
+  ingest_score: 0
+  ingest_raison: erreur scoring
+  ingest_doc_type: autre
+  ingest_prompt_version: 6f7a41422f
+  ingest_at: '2026-12-21'
+  ingest_status: rejected
 - url: https://feeds.feedburner.com/portaloaca
   type: external_link
   domain: feeds.feedburner.com
@@ -8917,18 +9006,6 @@ candidates:
   - doc_id: Portal OACA — Libros anarquistas (catégorie)
     context: Facebook
     page: null
-- url: https://www.fao.org/voluntary-guidelines-small-scale-fisheries/news/news-detail/fao-and-the-government-of-
-  type: bibliography
-  domain: www.fao.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 13
-  suggested_action: follow_one_time
-  notes: confidence=medium
-  found_from:
-  - doc_id: eb38f50a
-    context: (2024)
-    page: 3
 - url: https://www.flickr.com/photos/60108073@N02/albums
   type: external_link
   domain: www.flickr.com
@@ -8983,6 +9060,18 @@ candidates:
   - doc_id: Tierra.org — Biodiversidad
     context: lien depuis https://www.tierra.org/06_biodiversidad/02actualidad-biodiversidad/
     page: null
+- url: http://academic.oup.com/ahr/article-pdf/112/1/262/90892/112-1-262.pdf
+  type: bibliography
+  domain: academic.oup.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 12
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1086/ahr.112.1.262
+  found_from:
+  - doc_id: 0f2af602
+    context: Augustiniennes (2005) 539 p., ou pour une présentation condensée, « Le roi doit “vivre du sien”
+    page: 22
 - url: http://bit.ly/
   type: footnote
   domain: bit.ly
@@ -9040,6 +9129,18 @@ candidates:
   - doc_id: 1fadbb5d
     context: 2000 - http://infokiosques.net/spip.php?article101
     page: 2
+- url: http://link.springer.com/content/pdf/10.1007/978-94-011-0277-3_15.pdf
+  type: bibliography
+  domain: link.springer.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 12
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1007/978-94-011-0277-3_15
+  found_from:
+  - doc_id: f069fd66
+    context: GADGIL M (1994) Traditional Ecological Knowledge, Biodiversity, Resilience and
+    page: 53
 - url: http://www.agroeco.org/socla/archivospdf/Rio20.pdf
   type: footnote
   domain: www.agroeco.org
@@ -9058,18 +9159,6 @@ candidates:
   - doc_id: 223de305
     context: and resiliency, http://www.agroeco.org/socla/archivospdf/Rio20.pdf
     page: 29
-- url: http://www.ceri-sciences-po.org
-  type: bibliography
-  domain: www.ceri-sciences-po.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 12
-  suggested_action: follow_one_time
-  notes: confidence=medium
-  found_from:
-  - doc_id: 250ad5aa
-    context: Juin (2001) http://www.ceri-sciences-po.org
-    page: 4
 - url: http://www.climatechange
   type: footnote
   domain: www.climatechange
@@ -9088,18 +9177,6 @@ candidates:
   - doc_id: de1c36db
     context: Zimbabwe’s National Climate Change Response Strategy (NCCRS), http://www.climatechange.
     page: 20
-- url: http://www.grain.org/briefings/?id=213
-  type: bibliography
-  domain: www.grain.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 12
-  suggested_action: follow_one_time
-  notes: confidence=medium
-  found_from:
-  - doc_id: 250ad5aa
-    context: IFAD (2009) GRAIN
-    page: 4
 - url: http://www.herald.co.zw/zim-set-to-establish-climate-
   type: footnote
   domain: www.herald.co.zw
@@ -9190,6 +9267,18 @@ candidates:
   - doc_id: dfbd677b
     context: 20 https://api.nfp-energie.ch/api/fr/export_service/project_export?id=960&class=Project . 1 TWh c’est
     page: 14
+- url: https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fcatl.30276
+  type: bibliography
+  domain: api.wiley.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 12
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1002/catl.30276
+  found_from:
+  - doc_id: 8689e793
+    context: Law (1779) of 2016, will be suspended
+    page: 297
 - url: https://attaque.noblogs.org/post/2018/06/21/lille-stop-au-specisme-
   type: footnote
   domain: attaque.noblogs.org
@@ -9235,6 +9324,19 @@ candidates:
   - doc_id: 682f226c_action_directe_antispeciste-cahier-2026-18pa4-2
     context: https://attaque.noblogs.org/post/2025/10/26/barraux-isere-lueur-sous-le-
     page: 2
+- url: https://brill.com/view/book/9789042026315/B9789042026315-s004.xml
+  type: bibliography
+  domain: brill.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 12
+  suggested_action: follow_one_time
+  notes: confidence=medium; doi=10.1163/9789042026315_004
+  found_from:
+  - doc_id: 0f2af602
+    context: France (2007) 632 p., pp. 11-42 ; Laurent Perrillat et Sébas- tien Savoy, « Typologie de la documentation cadastrale
+      en Savoie (XVIe-X
+    page: 22
 - url: https://bsky.app/search?q=%23M%C3%A9ga-Canal
   type: mastodon
   found_from:
@@ -9543,6 +9645,34 @@ candidates:
     year: 2016
     doi: 10.1016/j.worlddev.2016.11.005
   suggested_action: follow_one_time
+- url: https://doi.org/10.1016/s0140-6736(01)42597-9
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 12
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1016/s0140-6736(01)42597-9
+  found_from:
+  - doc_id: 5d79cac8
+    context: Paris (2017) 1358 p
+    page: 506
+  promoted_pdf_url: https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252Fs0140-6736%252801%252941828-9.zip/10.1016%252Fs0140-6736%252801%252942597-9.pdf
+  promoted_at: '2026-12-11T19:06:58'
+  promoted_metadata:
+    doi: 10.1016/s0140-6736(01)42597-9
+    title: PARIS.
+    journal: The Lancet
+    published_date: '1902-11-01'
+    genre: journal-article
+    html_url: https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252Fs0140-6736%252801%252941828-9.zip/10.1016%252Fs0140-6736%252801%252942597-9.pdf
+    source: unpaywall
+  ingest_score: 0
+  ingest_raison: erreur scoring
+  ingest_doc_type: autre
+  ingest_prompt_version: 6f7a41422f
+  ingest_at: '2026-12-21'
+  ingest_status: rejected
 - url: https://doi.org/10.1080/03056244.2011.552767
   type: openalex
   found_from:
@@ -9722,18 +9852,6 @@ candidates:
   ingest_prompt_version: 004235e3f6
   ingest_at: '2026-12-05'
   ingest_status: rejected
-- url: https://doi.org/10.1093/benz/9780199773787.article.b00045326
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 12
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00045326
-  found_from:
-  - doc_id: 4f785d36
-    context: Gaudreault L (2014) Curia
-    page: 194
 - url: https://doi.org/10.1093/jae/ejq036
   type: footnote
   domain: doi.org
@@ -9749,6 +9867,18 @@ candidates:
   - doc_id: 7b77750e_s40100-017-0075-z
     context: Does Organisational Form Matter? https://doi.org/10.1093/jae/ejq036
     page: 19
+- url: https://doi.org/10.1093/oseo/instance.00209852
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 12
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1093/oseo/instance.00209852
+  found_from:
+  - doc_id: e624b425
+    context: July (2016) para. 9. 60
+    page: 96
 - url: https://doi.org/10.1126/science.aat6081
   type: footnote
   domain: doi.org
@@ -9843,6 +9973,18 @@ candidates:
     year: 2024
     doi: 10.1590/1984-0411.94690
   suggested_action: follow_one_time
+- url: https://doi.org/10.18356/9789211064780c007
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 12
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.18356/9789211064780c007
+  found_from:
+  - doc_id: e624b425
+    context: July (2004) para 109; Armed Activities on the Territory of the Congo (Democratic Republic of the Congo v
+    page: 96
 - url: https://doi.org/10.2139/ssrn.4748991
   type: openalex
   found_from:
@@ -10060,19 +10202,6 @@ candidates:
     year: 2026
     doi: 10.25316/ir-20546
   suggested_action: follow_one_time
-- url: https://doi.org/10.35802/218348
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 12
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.35802/218348
-  found_from:
-  - doc_id: 17491f6d
-    context: 'Ellen M (2001) « Institutions and informal settlements: the planning implications of the Community Land Trust
-      experiment in Kenya »'
-    page: 48
 - url: https://doi.org/10.3917/gmcc.269.0141a
   type: bibliography
   domain: doi.org
@@ -10103,34 +10232,43 @@ candidates:
   ingest_prompt_version: 6f7a41422f
   ingest_at: '2026-12-21'
   ingest_status: rejected
-- url: https://doi.org/10.4267/2042/62183
+- url: https://doi.org/10.4000/books.igpde.4610
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
+  last_seen: '2026-12-25'
   seen_count: 12
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4267/2042/62183
+  notes: confidence=low; doi=10.4000/books.igpde.4610
   found_from:
   - doc_id: 0f2af602
-    context: France (2002) 975 p., pp. 97-136
+    context: 'Verlag (2001) 369 p., p. 217-246 ; Antoine Follain et Gilbert Larguier, « L’État moderne et l’impôt des campagnes
+      : rapport introducti'
     page: 22
-  promoted_pdf_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
-  promoted_at: '2026-12-09T16:02:01'
-  promoted_metadata:
-    doi: 10.4267/2042/62183
-    title: Février 2017
-    journal: La Météorologie
-    published_date: '2017-05-01'
-    genre: journal-article
-    html_url: https://lameteorologie.fr/admin/api/public/api/meteo/website/downloadArticlePDF/meteo_2017_97_136
-    source: unpaywall
-  ingest_score: 0
-  ingest_raison: erreur scoring
-  ingest_doc_type: autre
-  ingest_prompt_version: 6f7a41422f
-  ingest_at: '2026-12-21'
-  ingest_status: rejected
+- url: https://doi.org/10.4000/books.pusl.23481
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-06'
+  last_seen: '2026-12-25'
+  seen_count: 12
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4000/books.pusl.23481
+  found_from:
+  - doc_id: f069fd66
+    context: BERGMANS B (1993) “ Les droits intellectuels face à la nature ”
+    page: 53
+- url: https://doi.org/10.4000/hms.663
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 12
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.4000/hms.663
+  found_from:
+  - doc_id: 4f785d36
+    context: Bednarsky S (2013) Faire sa médecine au xviiie siècle
+    page: 194
 - url: https://fichiers-publics.agriculture.gouv.fr/dgal/ListesOfficielles/
   type: footnote
   domain: fichiers-publics.agriculture.gouv.fr
@@ -10804,6 +10942,18 @@ candidates:
   ingest_at: '2026-12-05'
   ingest_status_v1: download_failed:failed_network
   ingest_status: download_failed:failed_network:definitif
+- url: https://pubs.aip.org/aip/acp/article-lookup/doi/10.1063/1.4942988
+  type: bibliography
+  domain: pubs.aip.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 12
+  suggested_action: follow_one_time
+  notes: confidence=medium; doi=10.1063/1.4942988
+  found_from:
+  - doc_id: a3529546
+    context: February (2019) —to reflect modern processing, interest, and maintenance costs. 
+    page: 9
 - url: https://rajcollective.noblogs.org/
   type: footnote
   domain: rajcollective.noblogs.org
@@ -11834,18 +11984,6 @@ candidates:
   - doc_id: Infokiosques.net — Anticapitalisme
     context: · sur le site web
     page: null
-- url: http://academic.oup.com/ahr/article-pdf/112/1/262/90892/112-1-262.pdf
-  type: bibliography
-  domain: academic.oup.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 11
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1086/ahr.112.1.262
-  found_from:
-  - doc_id: 0f2af602
-    context: Augustiniennes (2005) 539 p., ou pour une présentation condensée, « Le roi doit “vivre du sien”
-    page: 22
 - url: http://apache-editions.blogspot.fr/2010/01/releve-provisoire-de-nos-griefs-contre.html
   type: external_link
   domain: apache-editions.blogspot.fr
@@ -11894,18 +12032,19 @@ candidates:
   - doc_id: CRAS (Centre de Recherches sur les Alternatives Sociales)
     context: lien depuis https://cras31.info/
     page: null
-- url: http://link.springer.com/content/pdf/10.1007/978-94-011-0277-3_15.pdf
+- url: http://link.springer.com/content/pdf/10.1007/BF00043521.pdf
   type: bibliography
   domain: link.springer.com
   first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
+  last_seen: '2026-12-25'
   seen_count: 11
   suggested_action: add_source
-  notes: confidence=high; doi=10.1007/978-94-011-0277-3_15
+  notes: confidence=high; doi=10.1007/bf00043521
   found_from:
-  - doc_id: f069fd66
-    context: GADGIL M (1994) Traditional Ecological Knowledge, Biodiversity, Resilience and
-    page: 53
+  - doc_id: eb38f50a
+    context: February (2024) the Ministry of Agriculture, Animal Industry and Fisheries directed the Small Pelagic Fish Species
+      (SPS) Fisheries to ce
+    page: 3
 - url: http://luciolesdanslanuit.blogspot.fr/2009/11/tu-laura-dans-los.html
   type: external_link
   domain: luciolesdanslanuit.blogspot.fr
@@ -12119,18 +12258,6 @@ candidates:
   - doc_id: Böll Stiftung — publications DE (deep crawl)
     context: Antifeminismus begegnen
     page: null
-- url: https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fcatl.30276
-  type: bibliography
-  domain: api.wiley.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 11
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1002/catl.30276
-  found_from:
-  - doc_id: 8689e793
-    context: Law (1779) of 2016, will be suspended
-    page: 297
 - url: https://boell.de/de/publikationen
   type: external_link
   domain: boell.de
@@ -12167,19 +12294,6 @@ candidates:
   - doc_id: Böll Stiftung — publications DE (deep crawl)
     context: Grüne Akademie
     page: null
-- url: https://brill.com/view/book/9789042026315/B9789042026315-s004.xml
-  type: bibliography
-  domain: brill.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 11
-  suggested_action: follow_one_time
-  notes: confidence=medium; doi=10.1163/9789042026315_004
-  found_from:
-  - doc_id: 0f2af602
-    context: France (2007) 632 p., pp. 11-42 ; Laurent Perrillat et Sébas- tien Savoy, « Typologie de la documentation cadastrale
-      en Savoie (XVIe-X
-    page: 22
 - url: https://bureburebure.info/sur-la-poursuite-du-nucleaire-macron-dans-la-capitale-verte/
   type: external_link
   domain: bureburebure.info
@@ -12336,94 +12450,42 @@ candidates:
     hashtag: paysannerie
     instance: mamot.fr
   suggested_action: follow_one_time
-- url: https://doi.org/10.1016/s0140-6736(01)42597-9
+- url: https://doi.org/10.32468/inf-pol-mont-eng.excel1.tr4-2026
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
+  last_seen: '2026-12-25'
   seen_count: 11
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1016/s0140-6736(01)42597-9
+  notes: confidence=low; doi=10.32468/inf-pol-mont-eng.excel1.tr4-2026
+  found_from:
+  - doc_id: a07c11b5
+    context: October (2026) 2026. 2
+    page: 18
+- url: https://doi.org/10.3917/kime.rever.2021.01
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 11
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.3917/kime.rever.2021.01
   found_from:
   - doc_id: 5d79cac8
-    context: Paris (2017) 1358 p
+    context: Paris (2004) 416 p. (anthologie)
     page: 506
-  promoted_pdf_url: https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252Fs0140-6736%252801%252941828-9.zip/10.1016%252Fs0140-6736%252801%252942597-9.pdf
-  promoted_at: '2026-12-11T19:06:58'
-  promoted_metadata:
-    doi: 10.1016/s0140-6736(01)42597-9
-    title: PARIS.
-    journal: The Lancet
-    published_date: '1902-11-01'
-    genre: journal-article
-    html_url: https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252Fs0140-6736%252801%252941828-9.zip/10.1016%252Fs0140-6736%252801%252942597-9.pdf
-    source: unpaywall
-  ingest_score: 0
-  ingest_raison: erreur scoring
-  ingest_doc_type: autre
-  ingest_prompt_version: 6f7a41422f
-  ingest_at: '2026-12-21'
-  ingest_status: rejected
-- url: https://doi.org/10.1093/oseo/instance.00209852
+- url: https://doi.org/10.4000/books.pul.40685
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
+  last_seen: '2026-12-25'
   seen_count: 11
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1093/oseo/instance.00209852
-  found_from:
-  - doc_id: e624b425
-    context: July (2016) para. 9. 60
-    page: 96
-- url: https://doi.org/10.18356/9789211064780c007
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-21'
-  seen_count: 11
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.18356/9789211064780c007
-  found_from:
-  - doc_id: e624b425
-    context: July (2004) para 109; Armed Activities on the Territory of the Congo (Democratic Republic of the Congo v
-    page: 96
-- url: https://doi.org/10.4000/books.igpde.4610
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-21'
-  seen_count: 11
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/books.igpde.4610
-  found_from:
-  - doc_id: 0f2af602
-    context: 'Verlag (2001) 369 p., p. 217-246 ; Antoine Follain et Gilbert Larguier, « L’État moderne et l’impôt des campagnes
-      : rapport introducti'
-    page: 22
-- url: https://doi.org/10.4000/books.pusl.23481
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-06'
-  last_seen: '2026-12-23'
-  seen_count: 11
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/books.pusl.23481
-  found_from:
-  - doc_id: f069fd66
-    context: BERGMANS B (1993) “ Les droits intellectuels face à la nature ”
-    page: 53
-- url: https://doi.org/10.4000/hms.663
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 11
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/hms.663
+  notes: confidence=low; doi=10.4000/books.pul.40685
   found_from:
   - doc_id: 4f785d36
-    context: Bednarsky S (2013) Faire sa médecine au xviiie siècle
+    context: Louvier P (2012) Terroirs et marchés des vins dans un siècle de crises. 1907-2007 en Languedoc et Rousillon,
+      Gavignaud-Fontaine G., 2012
     page: 194
 - url: https://doi.org/10.4000/netcom.2657
   type: openalex
@@ -12571,6 +12633,34 @@ candidates:
   ingest_at: '2026-12-05'
   ingest_status_v1: download_failed:failed_network
   ingest_status: download_failed:failed_network:definitif
+- url: https://doi.org/10.51201/jusst/21/07291
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 11
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.51201/jusst/21/07291
+  found_from:
+  - doc_id: a3529546
+    context: October (2026) hearings at Kumara Krupa Guest House in Bengaluru with Karnataka farmers, the S
+    page: 9
+  promoted_pdf_url: https://jusst.org/wp-content/uploads/2021/07/Residential-Load-Management-System-using-IoT.pdf
+  promoted_at: '2026-12-15T22:52:08'
+  promoted_metadata:
+    doi: 10.51201/jusst/21/07291
+    title: Residential Load Management System using IoT
+    journal: Journal of University of Shanghai for Science and Technology
+    published_date: '2021-07-26'
+    genre: journal-article
+    html_url: https://jusst.org/wp-content/uploads/2021/07/Residential-Load-Management-System-using-IoT.pdf
+    source: unpaywall
+  ingest_score: 0
+  ingest_raison: erreur scoring
+  ingest_doc_type: autre
+  ingest_prompt_version: 6f7a41422f
+  ingest_at: '2026-12-21'
+  ingest_status: rejected
 - url: https://endatiersmonde.org/2025/12/17/climat-genre-et-sante-lafrique-de-louest-trace-une-nouvelle-voie-a-praia/
   type: rss
   found_from:
@@ -13226,18 +13316,6 @@ candidates:
   - doc_id: Infokiosques.net — Anticapitalisme
     context: prole.info
     page: null
-- url: https://pubs.aip.org/aip/acp/article-lookup/doi/10.1063/1.4942988
-  type: bibliography
-  domain: pubs.aip.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-21'
-  seen_count: 11
-  suggested_action: follow_one_time
-  notes: confidence=medium; doi=10.1063/1.4942988
-  found_from:
-  - doc_id: a3529546
-    context: February (2019) —to reflect modern processing, interest, and maintenance costs. 
-    page: 9
 - url: https://quatre.zone/2021/05/15/leffondrement-parlons-en/
   type: external_link
   domain: quatre.zone
@@ -13514,6 +13592,21 @@ candidates:
     page: null
   - doc_id: Traficantes de Sueños — Autogestion / Economía social
     context: Diseño
+    page: null
+- url: https://toulouseanticra.org/brochures/
+  type: external_link
+  domain: toulouseanticra.org
+  first_seen: '2026-09-23'
+  last_seen: '2026-12-25'
+  seen_count: 11
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: · sur le site web
+    page: null
+  - doc_id: Infokiosques.net — Anticolonialismes
+    context: · sur le site web
     page: null
 - url: https://traficantes.org/suscripciones
   type: external_link
@@ -14422,19 +14515,6 @@ candidates:
     year: 2000
     doi: ''
   suggested_action: follow_one_time
-- url: http://link.springer.com/content/pdf/10.1007/BF00043521.pdf
-  type: bibliography
-  domain: link.springer.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 10
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1007/bf00043521
-  found_from:
-  - doc_id: eb38f50a
-    context: February (2024) the Ministry of Agriculture, Animal Industry and Fisheries directed the Small Pelagic Fish Species
-      (SPS) Fisheries to ce
-    page: 3
 - url: http://www.eco­action.org/rr/index.html
   type: footnote
   domain: www.eco­action.org
@@ -14477,6 +14557,18 @@ candidates:
   - doc_id: 9063702b
     context: http://www.projektwerkstatt.de
     page: 2
+- url: https://brill.com/view/book/9789004650084/back-3.xml
+  type: bibliography
+  domain: brill.com
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
+  seen_count: 10
+  suggested_action: follow_one_time
+  notes: confidence=medium; doi=10.1163/9789004650084_025
+  found_from:
+  - doc_id: 0f2af602
+    context: Oiseau (2017) 271 p., pp. 16-33
+    page: 22
 - url: https://bsky.app/search?q=%23AgricultureDurable
   type: mastodon
   found_from:
@@ -14794,71 +14886,18 @@ candidates:
     year: 2022
     doi: 10.2139/ssrn.4077127
   suggested_action: follow_one_time
-- url: https://doi.org/10.32468/inf-pol-mont-eng.excel1.tr4-2026
+- url: https://doi.org/10.2139/ssrn.7370459
   type: bibliography
   domain: doi.org
   first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
+  last_seen: '2026-12-25'
   seen_count: 10
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.32468/inf-pol-mont-eng.excel1.tr4-2026
+  notes: confidence=low; doi=10.2139/ssrn.7370459
   found_from:
   - doc_id: a07c11b5
-    context: October (2026) 2026. 2
+    context: May (2026) 2026. 5
     page: 18
-- url: https://doi.org/10.3917/kime.rever.2021.01
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-21'
-  seen_count: 10
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.3917/kime.rever.2021.01
-  found_from:
-  - doc_id: 5d79cac8
-    context: Paris (2004) 416 p. (anthologie)
-    page: 506
-- url: https://doi.org/10.4000/books.pul.40685
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-21'
-  seen_count: 10
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.4000/books.pul.40685
-  found_from:
-  - doc_id: 4f785d36
-    context: Louvier P (2012) Terroirs et marchés des vins dans un siècle de crises. 1907-2007 en Languedoc et Rousillon,
-      Gavignaud-Fontaine G., 2012
-    page: 194
-- url: https://doi.org/10.51201/jusst/21/07291
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-23'
-  seen_count: 10
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.51201/jusst/21/07291
-  found_from:
-  - doc_id: a3529546
-    context: October (2026) hearings at Kumara Krupa Guest House in Bengaluru with Karnataka farmers, the S
-    page: 9
-  promoted_pdf_url: https://jusst.org/wp-content/uploads/2021/07/Residential-Load-Management-System-using-IoT.pdf
-  promoted_at: '2026-12-15T22:52:08'
-  promoted_metadata:
-    doi: 10.51201/jusst/21/07291
-    title: Residential Load Management System using IoT
-    journal: Journal of University of Shanghai for Science and Technology
-    published_date: '2021-07-26'
-    genre: journal-article
-    html_url: https://jusst.org/wp-content/uploads/2021/07/Residential-Load-Management-System-using-IoT.pdf
-    source: unpaywall
-  ingest_score: 0
-  ingest_raison: erreur scoring
-  ingest_doc_type: autre
-  ingest_prompt_version: 6f7a41422f
-  ingest_at: '2026-12-21'
-  ingest_status: rejected
 - url: https://emena.landcoalition.org/en/newsroom/beyond-the-hive/
   type: external_link
   domain: emena.landcoalition.org
@@ -15050,21 +15089,6 @@ candidates:
   - doc_id: CLACSO — Libros en coedición
     context: https://t.co/syZfh9sp8J
     page: null
-- url: https://toulouseanticra.org/brochures/
-  type: external_link
-  domain: toulouseanticra.org
-  first_seen: '2026-09-23'
-  last_seen: '2026-12-21'
-  seen_count: 10
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: · sur le site web
-    page: null
-  - doc_id: Infokiosques.net — Anticolonialismes
-    context: · sur le site web
-    page: null
 - url: https://twitter.com/_CLACSO/status/1426227450632155137?ref_src=twsrc%5Etfw
   type: external_link
   domain: twitter.com
@@ -15254,18 +15278,6 @@ candidates:
   - doc_id: f07a2b31_simone_weil_-_ecrits_2_--_politiques
     context: 'Site web: http://www.geocities.com/areqchicoutimi_valin'
     page: 1
-- url: https://brill.com/view/book/9789004650084/back-3.xml
-  type: bibliography
-  domain: brill.com
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-21'
-  seen_count: 9
-  suggested_action: follow_one_time
-  notes: confidence=medium; doi=10.1163/9789004650084_025
-  found_from:
-  - doc_id: 0f2af602
-    context: Oiseau (2017) 271 p., pp. 16-33
-    page: 22
 - url: https://clip.ouvaton.org/quest-ce-que-le-clip/
   type: footnote
   domain: clip.ouvaton.org
@@ -15402,18 +15414,6 @@ candidates:
     html_url: https://doi.org/10.12795/rea.2024.i47.02
     source: unpaywall
   ingest_status: already_in_catalog
-- url: https://doi.org/10.2139/ssrn.7370459
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-21'
-  seen_count: 9
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.2139/ssrn.7370459
-  found_from:
-  - doc_id: a07c11b5
-    context: May (2026) 2026. 5
-    page: 18
 - url: https://doi.org/10.4000/netcom.2598
   type: openalex
   found_from:
@@ -15472,6 +15472,18 @@ candidates:
     year: 2017
     doi: 10.4000/netcom.2598
   suggested_action: follow_one_time
+- url: https://doi.org/10.5771/9783845259611-127
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-06'
+  last_seen: '2026-12-25'
+  seen_count: 9
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.5771/9783845259611-127
+  found_from:
+  - doc_id: 8689e793
+    context: Law (1779) of 2016
+    page: 297
 - url: https://droit.cairn.info/article/DRS1_114_0393/pdf?lang=fr
   type: openalex
   found_from:
@@ -19047,18 +19059,34 @@ candidates:
     html_url: https://metropolitiques.eu/IMG/pdf/met-lerique.pdf
     source: unpaywall
   ingest_status: already_in_catalog
-- url: https://doi.org/10.5771/9783845259611-127
+- url: https://doi.org/10.7202/500782ar
   type: bibliography
   domain: doi.org
-  first_seen: '2026-12-06'
-  last_seen: '2026-12-21'
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-25'
   seen_count: 8
   suggested_action: follow_one_time
-  notes: confidence=low; doi=10.5771/9783845259611-127
+  notes: confidence=low; doi=10.7202/500782ar
   found_from:
-  - doc_id: 8689e793
-    context: Law (1779) of 2016
-    page: 297
+  - doc_id: 5d79cac8
+    context: Paris (1991) (rééd. 2003)
+    page: 506
+  promoted_pdf_url: https://www.erudit.org/fr/revues/etudlitt/1987-v19-n3-etudlitt2232/500782ar.pdf
+  promoted_at: '2026-12-17T09:25:54'
+  promoted_metadata:
+    doi: 10.7202/500782ar
+    title: Grall Flibuste, Paris, Les Éditions de Minuit, 1966 (rééd.).
+    journal: Études littéraires
+    published_date: '1987-01-01'
+    genre: journal-article
+    html_url: https://www.erudit.org/fr/revues/etudlitt/1987-v19-n3-etudlitt2232/500782ar.pdf
+    source: unpaywall
+  ingest_score: 0
+  ingest_raison: erreur scoring
+  ingest_doc_type: autre
+  ingest_prompt_version: 6f7a41422f
+  ingest_at: '2026-12-21'
+  ingest_status: rejected
 - url: https://doi.org/10.7440/res70.2019.02
   type: footnote
   domain: doi.org
@@ -20328,6 +20356,18 @@ candidates:
   - doc_id: b225af88_2020_12_undrop_guide_en_web_spread
     context: Resolution 73/165 of the UN General Assembly, adopted on 17 December 2018, §2. https://undocs.org/A/RES/73/165
     page: 10
+- url: https://vaisseauzinzin.wordpress.com
+  type: external_link
+  domain: vaisseauzinzin.wordpress.com
+  first_seen: '2026-11-25'
+  last_seen: '2026-12-25'
+  seen_count: 8
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: · sur le site web
+    page: null
 - url: https://viacampesina.org
   type: footnote
   domain: viacampesina.org
@@ -21958,6 +21998,18 @@ candidates:
     hashtag: paysannerie
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://api.elsevier.com/content/article/PII:S0378779617303516?httpAccept=text/xml
+  type: bibliography
+  domain: api.elsevier.com
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-25'
+  seen_count: 7
+  suggested_action: follow_one_time
+  notes: confidence=medium; doi=10.1016/j.epsr.2017.08.026
+  found_from:
+  - doc_id: 250ad5aa
+    context: Press (2010)
+    page: 4
 - url: https://asia.landcoalition.org/en/newsroom/women-farmers-regional-gathering-nlc-cambodia/
   type: external_link
   domain: asia.landcoalition.org
@@ -23311,34 +23363,6 @@ candidates:
     year: 2026
     doi: 10.71237/f9j9n45due
   suggested_action: follow_one_time
-- url: https://doi.org/10.7202/500782ar
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-05'
-  last_seen: '2026-12-21'
-  seen_count: 7
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.7202/500782ar
-  found_from:
-  - doc_id: 5d79cac8
-    context: Paris (1991) (rééd. 2003)
-    page: 506
-  promoted_pdf_url: https://www.erudit.org/fr/revues/etudlitt/1987-v19-n3-etudlitt2232/500782ar.pdf
-  promoted_at: '2026-12-17T09:25:54'
-  promoted_metadata:
-    doi: 10.7202/500782ar
-    title: Grall Flibuste, Paris, Les Éditions de Minuit, 1966 (rééd.).
-    journal: Études littéraires
-    published_date: '1987-01-01'
-    genre: journal-article
-    html_url: https://www.erudit.org/fr/revues/etudlitt/1987-v19-n3-etudlitt2232/500782ar.pdf
-    source: unpaywall
-  ingest_score: 0
-  ingest_raison: erreur scoring
-  ingest_doc_type: autre
-  ingest_prompt_version: 6f7a41422f
-  ingest_at: '2026-12-21'
-  ingest_status: rejected
 - url: https://endatiersmonde.org/2025/11/19/partenariat-strategique-enda-tiers-monde-et-drc-unis-pour-renforcer-la-protection-et-la-resilience-des-communautes-face-aux-dynamiques-migratoires-au-senegal/
   type: rss
   found_from:
@@ -26290,18 +26314,6 @@ candidates:
   found_from:
   - doc_id: European Shepherds Network — publications
     context: launch event
-    page: null
-- url: https://vaisseauzinzin.wordpress.com
-  type: external_link
-  domain: vaisseauzinzin.wordpress.com
-  first_seen: '2026-11-25'
-  last_seen: '2026-12-21'
-  seen_count: 7
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: · sur le site web
     page: null
 - url: https://video.antopie.org/w/qPMxudwXWyTfXRgvCVtSwB
   type: mastodon
@@ -29897,6 +29909,18 @@ candidates:
   ingest_prompt_version: 35499e2322
   ingest_at: '2026-12-07'
   ingest_status: rejected
+- url: https://doi.org/10.1093/benz/9780199773787.article.b00099689
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-25'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00099689
+  found_from:
+  - doc_id: 8689e793
+    context: August (2016)
+    page: 297
 - url: https://doi.org/10.11588/fr.2009.0.44894
   type: openalex
   found_from:
@@ -31017,6 +31041,16 @@ candidates:
     year: 2021
     doi: 10.1111/japp.12550
   suggested_action: follow_one_time
+  promoted_pdf_url: https://eprints.whiterose.ac.uk/177846/1/Land%20as%20a%20global%20commons_Main%20document_FINAL.pdf
+  promoted_at: '2026-12-25T10:01:06'
+  promoted_metadata:
+    doi: 10.1111/japp.12550
+    title: Land as a Global Commons?
+    journal: Journal of Applied Philosophy
+    published_date: '2021-11-04'
+    genre: journal-article
+    html_url: https://eprints.whiterose.ac.uk/177846/1/Land%20as%20a%20global%20commons_Main%20document_FINAL.pdf
+    source: unpaywall
 - url: https://eproc1.tjto.jus.br/eprocV2_prod_1grau/controlador.php?acao=minuta_imprimir&acao_origem=acessar_documento&hash=f8b5e5eec375bc…
   type: footnote
   domain: eproc1.tjto.jus.br
@@ -31915,6 +31949,18 @@ candidates:
     year: 2019
     doi: ''
   suggested_action: follow_one_time
+- url: https://link.springer.com/content/pdf/10.1007/978-1-349-81631-6.pdf
+  type: bibliography
+  domain: link.springer.com
+  first_seen: '2026-12-13'
+  last_seen: '2026-12-25'
+  seen_count: 6
+  suggested_action: add_source
+  notes: confidence=high; doi=10.1007/978-1-349-81631-6
+  found_from:
+  - doc_id: a3529546
+    context: October (2026) under the chairmanship of Prof
+    page: 9
 - url: https://linuxfr.org/news/haro-sur-les-sections-de-commune-francaises
   type: mastodon
   found_from:
@@ -33009,6 +33055,18 @@ candidates:
     hashtag: communs
     instance: mamot.fr
   suggested_action: follow_one_time
+- url: https://projet-evasions.org/illegale-elegance/
+  type: external_link
+  domain: projet-evasions.org
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-25'
+  seen_count: 6
+  suggested_action: follow_one_time
+  notes: ''
+  found_from:
+  - doc_id: Infokiosques.net — nouveautés
+    context: · sur le site web
+    page: null
 - url: https://pure.coventry.ac.uk/ws/files/29922932/Binder1.pdf
   type: openalex
   found_from:
@@ -37586,18 +37644,6 @@ candidates:
     year: 2021
     doi: 10.58079/uo64
   suggested_action: follow_one_time
-- url: https://api.elsevier.com/content/article/PII:S0378779617303516?httpAccept=text/xml
-  type: bibliography
-  domain: api.elsevier.com
-  first_seen: '2026-12-19'
-  last_seen: '2026-12-23'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: confidence=medium; doi=10.1016/j.epsr.2017.08.026
-  found_from:
-  - doc_id: 250ad5aa
-    context: Press (2010)
-    page: 4
 - url: https://asia.landcoalition.org/en/newsroom/cambodia-hosts-asia-wide-talks-on-securing-land-rights-for-women-farmers/
   type: external_link
   domain: asia.landcoalition.org
@@ -38344,18 +38390,6 @@ candidates:
   ingest_prompt_version: 550789ac46
   ingest_at: '2026-12-05'
   ingest_status: ingested:21b48d3a
-- url: https://doi.org/10.1093/benz/9780199773787.article.b00099689
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-23'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.1093/benz/9780199773787.article.b00099689
-  found_from:
-  - doc_id: 8689e793
-    context: August (2016)
-    page: 297
 - url: https://doi.org/10.1111/joac.12216
   type: footnote
   domain: doi.org
@@ -39365,18 +39399,6 @@ candidates:
   - doc_id: 1acb30fa
     context: https://latelierpaysan.org/
     page: 11
-- url: https://link.springer.com/content/pdf/10.1007/978-1-349-81631-6.pdf
-  type: bibliography
-  domain: link.springer.com
-  first_seen: '2026-12-13'
-  last_seen: '2026-12-21'
-  seen_count: 5
-  suggested_action: add_source
-  notes: confidence=high; doi=10.1007/978-1-349-81631-6
-  found_from:
-  - doc_id: a3529546
-    context: October (2026) under the chairmanship of Prof
-    page: 9
 - url: https://lundi.am/Art-Basel-la-foire-du-Pillage
   type: rss
   found_from:
@@ -39808,18 +39830,6 @@ candidates:
     year: 2015
     doi: ''
   suggested_action: follow_one_time
-- url: https://projet-evasions.org/illegale-elegance/
-  type: external_link
-  domain: projet-evasions.org
-  first_seen: '2026-12-04'
-  last_seen: '2026-12-21'
-  seen_count: 5
-  suggested_action: follow_one_time
-  notes: ''
-  found_from:
-  - doc_id: Infokiosques.net — nouveautés
-    context: · sur le site web
-    page: null
 - url: https://renverse.co/infos-locales/article/les-keufs-dans-la-zad-9311?utm_source=dlvr.it&amp;utm_medium=bluesky
   type: mastodon
   found_from:
@@ -54854,6 +54864,18 @@ candidates:
     year: null
     doi: 10.34019/ufjf/te/2024/00091
   suggested_action: follow_one_time
+- url: https://doi.org/10.3406/pubp.2007.4795
+  type: bibliography
+  domain: doi.org
+  first_seen: '2026-12-06'
+  last_seen: '2026-12-25'
+  seen_count: 4
+  suggested_action: follow_one_time
+  notes: confidence=low; doi=10.3406/pubp.2007.4795
+  found_from:
+  - doc_id: 4f785d36
+    context: Tabuce B (2011)
+    page: 194
 - url: https://doi.org/10.34669/wi.wpp/1
   type: footnote
   domain: doi.org
@@ -73571,18 +73593,6 @@ candidates:
     year: 2026
     doi: 10.3390/w18172092
   suggested_action: follow_one_time
-- url: https://doi.org/10.3406/pubp.2007.4795
-  type: bibliography
-  domain: doi.org
-  first_seen: '2026-12-06'
-  last_seen: '2026-12-17'
-  seen_count: 3
-  suggested_action: follow_one_time
-  notes: confidence=low; doi=10.3406/pubp.2007.4795
-  found_from:
-  - doc_id: 4f785d36
-    context: Tabuce B (2011)
-    page: 194
 - url: https://doi.org/10.36730/2026.5.rgwps.47
   type: semantic_scholar
   found_from:
@@ -105048,6 +105058,20 @@ candidates:
   metadata:
     title: 7e art et propagande [1/4]
   suggested_action: follow_one_time
+- url: https://lundi.am/7eme-art-et-propagande-2-4
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: 7e art et propagande [2/4] — ou comment faire du cinéma une immense usine à merde [ Visionnage conseillé avant
+      lecture ] - 21 décembre / Avec une grosse photo en haut , Les kinologues , 4
+    timestamp: '2026-12-23T09:36:06'
+  seen_count: 2
+  domain: lundi.am
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-25'
+  metadata:
+    title: 7e art et propagande [2/4]
+  suggested_action: follow_one_time
 - url: https://lundi.am/A-propos-du-17-octobre
   type: rss
   found_from:
@@ -105313,6 +105337,19 @@ candidates:
   last_seen: '2026-08-06'
   metadata:
     title: 'Ceuta : la hogra et le monde qui brûle'
+  suggested_action: follow_one_time
+- url: https://lundi.am/Choses-vues-le-19-decembre
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Choses vues le 19 décembre — Patchwork et illuminations - 21 décembre / Avec une grosse photo en haut
+    timestamp: '2026-12-23T09:36:06'
+  seen_count: 2
+  domain: lundi.am
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-25'
+  metadata:
+    title: Choses vues le 19 décembre
   suggested_action: follow_one_time
 - url: https://lundi.am/Cineastes-de-notre-temps-7866
   type: rss
@@ -105732,6 +105769,20 @@ candidates:
   metadata:
     title: Il neige du phosphore blanc
   suggested_action: follow_one_time
+- url: https://lundi.am/Jacques-Ranciere-Aisthesis-et-le-conflit-des-deux-egalites
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Jacques Rancière, Aisthesis et le conflit des deux égalités — Patrick Cingolani - 21 décembre / Positions , Avec
+      une grosse photo en haut , 4 , Note de lecture
+    timestamp: '2026-12-23T09:36:06'
+  seen_count: 2
+  domain: lundi.am
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-25'
+  metadata:
+    title: Jacques Rancière, Aisthesis et le conflit des deux égalités
+  suggested_action: follow_one_time
 - url: https://lundi.am/Jeunes-droles-et-assassins
   type: rss
   found_from:
@@ -105773,6 +105824,34 @@ candidates:
   last_seen: '2026-05-17'
   metadata:
     title: L'avenir ne dure pas longtemps
+  suggested_action: follow_one_time
+- url: https://lundi.am/L-enlevement-de-Denzel-protection-d-un-enfant-ou-violence-antitsigane
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: 'L''enlèvement de Denzel : protection d''un enfant ou violence antitsigane ? — Lise Foisneau & Ritchy Thibault
+      - 21 décembre / Mouvement , Avec une grosse photo en haut , 4'
+    timestamp: '2026-12-23T09:36:06'
+  seen_count: 2
+  domain: lundi.am
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-25'
+  metadata:
+    title: 'L''enlèvement de Denzel : protection d''un enfant ou violence antitsigane ?'
+  suggested_action: follow_one_time
+- url: https://lundi.am/L-exigence-du-reve
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: L'exigence du rêve — « Je n'ai pas de dehors. Je suis dans le mécanisme. » - 21 décembre / Avec une grosse photo
+      en haut , Positions , 4
+    timestamp: '2026-12-23T09:36:06'
+  seen_count: 2
+  domain: lundi.am
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-25'
+  metadata:
+    title: L'exigence du rêve
   suggested_action: follow_one_time
 - url: https://lundi.am/L-ordre-contre-la-jeunesse
   type: rss
@@ -105857,6 +105936,19 @@ candidates:
   last_seen: '2026-07-02'
   metadata:
     title: La lutte pour la baignade
+  suggested_action: follow_one_time
+- url: https://lundi.am/La-main-invisible-est-un-miasme
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: La main invisible est un miasme — Trésor Kazama - 21 décembre / Positions , Avec une grosse photo en haut , 2
+    timestamp: '2026-12-23T09:36:06'
+  seen_count: 2
+  domain: lundi.am
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-25'
+  metadata:
+    title: La main invisible est un miasme
   suggested_action: follow_one_time
 - url: https://lundi.am/La-menace-de-l-auto-justice
   type: rss
@@ -106012,6 +106104,34 @@ candidates:
   metadata:
     title: Le foot est-il un terrain politique ?
   suggested_action: follow_one_time
+- url: https://lundi.am/Le-peintre-et-les-banquiers
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Le peintre et les banquiers — Dans l'atelier d'Olivier Passieux avec Arno Bertina - 21 décembre / Avec une grosse
+      photo en haut , Rencontres , 4
+    timestamp: '2026-12-23T09:36:06'
+  seen_count: 2
+  domain: lundi.am
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-25'
+  metadata:
+    title: Le peintre et les banquiers
+  suggested_action: follow_one_time
+- url: https://lundi.am/Le-plus-beau-metier-du-monde
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Le plus beau métier du monde — (Saints Libraires de la Mords-moi-le-nœud) - 21 décembre / Avec une grosse photo
+      en haut , 4 , Positions
+    timestamp: '2026-12-23T09:36:06'
+  seen_count: 2
+  domain: lundi.am
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-25'
+  metadata:
+    title: Le plus beau métier du monde
+  suggested_action: follow_one_time
 - url: https://lundi.am/Le-syndrome-Florent-Richard
   type: rss
   found_from:
@@ -106166,6 +106286,19 @@ candidates:
   last_seen: '2026-09-21'
   metadata:
     title: Natalisme, eugénisme et technofascisme
+  suggested_action: follow_one_time
+- url: https://lundi.am/Nissa-la-nasse
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Nissa la nasse — Leïla Chaix - 21 décembre / Avec une grosse photo en haut , Littérature
+    timestamp: '2026-12-23T09:36:06'
+  seen_count: 2
+  domain: lundi.am
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-25'
+  metadata:
+    title: Nissa la nasse
   suggested_action: follow_one_time
 - url: https://lundi.am/Nos-corps-lies
   type: rss
@@ -106429,6 +106562,20 @@ candidates:
   last_seen: '2026-05-17'
   metadata:
     title: Sur quelques problèmes que présente le pacifisme
+  suggested_action: follow_one_time
+- url: https://lundi.am/Technique-et-Fetichisme
+  type: rss
+  found_from:
+  - source: 'RSS feed: Lundi.am — RSS principal'
+    context: Technique et Fétichisme de Alfy George — [Bonnes feuilles] - 21 décembre / Avec une grosse photo en haut , Positions
+      , 4
+    timestamp: '2026-12-23T09:36:06'
+  seen_count: 2
+  domain: lundi.am
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-25'
+  metadata:
+    title: Technique et Fétichisme de Alfy George
   suggested_action: follow_one_time
 - url: https://lundi.am/Thermos-SPEU-Vierge-Marie
   type: rss
@@ -144289,20 +144436,6 @@ candidates:
   metadata:
     title: Un tour de France du 17 octobre
   suggested_action: follow_one_time
-- url: https://lundi.am/7eme-art-et-propagande-2-4
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: 7e art et propagande [2/4] — ou comment faire du cinéma une immense usine à merde [ Visionnage conseillé avant
-      lecture ] - 21 décembre / Avec une grosse photo en haut , Les kinologues , 4
-    timestamp: '2026-12-23T09:36:06'
-  seen_count: 1
-  domain: lundi.am
-  first_seen: '2026-12-23'
-  last_seen: '2026-12-23'
-  metadata:
-    title: 7e art et propagande [2/4]
-  suggested_action: follow_one_time
 - url: https://lundi.am/A-nos-enfants-et-lyceens
   type: rss
   found_from:
@@ -144441,19 +144574,6 @@ candidates:
   last_seen: '2026-11-25'
   metadata:
     title: Chant 17
-  suggested_action: follow_one_time
-- url: https://lundi.am/Choses-vues-le-19-decembre
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Choses vues le 19 décembre — Patchwork et illuminations - 21 décembre / Avec une grosse photo en haut
-    timestamp: '2026-12-23T09:36:06'
-  seen_count: 1
-  domain: lundi.am
-  first_seen: '2026-12-23'
-  last_seen: '2026-12-23'
-  metadata:
-    title: Choses vues le 19 décembre
   suggested_action: follow_one_time
 - url: https://lundi.am/Dans-les-sombres-temps-de-la-normalisation
   type: rss
@@ -144622,48 +144742,6 @@ candidates:
   metadata:
     title: Intelligence multiple contre polycrise entrepreneuriale
   suggested_action: follow_one_time
-- url: https://lundi.am/Jacques-Ranciere-Aisthesis-et-le-conflit-des-deux-egalites
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Jacques Rancière, Aisthesis et le conflit des deux égalités — Patrick Cingolani - 21 décembre / Positions , Avec
-      une grosse photo en haut , 4 , Note de lecture
-    timestamp: '2026-12-23T09:36:06'
-  seen_count: 1
-  domain: lundi.am
-  first_seen: '2026-12-23'
-  last_seen: '2026-12-23'
-  metadata:
-    title: Jacques Rancière, Aisthesis et le conflit des deux égalités
-  suggested_action: follow_one_time
-- url: https://lundi.am/L-enlevement-de-Denzel-protection-d-un-enfant-ou-violence-antitsigane
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: 'L''enlèvement de Denzel : protection d''un enfant ou violence antitsigane ? — Lise Foisneau & Ritchy Thibault
-      - 21 décembre / Mouvement , Avec une grosse photo en haut , 4'
-    timestamp: '2026-12-23T09:36:06'
-  seen_count: 1
-  domain: lundi.am
-  first_seen: '2026-12-23'
-  last_seen: '2026-12-23'
-  metadata:
-    title: 'L''enlèvement de Denzel : protection d''un enfant ou violence antitsigane ?'
-  suggested_action: follow_one_time
-- url: https://lundi.am/L-exigence-du-reve
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: L'exigence du rêve — « Je n'ai pas de dehors. Je suis dans le mécanisme. » - 21 décembre / Avec une grosse photo
-      en haut , Positions , 4
-    timestamp: '2026-12-23T09:36:06'
-  seen_count: 1
-  domain: lundi.am
-  first_seen: '2026-12-23'
-  last_seen: '2026-12-23'
-  metadata:
-    title: L'exigence du rêve
-  suggested_action: follow_one_time
 - url: https://lundi.am/La-bande-a-Balance-ton-Claude
   type: rss
   found_from:
@@ -144691,19 +144769,6 @@ candidates:
   last_seen: '2026-06-25'
   metadata:
     title: La colère nous appartient
-  suggested_action: follow_one_time
-- url: https://lundi.am/La-main-invisible-est-un-miasme
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: La main invisible est un miasme — Trésor Kazama - 21 décembre / Positions , Avec une grosse photo en haut , 2
-    timestamp: '2026-12-23T09:36:06'
-  seen_count: 1
-  domain: lundi.am
-  first_seen: '2026-12-23'
-  last_seen: '2026-12-23'
-  metadata:
-    title: La main invisible est un miasme
   suggested_action: follow_one_time
 - url: https://lundi.am/La-voix-et-le-combat-d-une-soeur
   type: rss
@@ -144774,34 +144839,6 @@ candidates:
   last_seen: '2026-07-27'
   metadata:
     title: Le paysage, les noms, les gens, la sagesse (et l'ethnographe)
-  suggested_action: follow_one_time
-- url: https://lundi.am/Le-peintre-et-les-banquiers
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Le peintre et les banquiers — Dans l'atelier d'Olivier Passieux avec Arno Bertina - 21 décembre / Avec une grosse
-      photo en haut , Rencontres , 4
-    timestamp: '2026-12-23T09:36:06'
-  seen_count: 1
-  domain: lundi.am
-  first_seen: '2026-12-23'
-  last_seen: '2026-12-23'
-  metadata:
-    title: Le peintre et les banquiers
-  suggested_action: follow_one_time
-- url: https://lundi.am/Le-plus-beau-metier-du-monde
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Le plus beau métier du monde — (Saints Libraires de la Mords-moi-le-nœud) - 21 décembre / Avec une grosse photo
-      en haut , 4 , Positions
-    timestamp: '2026-12-23T09:36:06'
-  seen_count: 1
-  domain: lundi.am
-  first_seen: '2026-12-23'
-  last_seen: '2026-12-23'
-  metadata:
-    title: Le plus beau métier du monde
   suggested_action: follow_one_time
 - url: https://lundi.am/Le-regard-de-l-Occident-ou-la-nuance-contre-l-interruption
   type: rss
@@ -144887,19 +144924,6 @@ candidates:
   last_seen: '2026-09-29'
   metadata:
     title: Mort de Paul Tancre dit Lapin
-  suggested_action: follow_one_time
-- url: https://lundi.am/Nissa-la-nasse
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Nissa la nasse — Leïla Chaix - 21 décembre / Avec une grosse photo en haut , Littérature
-    timestamp: '2026-12-23T09:36:06'
-  seen_count: 1
-  domain: lundi.am
-  first_seen: '2026-12-23'
-  last_seen: '2026-12-23'
-  metadata:
-    title: Nissa la nasse
   suggested_action: follow_one_time
 - url: https://lundi.am/OK-SAORGE
   type: rss
@@ -145037,20 +145061,6 @@ candidates:
   last_seen: '2026-10-27'
   metadata:
     title: Tableau d'une manifestation
-  suggested_action: follow_one_time
-- url: https://lundi.am/Technique-et-Fetichisme
-  type: rss
-  found_from:
-  - source: 'RSS feed: Lundi.am — RSS principal'
-    context: Technique et Fétichisme de Alfy George — [Bonnes feuilles] - 21 décembre / Avec une grosse photo en haut , Positions
-      , 4
-    timestamp: '2026-12-23T09:36:06'
-  seen_count: 1
-  domain: lundi.am
-  first_seen: '2026-12-23'
-  last_seen: '2026-12-23'
-  metadata:
-    title: Technique et Fétichisme de Alfy George
   suggested_action: follow_one_time
 - url: https://lundi.am/Transcarpatie-un-carnet-de-voyage
   type: rss

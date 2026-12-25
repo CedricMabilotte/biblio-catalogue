@@ -1133,7 +1133,7 @@
       ],
       "versions": [],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "archive_url": "http://web.archive.org/web/20240622165941/https://infokiosques.net/IMG/pdf/c7h16.pdf",
       "score_initial": 0,
       "score_final": 1,
@@ -11345,8 +11345,8 @@
       "doi": "",
       "isbn": "9789877229547",
       "hal_id": "",
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "archive_url": "http://web.archive.org/web/20220425212051/https://www.clacso.org/wp-content/uploads/2021/08/Marx-al-Sur.pdf",
       "title": "Karl Marx al Sur",
       "enrichment": {
@@ -12433,7 +12433,7 @@
       "isbn": "",
       "hal_id": "",
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "archive_url": "https://web.archive.org/web/20260523140403/https://infokiosques.net/IMG/pdf/ascab-pageparpage.pdf",
       "title": "ASCAB, pérégrinations de trois saisonnières dans le pétrin"
     },
@@ -14193,8 +14193,8 @@
       "doi": "",
       "isbn": "",
       "hal_id": "",
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "dead",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Racisme à la française — version cahier"
     },
     "cf647afe": {
@@ -17954,8 +17954,8 @@
       "doi": "",
       "isbn": "",
       "hal_id": "",
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Asamblea General Extraordinaria. Ciudad de México – 5 de junio de 2022",
       "enrichment": {
         "summary": "Ce document est le procès-verbal administratif d'une Assemblée générale extraordinaire du CLACSO (Conseil latinoaméricain des sciences sociales) tenue à Mexico le 5 juin 2022. Il contient la convocation, l'ordre du jour détaillé (enregistrement des participants, élection des autorités de l'assemblée, réforme statutaire), et surtout une liste exhaustive des 191 délégués représentant 19 pays latino-américains, avec leurs affiliations institutionnelles (universités, centres de recherche, fondations). Le texte fourni s'arrête aux étapes procédurales initiales : validation des pouvoirs des délégués, approbation du rapport de la commission compétente, et élection des autorités de l'assemblée elle-même. Aucun contenu substantif n'est présenté — ni débats, ni résolutions, ni propositions de politique — le document étant purement formel et administratif. Le point 4 de l'ordre du jour annonçait une « Reforma y reordenamiento de los Estatutos » (réforme et réorganisation des statuts), mais le texte du document s'interrompt avant de révéler le contenu de cette réforme.",
@@ -18673,8 +18673,8 @@
         }
       ],
       "download_status": "ok",
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "archive_url": "http://web.archive.org/web/20240513030507/https://infokiosques.net/IMG/pdf/Agricultures_libertaires_DIY-cahier.pdf",
       "title": "Agricultures libertaires et révolutions"
     },
@@ -22676,7 +22676,7 @@
         "prompt_version": "748e8d4970"
       },
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-09T16:02:07Z",
       "archive_url": "https://web.archive.org/web/20260625103621/https://infokiosques.net/IMG/pdf/zadissidences2-48p-A5-fil.pdf",
       "title": "ZADissidences 2",
@@ -22828,7 +22828,7 @@
         "whitelist": true
       },
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-09T16:02:07Z",
       "archive_url": "http://web.archive.org/web/20221005215156/https://infokiosques.net/IMG/pdf/la_fin_de_la_zad-pageparpage.pdf",
       "title": "La fin de la ZAD"
@@ -26198,8 +26198,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-27T11:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "archive_url": "https://web.archive.org/web/20260727114450/https://infokiosques.net/IMG/pdf/elias_fonzy_moki_grandir_contre_l_aerport-28p-A5-livret.pdf",
       "title": "Elias, Fonzy, Moki : grandir contre l'aéroport",
       "cover": "covers/336d8c22.jpg",
@@ -26700,7 +26700,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Shoyu_occupant_mélomane-60p-A5-livret",
       "cover": "covers/e1d2158e.jpg",
       "meta": {
@@ -31252,7 +31252,7 @@
         "prompt_version": "adde72fa04"
       },
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-09T16:02:07Z",
       "archive_url": "http://web.archive.org/web/20251027163701/https://infokiosques.net/IMG/pdf/campagnes-a5-16p-nb-pageparpage.pdf",
       "title": "Campagnes à vendre — version page par page"
@@ -31548,7 +31548,7 @@
       ],
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "archive_url": "http://web.archive.org/web/20240620235353/https://www.infokiosques.net/IMG/pdf/Paysans-A6-8p-NB-cahier.pdf",
       "enrichment": {
         "error": "pdf_absent_disque",
@@ -32351,8 +32351,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "download_status": "ok",
       "enrichment": {
         "summary": "Ce texte, en italien, constitue une critique radicale de la légalisation des OGM en Europe et de la cooptation des mouvements écologistes et altermondialistes dans ce processus. L'auteur démontre que la loi européenne de 2003 imposant l'étiquetage des OGM, présentée comme une victoire par les Verts, est en réalité un mécanisme de normalisation et de dissémination des cultures transgéniques. Le texte expose le paradoxe : en inscrivant l'indignation citoyenne dans la loi, on crée l'illusion du choix du consommateur (« voter avec son portefeuille »), alors que la contamination des cultures non-OGM est inévitable et que les OGM se généralisent malgré la moratoria européenne. L'auteur analyse l'exemple brésilien comme cas exemplaire : sous Lula, présenté comme altermondialiste et ami de José Bové, le gouvernement a légalisé les cultures OGM de soja après des plantations clandestines venues des pays limitrophes, démontrant l'impuissance – ou la complicité – des forces censées s'opposer à la transgenèse. Le texte critique aussi l'imposition américaine des OGM par les aides alimentaires et la « double filière » comme piège juridique permettant la généralisation de la contamination. Il dénonce enfin comment les institutions internationales (institutions écologistes, ONG, fonctionnaires européens) trouvent leur intérêt dans la persistance du « désastre » des OGM, garantissant ainsi l'existence institutionnelle de ceux qui prétendent le combattre. Une analyse de la capture institutionnelle et de la cooptation des mouvements contestataires par l'appareil d'État et le système marchand.",
@@ -32517,7 +32517,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Ogm, fin de partie — version cahier",
       "enrichment": {
         "summary": "Ce texte est un essai militant qui analyse l'échec de la lutte contre les OGM en France et en Europe entre 1998 et 2004. L'auteur⋅e dénonce comment deux stratégies d'opposition se sont affrontées : une critique radicale, voyant les OGM comme symptôme du système technologique capitaliste et du contrôle du vivant, et une approche « citoyenniste » prônant la régulation par le marché (étiquetage obligatoire, « filières sans OGM », responsabilité financière des pollueurs). Le texte démontre que cette seconde stratégie, portée par les écologistes institutionnels (Paul Lannoye, Danielle Auroi, Hiltrud Breyer) et applaudie comme une « victoire », n'a en réalité constitué qu'une capitulation déguisée. La loi européenne de 2003 sur l'étiquetage a fourni exactement ce que Monsanto attendait : un cadre réglementaire stable et prévisible pour la généralisation des OGM. L'auteur⋅e montre que la « double filière » n'existe pas réellement — aucune filière sans OGM ne peut fonctionner sans falsification, car les contaminations croisées sont inévitables. L'exemple brésilien illustre ce mécanisme : malgré l'interdiction formelle des OGM, 10-30 % de la production était déjà transgénique par plantation clandestine avant la légalisation forcée sous Lula. Au bilan : 6 millions d'agriculteurs cultivent les OGM sur plus de 68 millions d'hectares en 2004, les États-Unis imposent ses semences comme condition de l'aide alimentaire, et en Europe même, pendant le moratoire, des millions de tonnes de soja transgénique étaient importées pour l'élevage. Le texte conclut que le « consomérisme poujadiste » du « mangeur-jugeant » a remplacé la contestation par la négociation et a finalement désarmé toute opposition radicale au projet transhumaniste de contrôle et d'artificialisation du vivant.",
@@ -32886,7 +32886,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "download_status": "ok",
       "enrichment": {
         "summary": "Ce document résume deux récits publiés au début des années 1970 : 'Tentative communautaire' et 'Journal d'une communauté' (Michel Bosson, Françoise Denaud, Bernard Vidal). Il s'agit d'une expérience de vie collective fondée sur des principes libertaires, lancée en 1971 en Aveyron autour d'une ferme partagée (dénommée 'S.'). Un groupe de jeunes, contactés via une annonce dans Charlie Hebdo, se rassemblent pour construire ensemble une 'terre libérée' et mettre en pratique une critique radicale de la société environnante, au-delà des formes traditionnelles du militantisme. Le projet s'inscrit dans une dynamique révolutionnaire, mais tempérée par une méfiance envers les idéologies figées.\n\nLe document présente trois protagonistes : Michel, élevé dans un catholicisme intégriste, puis emporté par Mai 68, qui connaît un parcours de désenchantement progressif face aux dogmes révolutionnaires ; Bernard, petit-fils de paysans, qui cherche une étape pratique et concrète loin des intellectualisations, et qui développe une conscience aiguë du pouvoir implicite du langage dans les dynamiques de groupe ; Françoise, issue de la petite bourgeoisie. Le texte met l'accent sur les tensions internes : comment ne pas recréer un système hiérarchique (père/suiveur) malgré les intentions égalitaires ? Comment articuler autonomie individuelle et cohérence collective ?\n\nCette tentative se distingue par une double critique : elle conteste la société capitaliste ET les clichés des mouvements marginaux (mythe du 'retour à la terre', 'bon sauvage', autarcie romantique). Elle teste aussi la dissolution du clivage entre intellectuel-le-s et manuel-le-s. Sur le plan foncier, le dispositif retenu est novateur : la ferme est achetée via un héritage, et sa propriété officielle est volontairement partagée entre 4 communautés voisines, pour que le lieu reste dans le 'circuit' en cas de dissolution. Cette stratégie anticipe des logiques de communs modernes, bien que le document n'en développe pas l'analyse institutionnelle.\n\nLe résumé insiste davantage sur les trajectoires personnelles et les enjeux éthiques (rapport affectif, langage, critique du patriarcat par la pratique) que sur la gestion concrète. La durée totale de l'aventure est d'un peu plus d'un an. Le document reflète une littérature militant-e des années 1970, en tension permanente entre expérimentation de terrain et réflexion théorique.",
@@ -33520,7 +33520,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "download_status": "already_present",
       "enrichment": {
         "summary": "Ce cahier de lutte, publié en décembre 2018 par le collectif « Quelques Feuilles », documente la mobilisation contre l'industrialisation forestière au Morvan, cristallisée autour du combat contre le projet Erscia (méga scierie). Le texte raconte les occupations de forêts et les rencontres de solidarité territorialisées (Convoi de l'Est, convergences de luttes), tout en expliquant les mécanismes écologiques de la destruction : coupes rases, monocultures de résineaux, compaction des sols, disparition de l'humus et effondrement de la biodiversité. Au-delà du récit d'occupation et de résistance, le cahier pose la question des usages alternatifs de la forêt et du rapport subjectif à la terre que partagent celles et ceux qui s'en emparent collectivement. Une étude sociologique commandée par la DRAAF a d'ailleurs confirmé un consensus territorial pour une réorientation du modèle sylvicole (rejet des coupes rases, rééquilibrage entre industrie et agriculture paysanne, activités locales). Mais ce consensus n'a pas été intégré au contrat régional : le texte révèle ainsi la tension entre demande sociale et politique forestière d'État, entre enclosure industrielle et possible libération des usages.",
@@ -34057,7 +34057,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "download_status": "already_present",
       "enrichment": {
         "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:10am (Europe/Paris)\n stderr=",
@@ -34410,7 +34410,7 @@
       },
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "archive_url": "http://web.archive.org/web/20240810002720/https://www.infokiosques.net/IMG/pdf/reflexions_sur_la_zad-40p-A5-cahier.pdf",
       "title": "Réflexions sur la ZAD",
       "summary": "Ce texte est une réflexion rétrospective d'une habitante de longue date sur la ZAD (Zone à Défendre), occupation de 1600 hectares en Bretagne fonctionnant de 2009 à 2018 comme zone autonome sans police. Fondée pour bloquer la construction d'un aéroport imposé, la ZAD a développé des infrastructures collectives ambitieuses : agriculture à grande échelle, boulangerie, radio pirate, système de soins autonome, distribution hebdomadaire d'aliments produits localement. L'auteure souligne que pendant neuf ans, des personnes aux expériences de vie très différentes ont vécu ensemble dans une vie quotidienne « proche de ce à quoi ressemblerait l'utopie anarchiste ». Cependant, le texte analyse surtout les dynamiques internes ayant fragilisé le collectif avant sa destruction militarisée en avril 2018. L'auteure critique comment certains groupes aux plus grandes ressources ont consolidé du pouvoir au détriment d'autres, comment l'État a divisé le mouvement en promettant la légalisation à ceux qui se conformeraient, et comment les tentatives de « formaliser » l'expérience dans des boîtes administratives ont vidé de son sens politique le projet initial. Un an après les expulsions, elle conclut que les blessures principales viennent moins de la répression policière que des trahisons internes et des fractures du collectif, mais affirme que l'expérience en valait la peine : une vraie autonomie territoriale a existé, avec des communs fonctionnels."
@@ -34809,7 +34809,7 @@
       ],
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Un an après les expulsions, qu'est-ce qu'on fait encore sur la ZAD ?",
       "enrichment": {
         "summary": "Bilan un an après les expulsions de la ZAD de Notre-Dame-des-Landes (printemps 2018). Le document analyse ce qui subsiste de l'expérience collective, les projets agricoles légalisés, les tensions avec l'État et la préfecture, et les débats internes au mouvement sur la normalisation versus le maintien d'une zone libre. Il documente la transformation progressive d'une occupation politique en formes d'agriculture alternative reconnues, et les pertes et gains de cette transition pour les communs fonciers nés de la lutte.",
@@ -34955,7 +34955,7 @@
       },
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Ocupar é lutar — version portugaise, à imprimer (1984)",
       "summary": "Ce manifeste autonome des années 1980 (Molotov & Confetti, Paris 1984) articule l'occupation de logements urbains comme acte politique collectif, détaché d'une simple réponse au manque de logement. Face aux 300 000 logements vides à Paris et aux 50 000 sans-abri, le texte refuse la neutralité de l'occupation : elle doit s'inscrire dans une lutte plus large contre le contrôle étatique, la surveillance urbaine et l'ordre urbain capitaliste. Les 'ocupas' — squats collectifs — y sont pensées comme des espaces de vie collective et de résistance, mais le texte avertit que l'isolement les condamne à mort. Une ocupa ne survit que si elle se relie aux luttes de chômeurs, d'émigrés, sans-papiers, précaires. Le document critique le projet urbain de 'nettoyage' — une ville 'propre, ordonnée, disciplinée et rentable' où chacun est 'dispersé, isolé, surveillé, contrôlé' — et oppose l'occupation comme rupture : des 'tribus' de jeunes, des 'bataillons de chômeurs', des migrants qui font irruption dans l'ordre. Traduit du français en portugais en 2022, ce texte documente l'autonomie urbaine européenne des années 1980 et sa tentative de lier l'habitat au politique sans réduction.",
       "author": "Molotov & Confetti",
@@ -35023,7 +35023,7 @@
       ],
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Ocupar é lutar — version portugaise (1984)",
       "enrichment": {
         "summary": "Brochure brésilienne de 1984 (8 pages A6, format page par page) intitulée 'Ocupar é lutar' ('Occuper c'est lutter'), issue probablement des mouvements paysans sans terre de l'époque, dans le contexte des luttes pour la réforme agraire au Brésil sous la dictature militaire. Le document défend l'occupation directe des terres comme acte politique de libération foncière. Il préfigure les pratiques qui s'institutionnaliseront avec la création du MST en 1984.",
@@ -35227,7 +35227,7 @@
         }
       ],
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-09T16:02:07Z",
       "title": "To Squat is to Struggle (1984)",
       "enrichment": {
@@ -62764,8 +62764,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-05T11:36:25Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta XXVII Asamblea General Ordinaria. Ciudad de México – 5 y 6 de junio de 2022",
       "enrichment": {
         "summary": "Ce document contient les actes de la XXVII Assemblée Générale Ordinaire du CLACSO (Consejo Latinoamericano de Ciencias Sociales), tenue à Mexico City les 5-6 juin 2022. L'extrait fourni est exclusivement administratif : ordre du jour, accréditation de 160 centres membres représentant 19 pays d'Amérique latine et Caraïbes, élection des autorités de l'assemblée (président, vice-présidente, secrétaire de séance), approbation des minutes de l'assemblée précédente (Buenos Aires, novembre 2018), et début de la présentation des rapports financiers. Le texte s'interrompt au moment où Karina Batthyány, Secrétaire Exécutive, commence son discours sur le contexte régional. Aucun contenu substantif sur les activités, les orientations programmatiques, ou les thématiques de recherche du Conseil n'est présent dans cet extrait. Le document est structurellement un procès-verbal institutionnel sans engagement avec des questions de politique foncière, d'agroécologie, de mouvements paysans ou de droits territoriaux.",
@@ -62865,8 +62865,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-04T04:10:04Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta XXVI Asamblea General Ordinaria. Buenos Aires, Argentina – 17 y 18 de noviembre de 2018",
       "enrichment": {
         "summary": "Ce document est le procès-verbal administratif de la XXVI Assemblée générale ordinaire du CLACSO (Consejo Latinoamericano de Ciencias Sociales), tenue à Buenos Aires les 17 et 18 novembre 2018. Il s'agit d'un document de pure procédure : constat de quorum (345 centres membres sur 532, représentant 64,84 % du total, provenant de 20 pays d'Amérique latine et des Caraïbes), constitution de la session, accréditation des délégués, et énumération de l'ordre du jour. Le document énumère systématiquement les représentants des 345 centres membres accrédités, organisés par pays (Argentine : 71 centres, Bolivie : 8, Brésil : 29, Chili : 15, Colombie : 56, Costa Rica : 5, Cuba : 23, Équateur : 9, etc.), avec leurs noms et fonctions ou institutions. L'ordre du jour comprend des points classiques de gouvernance : élection des autorités, confirmation des actes précédentes (Medellín 2015), affiliations/désaffiliations de centres membres, présentation de mémoires et bilans financiers pour trois exercices (2016-2017-2018), présentation d'un nouveau projet CLACSO-ASDI (2019-2021), élection du Secrétaire exécutif et du Comité directif pour 2019-2021, et choix de la prochaine assemblée. Pablo Gentili, alors Secrétaire exécutif, accueille l'assemblée et rend hommage à ses prédécesseurs, en particulier Atilio Borón. Aucune discussion substantive, aucune résolution thématique, aucun débat n'est rapporté dans ce fragment du PV.",
@@ -63676,8 +63676,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 110",
       "enrichment": {
         "summary": "Ce document est un procès-verbal administratif (acta) de la 110e réunion du Comité Directif de CLACSO (Conseil Latino-Américain des Sciences Sociales), tenue à Montevideo les 15-16 avril 2024. Le texte rapporte la gestion institutionnelle de l'organisation, ses partenariats académiques et ses axes de recherche prioritaires pour le semestre écoulé. Les thèmes abordés incluent le renforcement de la gouvernance démocratique, la consolidation d'un dialogue social régional via les « Plataformas para el Diálogo Social » (PDS), l'élaboration de protocoles contre le harcèlement sexuel et au travail, et la signature de nouveaux accords de coopération (UNESCO, AFD, ONU Femmes, OXFAM, Ministère brésilien de l'Égalité Raciale, Fondation Sentit Comú, CIDEU). Les priorités académiques mentionnées concernent les inégalités en Amérique Latine, la démocratisation, l'agenda féministe, l'égalité raciale, et les crises démocratiques urbaines. Bien que le document mentionne des thèmes comme le féminisme et l'égalité raciale — qui pourraient théoriquement toucher aux enjeux de paysannerie ou d'autonomie territoriale — aucun lien explicite n'est établi avec les questions foncières, la propriété d'usage, les communs agraires, la paysannerie, l'agroécologie, ou la libération des terres. CLACSO se positionne principalement comme instance de coordination académique et de recherche sur les enjeux politiques régionaux, sans que le document révèle un ancrage dans les luttes concrètes pour le foncier, les communs ruraux ou l'habitat coopératif.",
@@ -64357,8 +64357,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T16:40:04Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 100",
       "enrichment": {
         "summary": "Le document est le procès-verbal de la 100e session ordinaire du Comité Directivo de CLACSO (Conseil latino-américain des sciences sociales), tenue à La Havane les 19-20 octobre 2019. Il s'agit d'un rapport administratif et de gestion d'une organisation académique qui fédère des centres de recherche en sciences sociales et humaines en Amérique latine et aux Caraïbes. Le texte porte sur : la présentation du rapport de gestion 2019 de la Secrétairerie exécutive ; la mise à jour des statuts de CLACSO ; la présentation d'un plan de formation 2020 ; les résultats des appels à projets de groupes de travail ; les échanges sur les plans régionaux. Parmi les éléments mentionnés : l'importance stratégique accordée à l'Amérique centrale et aux Caraïbes (sessions tenues à San Salvador et La Havane) ; l'intégration d'une perspective féministe dans la gestion institutionnelle, matérialisée par une convocatoria de recherche intitulée « Les nœuds critiques des inégalités de genre » qui a reçu plus de 150 propositions et six bourses au lieu des quatre prévues ; les travaux en cours pour repenser l'évaluation scientifique en tenant compte des particularités de la région latino-américaine et des sciences sociales-humaines, avec un Forum latino-américain d'évaluation scientifique programmé à Mexico les 26-27 novembre 2019. Le document est essentiellement administratif et n'aborde pas les thématiques centrales de la veille (foncier, communs, paysannerie, agrarian feminism, land rights, etc.).",
@@ -64595,8 +64595,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 96",
       "enrichment": {
         "summary": "Cet acta du 96e Comité Directif de CLACSO (octobre 2017) documente les décisions administratives d'une institution majeure de recherche en sciences sociales en Amérique latine. Le document traite essentiellement de gouvernance interne : consolidation des réseaux de centres membres, stratégies d'incidence politique, architecture institutionnelle et décentralisation. Bien que CLACSO soit un acteur important pour la critique académique latino-américaine et que le texte évoque des enjeux de « pensée critique », « mouvements sociaux » et « diálogo de saberes » (dialogue des savoirs), le contenu reste fondamentalement administratif et organisationnel. Les résolutions adoptées visent à renforcer les capacités de recherche collective, à explorer de nouveaux formats de communication numérique, et à élaborer des critères d'incidence sur les politiques publiques. Parmi les tensions relevées : la désaffiliation d'un centre membre bolivien (CIDES-UMSA) en protestation contre la remise d'un prix au président Evo Morales, qui a soulevé des questions de consensus décisionnel entre la Secrétariat exécutif et le Comité directif. Le document ne mentionne pas la terre, le foncier, l'agriculture, les communs, l'habitat collectif, l'agroécologie ni aucune autre thématique directe de la veille foncière et paysanne.",
@@ -64710,8 +64710,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 94",
       "enrichment": {
         "summary": "Ce document est un procès-verbal administratif du 94e Période de Sesiones Ordinarias du Comité Directeur de CLACSO (Conseil latino-américain des sciences sociales), réuni à Caracas les 6 et 7 novembre 2016. Il documente les débats institutionnels et les résolutions de cette instance dirigeante : approbation de l'ordre du jour, rapports financiers auditées (2015-2016), situation des centres membres, stratégies de financement et d'autonomie financière, ainsi que les positions publiques de la réseau. Le secrétaire exécutif Pablo Gentili ouvre le débat en situant CLACSO face aux transformations politiques régionales, en particulier la situation de crise au Venezuela. Le Comité convient de la nécessité que les Groupes de Travail de CLACSO produisent des insumos (matériaux, propositions) pour les politiques publiques et l'intervention sociale. Le texte aborde ensuite les questions budgétaires (félicitations pour les avancées en autonomie financière, approbation des comptes 2015-2016), les adhésions de centres membres et leurs paiements de cotisation, et les redéfinitions institutionnelles en cours. Bien que CLACSO soit un réseau de recherche en sciences sociales potentiellement concerné par l'étude des mondes paysans, de la propriété foncière ou de l'agroécologie, le document lui-même reste au niveau de la gouvernance interne et n'aborde aucune question substantive liée à ces thématiques. Aucune mention de terres, paysannerie, communs fonciers, agroécologie, réforme agraire ou struggles for land.",
@@ -65084,8 +65084,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T16:40:04Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 88",
       "enrichment": {
         "summary": "Document administratif : minutes du 88e comité directeur du Conseil latino-américain des sciences sociales (CLACSO), réuni à Caracas les 5-7 novembre 2013. Le Comité a approuvé le rapport annuel 2013, examiné les nouvelles orientations du programme de bourses (incluant l'accès inclusif aux pays prioritaires), approuvé la création d'une université latino-américaine pour l'évaluation et l'accréditation, discuté de nouvelles initiatives numériques (Librairie latino-américaine et caribéenne, CLACSO TV, revue Critique et Émancipation, Cahiers de pensée critique), examiné l'état d'une école de troisième cycle à Haïti, approuvé la situation financière et les nouveaux processus administratifs, traité de questions de bailleurs de fonds (ASDI, NORAD, ENGOV), affiliations institutionnelles, et préparé l'Assemblée générale 2015 à Medellín. Aucune mention de politique foncière, de communs, d'enjeux agraires, de paysannerie, d'agroécologie ou d'accès à la terre.",
@@ -65332,8 +65332,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T16:40:04Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 84",
       "enrichment": {
         "summary": "Ce document est le procès-verbal du 84e période de sessions du Comité Directivo de CLACSO, réuni à Managua en juin 2011. Il s'agit d'un document administratif interne portant sur l'état financier et institutionnel de CLACSO (Consejo Latinoamericano de Ciencias Sociales), centre de recherche regroupant institutions académiques d'Amérique latine et des Caraïbes. La substance de la réunion concerne principalement : (1) la crise financière structurelle de CLACSO, due à la réduction drastique du financement suédois (ASDI) qui représentait 80% des ressources ; (2) la recherche de nouvelles sources de financements, notamment auprès d'organisations nationales (CONACYT au Mexique) ; (3) l'achat d'un bâtiment à Buenos Aires pour réduire les coûts fixes ; (4) la préparation d'une Assemblée générale en 2012 au Mexique. Un projet de recherche « Conocimiento para un mundo sustentable » (2013-2016) est mentionné comme future stratégie de présentation à ASDI, censée valoriser la recherche sociale latino-américaine en soulignant ses « initiatives liées à des thèmes écologiques ». Cependant, le document ne détaille pas le contenu de ce projet et demeure entièrement centré sur les enjeux de gouvernance institutionnelle et de viabilité budgétaire. Aucune discussion substantielle n'est menée sur les orientations scientifiques, les agendas de recherche ou les contenus concrets des initiatives évoquées.",
@@ -65600,8 +65600,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-05T11:36:25Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 80",
       "enrichment": {
         "summary": "Procès-verbal de la 80e session ordinaire du Comité directif du CLACSO (Conseil latino-américain des sciences sociales), tenu à Cochabamba les 6-7 août 2009. Le document porte exclusivement sur des questions administratives et de gestion institutionnelle : approbation des procès-verbaux antérieurs, examen d'un rapport financier 2008-2009 présentant une restructuration importante (réduction du personnel de 85 à 40 personnes), discussion sur les infrastuctures numériques (Campus virtuel et RAEC), et présentation d'un plan de travail académique pour 2009. Les discussions traitent de questions budgétaires, de restructuration du personnel, de rationalisation des structures, et de coordination des programmes de recherche. Aucun élément du contenu n'aborde les thématiques foncières, agraires, les communs, la paysannerie, l'agroécologie, les mouvements sans-terre, ou tout autre aspect de la thématique veille documentaire spécifiée.",
@@ -65851,8 +65851,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 76",
       "enrichment": {
         "summary": "Le document est un procès-verbal de la 76e session ordinaire du Comité Directivo du Consejo Latinoamericano de Ciencias Sociales (CLACSO), tenue à Bogotá les 24-26 octobre 2007. Il traite exclusivement de questions administratives et institutionnelles : financement et diversification des sources (ASDI, NORAD, constitution d'un fonds fiduciaire), restructuration interne, situation du personnel, fonctionnement de la Secretaría Ejecutiva, politique éditoriale, programmes de posgrados, ainsi que l'approbation de nouveaux groupes de travail académiques. Le texte aborde notamment les défis de la captation de ressources indexée à des projets spécifiques, l'acquisition d'une sede propre à Buenos Aires, et des négociations avec la chancellerie argentine pour un budget fixe. Aucune dimension liée aux luttes foncières, à la terre, à la paysannerie, aux communs ou à l'agroécologie n'est présente.",
@@ -65974,8 +65974,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 74",
       "enrichment": {
         "summary": "Le document est le procès-verbal (acta) du 74e Comité Directivo de CLACSO (Consejo Latinoamericano de Ciencias Sociales), réuni à Buenos Aires les 11-13 décembre 2006. Il documente les transitions administratives : élection du nouveau président (Julio Gambina), passation de pouvoir entre le secrétaire général sortant (Atilio A. Boron) et le nouveau (Emir Sader), ainsi que la présentation des différents programmes et aires du conseil (Groupes de Travail, Coopération Sud-Sud, Bourses régionales, Campus virtuel, Observatoire social, Diffusion éditoriale, Etc.). Le contenu porte exclusivement sur la vie institutionnelle, la gestion administrative, les financements et l'organisation interne de CLACSO, sans aborder les thématiques foncières, paysannes, ou liées aux communs terrestres.",
@@ -66079,8 +66079,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "dead",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Reunión Extraordinaria Junio 2006"
     },
     "83e1eb6a": {
@@ -66628,8 +66628,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 63",
       "enrichment": {
         "summary": "Les minutes du 63e Comité directif de CLACSO (novembre 2001, Guadalajara) sont essentiellement un document de gouvernance académique. Cependant, elles révèlent un indicateur structurel pertinent : la reconnaissance institutionnelle de l'aggravation des conflits agraires en Amérique latine. Dans la discussion sur le renouvellement du Groupe de Travail « Desarrollo Rural » (coordiné par Norma Giarracca, alors en réunion à Mexico City), Emilio Taddei, Coordinateur académique, propose explicitement d'intégrer au programme de travail « el tema de los movimientos y protestas sociales agrarios », justifiant cette priorité par les observations de l'OSAL (Observatorio Social de América Latina) : « se acrecentaron los conflictos agrarios ». Ce moment — novembre 2001, quelques mois après la crise sociale de l'Argentine et alors que s'amplifient les mobilisations paysannes de la région — marque la visibilité des luttes agraires dans l'agenda de recherche d'une institution académique majeure. Le document ne développe pas ces enjeux substantiellement (c'est un procès-verbal administratif), mais il documente comment les institutions savantes latino-américaines intègrent progressivement les mouvements paysans et les protestations agraires comme objets d'étude dignes de priorité institutionnelle.",
@@ -67022,8 +67022,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-23T11:54:35Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 109",
       "enrichment": {
         "summary": "Le document est le compte-rendu administratif de la 109e session ordinaire du Comité Directivo de CLACSO (Conseil latino-américain des sciences sociales), tenue à Panama les 18-19 octobre 2023. Il s'agit d'un document institutionnel énumérant l'ordre du jour, la composition des participants (représentants des cinq régions CLACSO, directeurs exécutifs) et les rapports de gestion de six mois de la Secrétariat exécutif. La Directrice exécutive, Karina Batthyány, rapporte les initiatives en cours : renouvellement des accords de coopération avec des agences internationales (ASDI, AFD, ONU Femmes, We Effect, NORAD), organisation de forums régionaux sur les « Plateformes pour le Dialogue Social » (PDS), participation à des espaces internationaux (CELAC, Transform Europe, CRES+5, Conférence mondiale d'éducation). Le seul passage tangible pour la thématique de veille concerne un programme de « recherche et formation en systèmes agroécologiques dans la zone andine », qui prétend articuler la production de connaissance avec des mouvements sociaux et des organisations. Cependant, aucun détail substantiel n'est fourni sur ce programme, ses objectifs, ses partenaires fonciers ou paysans, ou son ancrage critique. Le reste du document traite de logistique administrative, d'élection de président de séance, de conformité financière et de gestion des ressources humaines dans le siège de Buenos Aires.",
@@ -67167,8 +67167,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 107",
       "enrichment": {
         "summary": "Ce document est un procès-verbal des 19-20 novembre 2022 du Comité Directeur de CLACSO (Consejo Latinoamericano de Ciencias Sociales), réuni à Bogotá. Il rend compte de la gestion administrative d'une institution académique latino-américaine : ordre du jour, rapports de gestion sur six mois, accord de coopération avec l'Agence Suédoise de Coopération Internationale (ASDI) pour le projet « Plataformas para el Diálogo Social » (2022-2025). Le document souligne le succès de la 9ª Conférence CLACSO 2022 à Mexico, qui a réuni 15 000 participants en présentiel et 100 000 virtuels autour de 1 300 activités. Il énumère les programmes de formation en cours : cursus d'études latino-américaines en alliance avec l'ALAS, trois nouveaux masters à l'Université UTE d'Équateur (Méthodes et Techniques de Recherche Sociale, Économie Politique du Développement, Soins et Genre avec Perspective Latino-américaine), ainsi que les jornadas « Transiciones Justas Latinoamericanas » en partenariat avec OXFAM. Bien que CLACSO soit un acteur central pour la production de connaissance en sciences sociales en Amérique latine, ce document demeure de nature purement administrative et ne contient aucune discussion substantielle sur les enjeux de propriété foncière, de communs fonciers, de libération des terres, ou de paysannerie.",
@@ -67405,8 +67405,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 103",
       "enrichment": {
         "summary": "Ce document est le procès-verbal (acta) de la 103e réunion extraordinaire du Comité Directif de CLACSO (Conseil Latino-Américain de Sciences Sociales), tenue le 10 février 2021 par vidéoconférence. Y ont participé les représentants des pays membres (Argentine, Uruguay, Paraguay, Bolivie, Brésil, Mexique, Chili, Pérou, Amérique centrale, Équateur, Colombie, Venezuela et Caraïbes), ainsi que les membres de la Secrétaire Exécutive. La réunion s'est concentrée sur les effets de la pandémie de COVID-19 en Amérique latine et dans les Caraïbes : inégalités sanitaires, disparités d'accès aux vaccins et fracture numérique. Par unanimité, le Comité a décidé de reporter l'Assemblée Ordinaire, l'Assemblée Extraordinaire et la IX Conférence Latino-Américaine et Caribéenne, initialement prévues à l'UNAM au Mexique, au premier semestre 2022. Aucune autre résolution ou débat substantiel n'est documenté dans ce texte.",
@@ -68136,8 +68136,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-23T11:54:35Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta 91º Sesión Comité Directivo — San Juan, Puerto Rico 2015",
       "enrichment": {
         "summary": "Ce document est le procès-verbal (acta) de la 91e réunion du Comité Directif de CLACSO (Conseil latino-américain des sciences sociales), tenue à San Juan, Porto Rico les 25-28 mai 2015. Le texte traite de sujets purement administratifs et institutionnels : approbation des ordres du jour, rapport d'activités 2014, gestion financière et budgétaire de l'organisation, impact des dévaluations monétaires (couronnes suédoise et norvégienne) sur les financements des agences ASDI et NORAD, stratégies de diversification des sources de financement, expansion de la réseau académique en Amérique centrale et du Sud, et renforcement des relations avec l'Afrique et l'Asie. Les programmes mentionnés (Promotion de la recherche, Groupes de travail, Gouvernance environnementale, Évaluation universitaire) sont de nature académique générale. Le document n'aborde aucune question relevant de la thématique de veille sur le foncier, les communs, la paysannerie ou les mouvements pour l'accès à la terre.",
@@ -68372,8 +68372,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 87",
       "enrichment": {
         "summary": "Document administratif — procès-verbal (acta) de la 87ᵉ session ordinaire du Comité Directif de CLACSO (Consejo Latinoamericano de Ciencias Sociales), réunie à Buenos Aires les 4 et 5 mars 2013. Le document enregistre les points de routine : approbation de l'ordre du jour, présentation des nouveaux membres du comité directeur, incorporation de 27 nouvelles institutions affiliées (notamment 7 du Venezuela), présentation du nouvel organigramme avec sept axes de travail (Promotion de la Recherche, Groupes de Travail, Réseau de Études Supérieures, Accès Ouvert au Savoir et Bibliothèques Numériques, Relations Internationales, etc.). La mention la plus notable pour une veille foncière est la présence d'une institution liée à l'agronomie (Département de Sciences Sociales de la Faculté d'Agronomie, Université de la République, Uruguay), mais elle n'est citée qu'au titre d'affiliation institutionnelle, sans discussion substantive de questions agraires, foncières ou paysannes. Le texte est purement administratif et institutionnel.",
@@ -69034,8 +69034,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 77",
       "enrichment": {
         "summary": "Ce document est le procès-verbal de la 77e session ordinaire du Comité directeur du CLACSO (Conseil latino-américain des sciences sociales) tenue le 5 mai 2007 à Buenos Aires. Il documente principalement une réunion entre la direction exécutive du CLACSO et Verónica Melander, représentante de l'ASDI (agence suédoise de coopération pour le développement). Les discussions portent sur le renouvellement du financement suédois pour une période de quatre ans, les réorientations de la politique de coopération suédoise, et les priorités géographiques émergentes : réduction de la présence en Amérique latine au profit d'une concentration sur l'Afrique et la Bolivie. Le texte aborde également les questions de gestion axée sur les résultats, les critères d'évaluation des programmes, et la professionnalisation de l'administration du CLACSO. Aucune mention substantielle de questions foncières, agraires, paysannes ou relatives aux communs n'est présente dans ce document administratif.",
@@ -69526,8 +69526,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-17T11:41:19Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 70",
       "enrichment": {
         "summary": "Procès-verbal de la 70e session du Comité Directivo de CLACSO (Conseil latino-américain de sciences sociales), réunie à Quito (Équateur) les 12-13 avril 2005. Le document rapporte les points administratifs et institutionnels : approbation des actes précédents, rapports d'activités des différents programmes (Groupes de travail, OSAL, audiovisuel, coopération Sud-Sud, bourses, campus virtuel), gestion financière, publications, et planification des futures sessions. Aucun débat substantiel sur les enjeux de fond. Les mentions tangentes de « mouvement indigène en Équateur » et de « ressources naturelles et militarisation » comme sujets de productions vidéo ou documentaires ne constituent pas une analyse thématique.",
@@ -69643,8 +69643,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-05T11:36:25Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 68",
       "enrichment": {
         "summary": "Ce document est un procès-verbal administratif de la 68ème réunion du Comité Directeur de CLACSO (Conseil Latino-américain des Sciences Sociales), tenue à Buenos Aires du 21 au 23 avril 2004. Il documente l'organisation interne du réseau : élection du président de la session (Jorge Lanzaro), approbation des procédures de gouvernance, débat sur les orientations stratégiques (renforcement de la pensée critique latino-américaine dans le pluralisme), rapports d'activités de différents programmes (Observatorio Social, Grupos de Trabajo, Cátedra Florestan Fernandes, Programme de Bourses, Programme de Coopération Sud-Sud, Campus Virtual, etc.), et résolutions administratives concernant l'affiliation de nouveaux membres, les relations avec les Centres Membres, et la gestion des bourses. Bien que CLACSO soit un réseau académique potentiellement impliqué dans la recherche agraire ou foncière en Amérique latine, le présent acta n'aborde aucune question spécifique liée au foncier, aux communs, à la paysannerie, à l'agroécologie, ou aux mouvements pour la terre. Le document reste entièrement tourné vers la mécanique administrative d'un organisme de coordination scientifique.",
@@ -70334,8 +70334,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Resumen Ejecutivo [2019-2022]",
       "enrichment": {
         "summary": "Cet document est le rapport de gestion de CLACSO (Consejo Latinoamericano de Ciencias Sociales) couvrant janvier 2019 à mai 2022. Il présente les activités d'une institution académique régionale : augmentation de ses centres associés (>800), multiplication des initiatives de recherche, formation, publications et communication. Dans un contexte de crise pandémique, CLACSO revendique son rôle de plateforme critique des sciences sociales et humanités latino-américaines, face aux inégalités croissantes, crises environnementales et violations de droits humains. Le document énumère les réalisations quantitatives (2600+ activités, 1500+ initiatives des groupes de travail, 30 588 étudiants, 270 millions de consultations de la Bibliothèque Virtuelle). Il mentionne brièvement « endebles soberanías alimentarias » (souverainetés alimentaires fragiles) comme l'un des défis régionaux mais n'approfondit pas. Aucun développement substantiel sur les communs fonciers, la propriété d'usage, les luttes paysannes, l'agroécologie politique, l'accaparement des terres ou les mouvements autochtones pour la terre.",
@@ -70457,8 +70457,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Informe de Gestión 2021",
       "enrichment": {
         "summary": "Il s'agit d'un rapport de gestion 2021 de CLACSO (Consejo Latinoamericano de Ciencias Sociales), institution de recherche en sciences sociales et humanités basée en Amérique latine. Le document est essentiellement un rapport administratif et institutionnel présentant les activités, projets et objectifs de l'organisation pendant l'année 2021, marquée par la poursuite des impacts de la pandémie COVID-19. CLACSO coordonne 836 centres de recherche et de formation dans 55 pays. Le rapport énumère les domaines d'action : groupes de travail, formation par la Réseau de Posgrados, promotion de la recherche, accès ouvert aux publications, communication. Dans sa présentation, le document souligne les inégalités croissantes mises en lumière par la pandémie en Amérique latine : disparités de santé, distribution inégale des vaccins, inégalités éducatives et technologiques, précarité de l'emploi, vulnérabilité des droits des femmes, fragilité des souverainetés alimentaires, vulnérabilité des migrants. L'institution se positionne comme plateforme d'articulation pour les sciences sociales et humanités, avec engagement envers l'accès ouvert au savoir et le lien avec organisations et mouvements sociaux. Parmi les initiatives 2021 : élargissement de l'Observatoire Pensar la Pandemia, 24 convocatorias de recherche portant 173 projets, lancement de nouvelles sections incluant une dédiée aux féminismes. Le texte mentionne également la Conférence Latinoamericaine et Caribéenne 2022 prévue au Mexique.",
@@ -70681,8 +70681,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Informe de Gestión 2019"
     },
     "c887d747": {
@@ -70760,8 +70760,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Informe de Gestión (2013-2018)"
     },
     "e6c10bf6": {
@@ -70964,8 +70964,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Informe de Gestión 2016",
       "enrichment": {
         "summary": "Rapport de gestion annuel de CLACSO pour 2016, centré sur la consolidation et l'expansion du réseau institutionnel de cette organisation internationale dédiée à la recherche en sciences sociales et humanités. Le document énumère l'incorporation de 75 nouveaux centres académiques, portant CLACSO à 587 institutions membres actives dans 46 pays. Le rapport détaille les conventions de coopération signées avec diverses organisations (UNESCO, OXFAM, TeleSur, etc.) et fournit une cartographie de la présence globale : plus de 3 430 chercheur·ses, 1 100 institutions, 8 000 étudiant·es. CLACSO énonce trois axes stratégiques : réduction des inégalités et affirmation des droits citoyens; réduction de la violence; attention aux effets du changement environnemental et promotion de développement durable. Le texte souligne l'ambition d'une projection internationale accrue et de consolidation des alliances Sud-Sud et Sud-Nord pour amplifier les voix latino-américaines dans les espaces de débat académique et politique mondiaux.",
@@ -71323,8 +71323,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Informe de",
       "enrichment": {
         "summary": "Ce document est un rapport institutionnel de CLACSO (Conseil latino-américain des sciences sociales) pour l'année 2014. Il présente l'organisation comme un réseau de 394 centres de recherche et 654 programmes de postdoctorat situés en Amérique latine, dans les Caraïbes, en Europe et aux États-Unis. Le rapport détaille la consolidation institutionnelle du réseau, l'expansion géographique et la projection internationale de CLACSO à travers des alliances avec des organismes comme l'UNESCO, CODESRIA, et des agences de développement suédoise et norvégienne. Les objectifs affichés sont la promotion de la recherche critique en sciences sociales et humaines, la diffusion de connaissances vers les politiques publiques et les mouvements sociaux, et la contribution à la démocratisation et aux droits humains en Amérique latine. Le Secrétaire Exécutif Pablo Gentili appelle à un engagement académique dans les luttes populaires et les processus de transformation sociale. Bien que le document affirme que CLACSO cherche à intervenir dans les problèmes sociaux majeurs et les inégalités persistantes, il n'aborde pas concrètement de sujets relevant de la thématique foncière, agraire ou des communs.",
@@ -71970,8 +71970,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Informe de Gestión 2010",
       "enrichment": {
         "summary": "Ce rapport d'activités 2010 du CLACSO (Consejo Latinoamericano de Ciencias Sociales) documente les travaux d'une institution de recherche régionale en sciences sociales critiques. Il énumère les domaines d'action couverts par le réseau académique : santé, éducation, assistance sociale, environnement, migrations, développement rural, habitat, pauvreté, inclusion sociale, intégration régionale, rôle de l'État, question indigène, et démocratisation sociale. Le document insiste sur l'adoption d'une « perspective du Sud » pour analyser les problèmes sociopolitiques en Amérique Latine, en Asie et en Afrique. Il met l'accent sur les politiques d'accès ouvert à la connaissance académique, présentées comme un outil critique pour contrer les inégalités d'accès à la recherche dans la région. CLACSO affirme avoir influencé les débats publics latino-américains par ses publications périodiques dans des journaux de référence (La Jornada, Página 12, Le Monde Diplomatique). Le rapport montre que les chercheurs du réseau occupent des postes dans divers gouvernements et organisations de la société civile, contribuant ainsi à des politiques publiques. Cependant, le texte reste très institutionnel et administratif : il énumère les thématiques sans analyser les enjeux fonciers, agraires, ou de propriété foncière en profondeur. Les mentions de « développement rural » et « cuestión indígena » sont présentes mais superficielles, sans connexion explicite aux questions de propriété d'usage, communs fonciers, ou luttes agraires qui structurent la thématique de veille. Ce document est utile surtout pour situer le paysage institutionnel latino-américain de la recherche critique en sciences sociales, non pour une analyse substantielle des enjeux fonciers.",
@@ -72246,8 +72246,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Informe de Gestión 2009",
       "enrichment": {
         "summary": "Ce document est le rapport de gestion (informe de gestión) 2009 du CLACSO (Conseil latino-américain des sciences sociales). Il énumère les principales activités institutionnelles de l'année : création de nouveaux groupes de travail, programme de bourses de recherche, publications (50 nouveaux livres, revues), formations virtuelles (17 cours avec 732 étudiant·es de 26 pays), expansion de la base de données académique (11 299 articles), intégration de 78 nouveaux centres membres. Des thèmes de réflexion transversale sont mentionnés (« État et formes de participation et représentation en Amérique latine », « Droit à l'éducation et politiques publiques »), ainsi que le suivi des conflits sociaux à travers 14 comités spécialisés. C'est un document d'administration institutionnelle sans ancrage thématique spécifique aux communs fonciers, à la paysannerie, à l'agroécologie ou aux luttes pour la terre.",
@@ -72368,8 +72368,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Informe de Gestión 2008",
       "enrichment": {
         "summary": "Informe de gestión administrativa del CLACSO (Consejo Latinoamericano de Ciencias Sociales) correspondiente al año 2008. Se trata de un documento interno presentado por la Secretaría Ejecutiva que sintetiza las actividades desarrolladas por la red de instituciones académicas latinoamericanas. El informe detalla la estructura organizativa, los principios de funcionamiento institucional y un panorama de los programas y áreas operativas: programa de becas, grupos de trabajo, red de posgrados, programas temáticos (pobreza, audiovisual), relaciones internacionales, comunicación editorial y gestión de plataformas digitales. El documento enfatiza el compromiso histórico de CLACSO con los derechos humanos, la justicia social y la igualdad, así como su vocación de fortalecer la red institucional a través de estrategias de cooperación y descentralización de actividades. Sin embargo, no aborda problemáticas específicas vinculadas a propiedad de la tierra, acceso fonciero, agricultura, commons territoriales, movimientos campesinos o lucha por la liberación de tierras.",
@@ -72613,8 +72613,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Informe CLACSOTV 2018",
       "enrichment": {
         "summary": "Ce document est un informe institutionnel de CLACSO.TV (2013-2018), présentant une table des matières et catalogue de contenus audiovisuels produits par le Conseil Latino-américain de Sciences Sociales. Il liste les responsables de la plateforme de streaming et annonce les interventions de la VII Conférence Latino-américaine et Caribéenne de Sciences Sociales (CLACSO 2015) tenue à Medellín en novembre 2015. Le document énumère des interviews d'intellectuels, politiciens et chercheur·ses de divers pays commentant les défis contemporains des sociétés latino-américaines : transformation démocratique, justice sociale, processus de paix. Parmi les intervenant·es figurent des économistes politiques (Theotonio dos Santos), juristes (Baltasar Garzón), politologues (Juan Carlos Monedero de Podemos), acteur·rices politiques (Betty Tola, Pepe Mujica), théologiens (Hans Egil Offerdal) et chercheur·ses en sciences sociales. Le seul passage touchant directement à la thématique foncière concerne Luis Ortiz du Paraguay, qui dénonce la concentration extrême de la propriété rurale : « En Paraguay el 1% de la población acapara el 87% de la propiedad rural ». Les autres contenus s'inscrivent dans une critique plus large de l'ordre économique néolibéral, sans développer les enjeux fonciers, paysans ou des communs. Le document reste essentiellement une présentation institutionnelle et un index de productions audiovisuelles, sans analyse substantielle des problématiques annoncées.",
@@ -72839,8 +72839,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Reglamento general de asambleas ordinarias y extraordinarias",
       "enrichment": {
         "summary": "Ce document est un règlement procédural interne de CLACSO (Consejo Latinoamericano de Ciencias Sociales), institution de recherche en sciences sociales. Il établit les modalités techniques de convocation, participation et déroulement des assemblées générales ordinaires et extraordinaires : critères d'accréditation des représentants, délégation de voix, processus de contestation du registre des participants, élection des autorités de l'assemblée (président, vice-président, secrétaire), règles de débat (5 minutes par intervention) et de vote à main levée. Le document privilégie la diversité géographique et l'équité de genre dans le choix des autorités, et prévoit un processus consultatif avant toute réforme des statuts. Aucun contenu ne touche aux enjeux fonciers, agraires, ou aux formes collectives de gestion de la terre.",
@@ -72930,8 +72930,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Estatuto institucional actualmente vigente",
       "enrichment": {
         "summary": "Ce document présente les statuts institutionnels de CLACSO (Conseil latino-américain des sciences sociales), une organisation qui fédère volontairement des centres de recherche en sciences sociales d'Amérique latine et des Caraïbes. Le texte détaille la structure administrative : définition de CLACSO comme entité à durée illimitée basée à Buenos Aires, ses objectifs (renforcer les réseaux de recherche, favoriser la recherche comparative, former les chercheurs, consolider les échanges scientifiques régionaux et mondiaux), ses fonctions (génération de projets, mobilisation de ressources, facilitation de la mobilité scientifique, organisation de rencontres académiques), et la définition des droits et obligations des membres (centres publics ou privés latino-américains, et institutions associées internationales). Le document décrit aussi les organes de gouvernance : Assemblée générale souveraine, Comité directif et Secrétariat exécutif, avec les règles de participation, de vote et d'adhésion/désaffiliation des membres. Le texte est purement institutionnel et administratif.",
@@ -73019,8 +73019,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "objetivos y se estableció la dinámica de trabajo",
       "enrichment": {
         "summary": "Ce document est un annonce administrative du Conseil latino-américain des sciences sociales (CLACSO) concernant la révision de ses statuts internes. Il décrit un processus de gouvernance institutionnelle : mise en place d'une commission multirégionale, méthodologie participative de révision, objectifs de clarification des rôles et de procédures. Le texte ne contient aucun enjeu relatif au foncier, aux communs, à la paysannerie, à l'agroécologie, aux luttes pour la terre, ou à toute autre dimension de la thématique de veille. Il s'agit d'un document purement administratif et institutionnel sans lien avec les thématiques des sciences sociales engagées auprès des mouvements fonciers, agraires ou d'habitat collectif.",
@@ -73856,8 +73856,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "dead",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "informaciones sobre dicho proceso"
     },
     "d08292f8": {
@@ -79106,7 +79106,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Tolstoy L. (2018) The Forged Cuopon. A Collective Adaptation — Mise En Abyme"
     },
     "d3faf861": {
@@ -105053,7 +105053,7 @@
       "score_final": 4,
       "versions": [],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "doc_date": "2019-12-17",
       "archive_url": "http://web.archive.org/web/20240906034123/https://czasopisma.uwm.edu.pl/index.php/aspal/article/download/4318/3752"
     },
@@ -195274,8 +195274,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-05T11:36:25Z"
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z"
     },
     "e00459fb": {
       "id": "e00459fb",
@@ -195332,8 +195332,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z"
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z"
     },
     "3cb250f1": {
       "id": "3cb250f1",
@@ -195390,8 +195390,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z"
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z"
     },
     "5dc5c8ff": {
       "id": "5dc5c8ff",
@@ -195448,8 +195448,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-07T12:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Acta Comité Directivo Nº 114"
     },
     "1baff7ab": {
@@ -199755,7 +199755,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "download_status": "ok",
       "title": "el_gobierno_de_los_bienes_comunes",
       "enrich_abandon": {
@@ -205957,7 +205957,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": null
     },
     "bfbc5e7a": {
@@ -206696,7 +206696,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Co-operative cottage purchasing : a paper"
     },
     "0bd91006": {
@@ -209841,7 +209841,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Trace elements in Illinois Pennsylvanian limestones"
     },
     "165377c6": {
@@ -209918,7 +209918,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Timber resource of Missouri's Southwestern Ozarks, 1972"
     },
     "325d9a85": {
@@ -211701,7 +211701,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_checked": "2026-12-25T10:01:13Z",
       "title": "Wat Tyler, a dramatic poem in three acts"
     },
     "d48ae684": {
@@ -226213,7 +226213,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z"
+      "link_checked": "2026-12-25T10:01:13Z"
     },
     "647dab89": {
       "id": "647dab89",
@@ -226251,7 +226251,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z"
+      "link_checked": "2026-12-25T10:01:13Z"
     },
     "d8f7fd80": {
       "id": "d8f7fd80",
@@ -226423,7 +226423,7 @@
       "download_status": "ok_via_variant",
       "title": "FINAL CHINATOWN 2020 MASTER PLAN A HEALTH LENS ANALYSIS",
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z"
+      "link_checked": "2026-12-25T10:01:13Z"
     },
     "48f64b37": {
       "id": "48f64b37",
@@ -235908,7 +235908,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z"
+      "link_checked": "2026-12-25T10:01:13Z"
     },
     "9529058f": {
       "id": "9529058f",
@@ -236738,7 +236738,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z"
+      "link_checked": "2026-12-25T10:01:13Z"
     },
     "32a79848": {
       "id": "32a79848",
@@ -237013,7 +237013,7 @@
       "download_status": "ok_via_variant",
       "title": "Witchcraft and the Gay Counterculture",
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z"
+      "link_checked": "2026-12-25T10:01:13Z"
     },
     "6debdeb6": {
       "id": "6debdeb6",
@@ -237742,7 +237742,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-09T16:02:07Z"
+      "link_checked": "2026-12-25T10:01:13Z"
     },
     "87420347": {
       "id": "87420347",
@@ -274897,12 +274897,12 @@
     }
   },
   "meta": {
-    "last_updated": "2026-12-23T09:47:41+00:00",
+    "last_updated": "2026-12-25T10:06:47+00:00",
     "total_docs": 2625,
     "total_downloaded": 1652,
     "total_published": 1081,
     "score_distribution": {
-      "0": 1055,
+      "0": 1059,
       "1": 201,
       "2": 152,
       "3": 96,
@@ -274927,7 +274927,7 @@
       "9": 203,
       "10": 1
     },
-    "last_archive_run": "2026-12-23T09:47:41+00:00",
-    "archived_total": 1019
+    "last_archive_run": "2026-12-25T10:06:47+00:00",
+    "archived_total": 1023
   }
 }

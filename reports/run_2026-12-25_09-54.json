@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-25_09-54",
+  "sources_scanned": 1,
+  "documents_found": 4,
+  "documents_scored": 4,
+  "documents_downloaded": 0,
+  "results": [
+    {
+      "url": "https://infokiosques.net/IMG/pdf/Pour_en_finir_avec_les_prisons_pour_mineurs_plans_.pdf",
+      "filename": "Pour_en_finir_avec_les_prisons_pour_mineurs_plans_.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — nouveautés",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Pour en finir avec les prisons pour mineurs [plans] - 2p A3 (PDF)",
+      "context_seen": "formats: · HTML · Pour en finir avec les prisons pour mineurs [plans] - 2p A3 (PDF) · Pour en finir avec les prisons pour mineurs [dossier] - 24p A4 (PDF)",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/Pour_en_finir_avec_les_prisons_pour_mineurs_dossier_.pdf",
+      "filename": "Pour_en_finir_avec_les_prisons_pour_mineurs_dossier_.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — nouveautés",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Pour en finir avec les prisons pour mineurs [dossier] - 24p A4 (PDF)",
+      "context_seen": "formats: · HTML · Pour en finir avec les prisons pour mineurs [plans] - 2p A3 (PDF) · Pour en finir avec les prisons pour mineurs [dossier] - 24p A4 (PDF)",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/joyeux_noel_felix-cahier-dec2026-5pa4.pdf",
+      "filename": "joyeux_noel_felix-cahier-dec2026-5pa4.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — nouveautés",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Joyeux noel Felix - version cahier (PDF)",
+      "context_seen": "formats: · HTML · Joyeux noel Felix - version cahier (PDF) · Joyeux noel Felix - version page par page (PDF)",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    },
+    {
+      "url": "https://infokiosques.net/IMG/pdf/joyeux_noel_felix-pageparpage-dec2026-8pa5.pdf",
+      "filename": "joyeux_noel_felix-pageparpage-dec2026-8pa5.pdf",
+      "format": "pdf",
+      "source": "Infokiosques.net — nouveautés",
+      "score": 0,
+      "raison": "erreur scoring",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "· Joyeux noel Felix - version page par page (PDF)",
+      "context_seen": "formats: · HTML · Joyeux noel Felix - version cahier (PDF) · Joyeux noel Felix - version page par page (PDF)",
+      "bib": {
+        "doc_date": "",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      }
+    }
+  ],
+  "interrupted": null,
+  "claude_session_limit_hit": false
+}
