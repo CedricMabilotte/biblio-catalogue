@@ -1261,7 +1261,7 @@
       "download_status": "ok",
       "versions": [],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "archive_url": "http://web.archive.org/web/20260504013629/https://infokiosques.net/IMG/pdf/affaire_8_decembre_2020-cahier-32pa5-2024.pdf",
       "score_initial": 1,
       "score_final": 1,
@@ -9769,7 +9769,7 @@
       "hal_id": "",
       "versions": [],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "archive_url": "http://web.archive.org/web/20250125195550/https://www.infokiosques.net/IMG/pdf/racisme_et_neocolonialisme_francais-pageparpage-20pa5-2024.pdf",
       "download_status": "already_present",
       "enrichment": {
@@ -14115,8 +14115,8 @@
       "doi": "",
       "isbn": "",
       "hal_id": "",
-      "link_status": "unchecked",
-      "link_checked": "2026-12-05T11:36:25Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "La Maison du Peuple, Toulouse, mai 2023"
     },
     "dffd26bb": {
@@ -18955,8 +18955,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "Petit guide de panification 2 — Recettes",
       "cover": "covers/85dd4fae.jpg",
       "meta": {
@@ -19096,7 +19096,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-11T19:07:19Z",
       "title": "Petit guide de panification 2 — Recettes",
       "download_status": "ok",
@@ -22968,7 +22968,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-11T19:07:19Z",
       "title": "Pour une agriculture sans exploitation animale (version fil)",
       "enrichment": {
@@ -23108,7 +23108,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-11T19:07:19Z",
       "title": "Pour une agriculture sans exploitation animale",
       "download_status": "failed_network",
@@ -23232,7 +23232,7 @@
         "prompt_version": "67cc2b70c7"
       },
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-11T19:07:19Z",
       "title": "Zadissidences"
     },
@@ -25709,8 +25709,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-11-27T11:50:56Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-27T09:56:28Z",
       "cover": "covers/bddd57ab.jpg",
       "meta": {
         "page_count": 44,
@@ -31486,7 +31486,7 @@
         "prompt_version": "29137ff1b6"
       },
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-11T19:07:19Z",
       "archive_url": "http://web.archive.org/web/20251015192521/https://infokiosques.net/IMG/pdf/paysans-a6-8p-nb-pageparpage-2010.pdf",
       "title": "On nous appelle « les paysans »"
@@ -32696,7 +32696,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "Ogm, fin de partie — version page par page",
       "enrichment": {
         "summary": "Ce texte propose une critique radicale et systémique de la dissémination mondiale des OGM, en dénonçant comment elle procède, non pas contre les résistances civiques, mais grâce à elles. L'auteur analyse la loi européenne de juillet 2003 sur l'étiquetage obligatoire des OGM comme un faux accord écologiste qui, loin de freiner l'innovation transgénique, en constitue la légalisation progressive. Il montre comment la double filière (« avec » ou « sans » OGM) est une illusion : aucune filière pure ne peut subsister face à la contamination génétique « naturelle ». Les Verts et les associations de consommateurs y sont décrits comme des rouages de cette dissémination, fournissant une apparence de légitimité démocratique à une stratégie de normalisation forcée. L'exemple brésilien (légalisation du soja OGM sous un gouvernement altermondialiste de Lula) illustre comment même les gouvernements anti-libéraux se plient à cette imposition. Le texte aborde aussi le rôle des chercheurs : d'un côté, la destruction de champs transgéniques (Cirad 1999, Inra 2000), incarnée par José Bové et René Riesel, suscite l'indignation des écologistes ; de l'autre, la communauté scientifique se divise entre ceux qui défendent la recherche par pétition (« Ouvrons la recherche ! ») et ceux qui la défendent davantage (« Défendons la recherche ! »). Pour l'auteur, cette controverse scientifique dissimule une complicitéplus profonde : l'OGM s'impose mondialement comme « kit export » de la démocratie occidentale, au même titre que le terrorisme d'État ou la libre entreprise. La victoire contre les OGM est structurellement impossible dans ce régime.",
@@ -34187,7 +34187,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "download_status": "already_present",
       "enrichment": {
         "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:10am (Europe/Paris)\n stderr=",
@@ -35227,8 +35227,8 @@
         }
       ],
       "download_status": "ok",
-      "link_status": "unchecked",
-      "link_checked": "2026-12-09T16:02:07Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "To Squat is to Struggle (1984)",
       "enrichment": {
         "summary": "Brochure de 1984 intitulée 'To Squat is to Struggle' ('Squatter c'est lutter'), probablement traduction anglaise ou version parallèle de 'Ocupar é lutar'. Le document articule occupation illégale de terres et de logements comme acte de résistance politique directe contre la propriété privée et l'exclusion foncière. Format booklet x2 (deux livrets imprimés sur une feuille). Il s'inscrit dans le contexte international des mouvements de squat et d'occupation des années 1980.",
@@ -35388,7 +35388,7 @@
       },
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "Occupare e Lottare",
       "summary": "Cet opuscule de 1984 provenant de Molotov & Confetti, collectif autonome parisien, expose la crise du logement à Paris comme enjeu politique radicalisé. Le diagnostic est chiffré et brutal : 50 000 sans-abri, 15 000 dormant à la rue, 300 000 personnes en attente de logements sociaux, mais 300 000 immeubles vides à Paris. Face à cette pénurie artificielle maintenue par les propriétaires et l'État, le texte défend l'occupation collective comme réponse de survie et d'autodétermination, en citant des expériences réelles (Nationale, Vilins, Cascades, Crimée, Champs-Élysées). Cependant, l'argument politique central consiste à refuser l'isolement : une occupation ne peut survivre que si elle s'intègre dans une lutte collective bien plus large affrontant simultanément le travail, les papiers de séjour, le contrôle policier, et la vie de quartier. Le texte critique l'illusion qu'occuper serait un geste technique d'accès au logement ; c'est en réalité une réponse politique holistique. L'État, lui, n'attaque pas l'occupation en tant que squat, mais les personnes (jeunes chômeurs, immigrés, prolétaires), d'où l'impossibilité de se circonscrire au logement. La conclusion est explicite : un squat isolé, devenu ghetto parmi d'autres, s'effondrera ; il n'y a qu'une seule condition pour qu'il survive, c'est la lotta — la lutte collective. Le ton est autonome radical et profondément politique.",
       "author": "Molotov & Confetti",
@@ -35546,7 +35546,7 @@
         "en_clair": "La version lituanienne du manifeste squatter parisien de 1984. Un texte court et incisif sur l'occupation comme acte politique, traduit pour le mouvement squat lituanien."
       },
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-11T19:07:19Z",
       "title": "Skvotuoti Reiškia Kovoti (Squatter c'est lutter) — version lituanienne",
       "author": "Molotovas (pseud.)",
@@ -35608,7 +35608,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "download_status": "already_present",
       "enrichment": {
         "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:10am (Europe/Paris)\n stderr=",
@@ -35770,7 +35770,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "download_status": "already_present",
       "enrichment": {
         "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:10am (Europe/Paris)\n stderr=",
@@ -35942,8 +35942,8 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "unchecked",
-      "link_checked": "2026-12-06T01:28:59Z",
+      "link_status": "ok",
+      "link_checked": "2026-12-27T09:56:28Z",
       "download_status": "already_present",
       "enrichment": {
         "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:10am (Europe/Paris)\n stderr=",
@@ -36262,7 +36262,7 @@
       ],
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "La résistance aux expulsions en Australie (1929–1936)",
       "enrichment": {
         "summary": "Document historique sur la résistance aux expulsions de locataires et propriétaires en Australie pendant la Grande Dépression (1929-1936). Il documente les formes d'organisation collective — comités de résistance aux expulsions, réinstallations immédiates des familles expulsées, grèves de loyer — qui permirent à des dizaines de milliers de ménages de tenir face aux saisies immobilières. Cette résistance illustre une forme de défense collective du droit d'usage contre la propriété formelle.",
@@ -36491,7 +36491,7 @@
       ],
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "Barcelone 1931 — Grève des loyers",
       "enrichment": {
         "summary": "Document sur la grève des loyers de Barcelone en 1931, menée sous la Seconde République espagnole par des locataires organisés dans les quartiers populaires, avec un fort appui anarchiste (CNT). Les locataires refusèrent collectivement de payer leur loyer pour obtenir des baisses de prix et de meilleures conditions de logement. Cette lutte illustre la revendication d'un droit d'usage sur le logement contre la rente foncière, dans un contexte de politisation des questions d'accès à la terre et à l'habitat.",
@@ -36640,7 +36640,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "download_status": "already_present",
       "enrichment": {
         "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:10am (Europe/Paris)\n stderr=",
@@ -36967,7 +36967,7 @@
       ],
       "download_status": "ok",
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "Acerca de las comunidades Mapuche en guerra — solidaridad anárquica",
       "enrichment": {
         "summary": "Document en espagnol sur les communautés Mapuche et leur rapport collectif à la terre. Il analyse les systèmes fonciers traditionnels mapuche, fondés sur un usage collectif du territoire (le mapu), et la résistance de ces communautés à la dépossession coloniale et capitaliste de leurs terres en Argentine et au Chili. Le document s'inscrit dans la tradition de solidarité anarchiste avec les luttes autochtones pour la récupération territoriale.",
@@ -37240,7 +37240,7 @@
         }
       ],
       "download_status": "ok",
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-11T19:07:19Z",
       "title": "Communautés Mapuche et solidarité anarchiste",
       "enrichment": {
@@ -68019,7 +68019,7 @@
           "prompt_version": ""
         }
       ],
-      "link_status": "ok",
+      "link_status": "unchecked",
       "link_checked": "2026-12-11T19:07:19Z",
       "title": "Acta 93º Sesión Comité Directivo — Río de Janeiro, Brasil 2016",
       "enrichment": {
@@ -201217,7 +201217,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "Aurora Intermitente (2013) Feria del Libro de Madrid"
     },
     "6cb45bad": {
@@ -207314,7 +207314,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "Board of Directors 2019-06-06 — Agenda"
     },
     "37b1deef": {
@@ -214150,7 +214150,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z",
+      "link_checked": "2026-12-27T09:56:28Z",
       "title": "City of Richmond Affordable Housing Strategy Policy Recommendations (2017)"
     },
     "fc44409e": {
@@ -216047,7 +216047,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z"
+      "link_checked": "2026-12-27T09:56:28Z"
     },
     "f6f66099": {
       "id": "f6f66099",
@@ -216266,7 +216266,7 @@
       "download_status": "ok_via_variant",
       "title": "Caliban And The Witch",
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z"
+      "link_checked": "2026-12-27T09:56:28Z"
     },
     "e3a16af2": {
       "id": "e3a16af2",
@@ -216460,7 +216460,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z"
+      "link_checked": "2026-12-27T09:56:28Z"
     },
     "42cfaaec": {
       "id": "42cfaaec",
@@ -219862,7 +219862,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z"
+      "link_checked": "2026-12-27T09:56:28Z"
     },
     "21052f9c": {
       "id": "21052f9c",
@@ -228862,7 +228862,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z"
+      "link_checked": "2026-12-27T09:56:28Z"
     },
     "ed2c7a38": {
       "id": "ed2c7a38",
@@ -236474,7 +236474,7 @@
         }
       ],
       "link_status": "ok",
-      "link_checked": "2026-12-11T19:07:19Z"
+      "link_checked": "2026-12-27T09:56:28Z"
     },
     "dd036fc9": {
       "id": "dd036fc9",
@@ -274897,12 +274897,12 @@
     }
   },
   "meta": {
-    "last_updated": "2026-12-25T10:06:47+00:00",
+    "last_updated": "2026-12-27T09:59:56+00:00",
     "total_docs": 2625,
     "total_downloaded": 1652,
     "total_published": 1081,
     "score_distribution": {
-      "0": 1059,
+      "0": 1055,
       "1": 201,
       "2": 152,
       "3": 96,
@@ -274927,7 +274927,7 @@
       "9": 203,
       "10": 1
     },
-    "last_archive_run": "2026-12-25T10:06:47+00:00",
+    "last_archive_run": "2026-12-27T09:59:56+00:00",
     "archived_total": 1023
   }
 }

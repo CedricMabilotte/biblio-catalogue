@@ -341,8 +341,8 @@
     "Lundi.am — RSS principal": {
       "url": "https://lundi.am/spip.php?page=backend",
       "domain": "lundi.am",
-      "last_fetch": "2026-12-25T09:55:48Z",
-      "last_fetch_attempts": 64,
+      "last_fetch": "2026-12-27T09:51:01Z",
+      "last_fetch_attempts": 65,
       "last_doc_count": 10,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
@@ -756,8 +756,8 @@
     "CELAG (Geopolítica LatAm)": {
       "url": "https://www.celag.org/feed/",
       "domain": "www.celag.org",
-      "last_fetch": "2026-12-05T11:32:58Z",
-      "last_fetch_attempts": 10,
+      "last_fetch": "2026-12-27T09:51:46Z",
+      "last_fetch_attempts": 11,
       "last_doc_count": 10,
       "consecutive_low_yield": 0,
       "current_interval_days": 21,
@@ -1324,7 +1324,7 @@
     "infokiosques.net": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-19T08:54:29Z",
+      "robots_txt_cached_at": "2026-12-27T09:50:11Z",
       "robots_disallow": [
         "/ecrire/",
         "/lib/",
@@ -1338,7 +1338,7 @@
     "www.boell.de": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-19T08:54:30Z",
+      "robots_txt_cached_at": "2026-12-27T09:50:12Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1387,7 +1387,7 @@
     "libcom.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-19T08:55:26Z",
+      "robots_txt_cached_at": "2026-12-27T09:50:13Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1429,7 +1429,7 @@
     "crimethinc.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-19T08:55:27Z",
+      "robots_txt_cached_at": "2026-12-27T09:50:13Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1438,7 +1438,7 @@
     "cras31.info": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-19T08:55:27Z",
+      "robots_txt_cached_at": "2026-12-27T09:50:13Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1447,7 +1447,7 @@
     "theanarchistlibrary.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-19T08:55:28Z",
+      "robots_txt_cached_at": "2026-12-27T09:50:14Z",
       "robots_disallow": [
         "/edit/",
         "/bookbuilder/",
@@ -1462,7 +1462,7 @@
     "archive.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-12-19T08:55:28Z",
+      "robots_txt_cached_at": "2026-12-27T09:50:14Z",
       "robots_disallow": [
         "/control/",
         "/report/"
@@ -1694,7 +1694,7 @@
       "robots_txt_cached_at": "2026-11-13T10:35:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-25T09:55:48Z",
+      "robots_unavailable_at": "2026-12-27T09:51:01Z",
       "robots_unavailable_reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>"
     },
     "www.sinpermiso.info": {
