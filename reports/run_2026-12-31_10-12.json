@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-31_10-12",
+  "sources_scanned": 2,
+  "documents_found": 10,
+  "documents_scored": 10,
+  "documents_downloaded": 10,
+  "results": [
+    {
+      "url": "https://www.troisiemesvoix.org/fr/editions/002/tv10-002-2027-droit-civil-livret-a4.pdf",
+      "filename": "tv10-002-2027-droit-civil-livret-a4.pdf",
+      "format": "pdf",
+      "source": "Troisièmes Voix — éditions",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/f808dac6_tv10-002-2027-droit-civil-livret-a4.pdf",
+      "link_text": "livret A4 à imprimer",
+      "context_seen": "Lire le mini-manuel en ligne ci-dessous, ou télécharger l’édition 2027 : livret A4 à imprimer , version A6 à lire .",
+      "bib": {
+        "doc_date": "2027",
+        "lang": "fr",
+        "editeur": "pypdf",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "f0eab378ab9f6950df24bb3b063a59b88ff6a1e6a2b0eb6cecf3366879210772",
+      "meta": {
+        "page_count": 2,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": ""
+      },
+      "cover": "covers/f808dac6.jpg",
+      "archive_url": "https://web.archive.org/web/20261231101643/https://www.troisiemesvoix.org/fr/editions/002/tv10-002-2027-droit-civil-livret-a4.pdf",
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    },
+    {
+      "url": "https://www.troisiemesvoix.org/fr/editions/002/tv10-002-2027-droit-civil-a6.pdf",
+      "filename": "tv10-002-2027-droit-civil-a6.pdf",
+      "format": "pdf",
+      "source": "Troisièmes Voix — éditions",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/d951d9ed_tv10-002-2027-droit-civil-a6.pdf",
+      "link_text": "version A6 à lire",
+      "context_seen": "Lire le mini-manuel en ligne ci-dessous, ou télécharger l’édition 2027 : livret A4 à imprimer , version A6 à lire .",
+      "bib": {
+        "doc_date": "2027",
+        "lang": "fr",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "duplicate_of": "f808dac6",
+      "content_hash": "36cfb366b0a1ca06e38cfe83062baa4575ec7af4a466225fc8e078c88901c7c9"
+    },
+    {
+      "url": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D9%85%D8%B9-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D9%81%D9%8A%D8%A7-%D9%83%D8%A7%D9%85%D8%A8%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-28-12-2026.pdf",
+      "filename": "بيان-التضامن-مع-كوبا-الفيا-كامبسينا-المنطقة-العربية-28-12-2026.pdf",
+      "format": "pdf",
+      "source": "La Vía Campesina — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/32f1bfb6_بيان-التضامن-مع-كوبا-الفيا-كامبسينا-المنطقة-العربية-28-12-2026.pdf",
+      "link_text": "بيان التضامن مع كوبا &#8211; الفيا كامبسينا المنطقة العربية &#8211; 28-12-2026",
+      "context_seen": "بيان التضامن مع كوبا - الفيا كامبسينا المنطقة العربية - 28-12-2026",
+      "bib": {
+        "doc_date": "2026-12-29",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "e16682fd936719eef2523500fcecb3a924ba65f8932697eb79a84d049881f310",
+      "meta": {
+        "page_count": 4,
+        "pdf_title": "حاصروا خبز كوبا ثم قصفوا أرضها: ارفعوا أيديكم عن كوبا!",
+        "pdf_author": "حركة طريق الفلاحين العالمية – الفيا كامبسينا، المنطقة العربية",
+        "pdf_creator": "Microsoft Word"
+      },
+      "cover": "covers/32f1bfb6.jpg",
+      "archive_url": "https://web.archive.org/web/20261231102144/https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D9%85%D8%B9-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D9%81%D9%8A%D8%A7-%D9%83%D8%A7%D9%85%D8%A8%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-28-12-2026.pdf",
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    },
+    {
+      "url": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/National-Food-Sovereignty-Report-Final-18-08-202611.pdf",
+      "filename": "National-Food-Sovereignty-Report-Final-18-08-202611.pdf",
+      "format": "pdf",
+      "source": "La Vía Campesina — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/5426361b_National-Food-Sovereignty-Report-Final-18-08-202611.pdf",
+      "link_text": "National Food Sovereignty Report- Final 18-08-202611",
+      "context_seen": "National Food Sovereignty Report- Final 18-08-202611",
+      "bib": {
+        "doc_date": "2026-12-22",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "4da388bdb68c0a21cd74cd8241463ab12fca200a66aea828ace4df844586fe05",
+      "meta": {
+        "page_count": 77,
+        "pdf_title": "",
+        "pdf_author": "Un-named",
+        "pdf_creator": "Microsoft Word"
+      },
+      "cover": "covers/5426361b.jpg",
+      "archive_url": "https://web.archive.org/web/20261231102153/https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/National-Food-Sovereignty-Report-Final-18-08-202611.pdf",
+      "references": [
+        {
+          "raw": "Arabic sources 1. Palestinian Central Bureau of Statistics (2021). Main Findings of the Agricultural Census 2021. Ramallah: PCBS. [In Arabic] 2. Palestinian Central Bureau of Statistics. Agricultural Statistics Series and Labour Force Surveys, various years. Ramallah: PCBS. [In Arabic] 3. Ministry of Agriculture, State of Palestine. National Agricultural Sector Strategy, successive editions. Ramal",
+          "author": "Statistics",
+          "year": 2021,
+          "title": "Main Findings of the Agricultural Census 2021",
+          "page": 76
+        },
+        {
+          "raw": "National Authority. [In Arabic] 5. The Nyéléni Declaration on Food Sovereignty (2007), authorized Arabic translation, La Via Campesina. [In Arabic] 6. NAMAA for agricultural Development (NAMAA) and Al-Marsad: interview corpus, expert consultations and internal documentation prepared for this report, 2025–2026. [In Arabic] International sources 1. Agarwal, B. (2014). Food sovereignty, food security",
+          "author": "Sovereignty",
+          "year": 2007,
+          "title": "authorized Arabic translation, La Via Campesina. [In Arabic] 6",
+          "page": 76
+        },
+        {
+          "raw": "The First National Report on Food Sovereignty in Palestine from a Gender Perspective 63 14. Nyéléni Forum for Food Sovereignty (2007). Declaration of Nyéléni. Sélingué, Mali. 15. OCHA occupied Palestinian territory. Humanitarian situation reports and settler-violence datasets, 2023–2025 series. 16. Patel, R. (2009). Food sovereignty. The Journal of Peasant Studies, 36(3), 663–706. 17. Reese, A. M.",
+          "author": "Sovereignty",
+          "year": 2007,
+          "title": "Declaration of Nyéléni",
+          "page": 76
+        },
+        {
+          "raw": "Suggested citation: NAMAA and Al-Marsad (2026). The First National Report on Food Sovereignty in Palestine from a Gender Perspective. Ramallah: NAMAA. “Sovereignty over food is no developmental luxury; it is another name for the right to life.”",
+          "author": "Al-Marsad",
+          "year": 2026,
+          "title": "The First National Report on Food Sovereignty in Palestine from a Gender Perspective",
+          "page": 76
+        }
+      ],
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    },
+    {
+      "url": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/Nyeleni_Newsletter_Num_66_EN.pdf",
+      "filename": "Nyeleni_Newsletter_Num_66_EN.pdf",
+      "format": "pdf",
+      "source": "La Vía Campesina — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/37b84bee_Nyeleni_Newsletter_Num_66_EN.pdf",
+      "link_text": "Nyeleni_Newsletter_Num_66_EN",
+      "context_seen": "Nyeleni_Newsletter_Num_66_EN",
+      "bib": {
+        "doc_date": "2026-12-22",
+        "lang": "en",
+        "editeur": "Adobe PDF Library 18.0",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "4ce8becf196b6c61290f8f4bf190cddd3932216a36caec45728cf4e9ee499c15",
+      "meta": {
+        "page_count": 8,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": "Adobe InDesign 21.6 (Windows)"
+      },
+      "cover": "covers/37b84bee.jpg",
+      "archive_url": "https://web.archive.org/web/20261231102206/https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/Nyeleni_Newsletter_Num_66_EN.pdf",
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    },
+    {
+      "url": "https://viacampesina.org/en/wp-content/uploads/sites/2/2024/12/EN_COP16-1.pdf",
+      "filename": "EN_COP16-1.pdf",
+      "format": "pdf",
+      "source": "La Vía Campesina — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/04f955ec_EN_COP16-1.pdf",
+      "link_text": "EN_COP16-1",
+      "context_seen": "EN_COP16-1",
+      "bib": {
+        "doc_date": "2026-12-21",
+        "lang": "en",
+        "editeur": "Adobe PDF Library 18.0",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "faedffb13787eb53288e799ecae672c3acffd63fbf69312bca18a0a6a537b788",
+      "meta": {
+        "page_count": 28,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": "Adobe InDesign 21.0 (Windows)"
+      },
+      "cover": "covers/04f955ec.jpg",
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    },
+    {
+      "url": "https://viacampesina.org/en/wp-content/uploads/sites/2/2024/12/FR_COP16-1.pdf",
+      "filename": "FR_COP16-1.pdf",
+      "format": "pdf",
+      "source": "La Vía Campesina — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/ee6cfab7_FR_COP16-1.pdf",
+      "link_text": "FR_COP16-1",
+      "context_seen": "FR_COP16-1",
+      "bib": {
+        "doc_date": "2026-12-21",
+        "lang": "fr",
+        "editeur": "Adobe PDF Library 17.0",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "99997dff8e55fce214e748b505465a73c984889289c1b9b63ca180abb4bc8d49",
+      "meta": {
+        "page_count": 28,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": "Adobe InDesign 20.4 (Windows)"
+      },
+      "cover": "covers/ee6cfab7.jpg",
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    },
+    {
+      "url": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/FR_COP16-1.pdf",
+      "filename": "FR_COP16-1.pdf",
+      "format": "pdf",
+      "source": "La Vía Campesina — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/8a7c7e98_FR_COP16-1.pdf",
+      "link_text": "FR_COP16-1",
+      "context_seen": "FR_COP16-1",
+      "bib": {
+        "doc_date": "2026-12-21",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "duplicate_of": "ee6cfab7",
+      "content_hash": "99997dff8e55fce214e748b505465a73c984889289c1b9b63ca180abb4bc8d49"
+    },
+    {
+      "url": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/List-of-Signatories-_STOP-UPOV-2026-as-on-01-December-2026.pdf",
+      "filename": "List-of-Signatories-_STOP-UPOV-2026-as-on-01-December-2026.pdf",
+      "format": "pdf",
+      "source": "La Vía Campesina — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/6b9017a5_List-of-Signatories-_STOP-UPOV-2026-as-on-01-December-2026.pdf",
+      "link_text": "List of Signatories _STOP UPOV 2026 (as on 01 December 2026)",
+      "context_seen": "List of Signatories _STOP UPOV 2026 (as on 01 December 2026)",
+      "bib": {
+        "doc_date": "2026-12-04",
+        "lang": "en",
+        "editeur": "ONLYOFFICE/10.0.0.169",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "0cf247fd4a2d35f617ed329f5152382c5bae1d57268ca40d64649716e72b5183",
+      "meta": {
+        "page_count": 12,
+        "pdf_title": "",
+        "pdf_author": "USER",
+        "pdf_creator": "ONLYOFFICE/10.0.0.169"
+      },
+      "cover": "covers/6b9017a5.jpg",
+      "archive_url": "https://web.archive.org/web/20261217092043/https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/List-of-Signatories-_STOP-UPOV-2026-as-on-01-December-2026.pdf",
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    },
+    {
+      "url": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/12/EN_-Comunicado-de-prensa-Honduras_review-the-translation.pdf",
+      "filename": "EN_-Comunicado-de-prensa-Honduras_review-the-translation.pdf",
+      "format": "pdf",
+      "source": "La Vía Campesina — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": true,
+      "saved_as": "docs/e7324b0c_EN_-Comunicado-de-prensa-Honduras_review-the-translation.pdf",
+      "link_text": "EN_ Comunicado-de-prensa-Honduras_review the translation",
+      "context_seen": "EN_ Comunicado-de-prensa-Honduras_review the translation",
+      "bib": {
+        "doc_date": "2026-12-02",
+        "lang": "en",
+        "editeur": "ONLYOFFICE/10.0.0.169",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "ok",
+      "content_hash": "ab2d83add0f9d4c5d55abb0a218f8d79360d37915f2247b6b18edb9153b411f5",
+      "meta": {
+        "page_count": 2,
+        "pdf_title": "Documents",
+        "pdf_author": "Tati Oliva",
+        "pdf_creator": "ONLYOFFICE/10.0.0.169"
+      },
+      "cover": "covers/e7324b0c.jpg",
+      "references": [
+        {
+          "raw": "obstruct any initiative aimed at advocacy, dialogue or proposals for land redistribution, turning legitimate demands into legally impossible claims. In conclusion, the communication issued by the UN mechanisms urges the Government of Honduras to demonstrate that this law complies with national and international human rights standards; to guarantee prior judicial review before any eviction; and to ",
+          "author": "July",
+          "year": 2026,
+          "title": "https://www.cetim.ch/wp-content/uploads/Informe_Honduras-desalojos-UNDROP_Julio2026.pdf [2] United Nations, Special Procedures of the Human Rights Council",
+          "page": 2
+        }
+      ],
+      "enrichment": {
+        "error": "claude_call: claude exit 1 — stdout=Failed to authenticate: OAuth token revoked. Set CLAUDE_CODE_OAUTH_TOKEN to a new token from `claude setup-token`, or unset it and run `claude auth login`.\n stderr="
+      }
+    }
+  ],
+  "interrupted": null,
+  "claude_session_limit_hit": false
+}

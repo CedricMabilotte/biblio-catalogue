@@ -121,7 +121,7 @@ project_keywords:
 - Ernährungssouveränität
 - Agrarökologie
 - bäuerliche Landwirtschaft
-exported_at: '2026-12-29T10:48:17.918220+00:00'
+exported_at: '2026-12-31T10:35:14.910458+00:00'
 sources:
 - url: https://infokiosques.net/
   label: Infokiosques.net — nouveautés
@@ -364,10 +364,10 @@ sources:
 - url: https://www.troisiemesvoix.org/fr
   label: Troisièmes Voix — éditions
   type: deep_html
-  fertility: 2.5
-  runs: 2
-  docs_dl: 5
-  docs_seen: 10
+  fertility: 2.33
+  runs: 3
+  docs_dl: 7
+  docs_seen: 12
 - url: https://www.cnt.es/feed/
   label: CNT-AIT España
   type: rss
@@ -469,10 +469,10 @@ sources:
 - url: https://viacampesina.org/en/wp-json/wp/v2/media?mime_type=application/pdf
   label: La Vía Campesina — publications (WP REST)
   type: wp_rest
-  fertility: 124.0
-  runs: 9
-  docs_dl: 1116
-  docs_seen: 1122
+  fertility: 112.4
+  runs: 10
+  docs_dl: 1124
+  docs_seen: 1130
 - url: https://www.fian.org/wp-json/wp/v2/media?mime_type=application/pdf
   label: FIAN International — publications (WP REST)
   type: wp_rest
