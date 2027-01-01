@@ -1,0 +1,200 @@
+{
+  "date": "2027-01-01_10-43",
+  "sources_scanned": 1,
+  "documents_found": 9,
+  "documents_scored": 9,
+  "documents_downloaded": 0,
+  "results": [
+    {
+      "url": "https://www.fian.org/wp-content/uploads/2026/12/Nyeleni_Newsletter_Num_66_FR.pdf",
+      "filename": "Nyeleni_Newsletter_Num_66_FR.pdf",
+      "format": "pdf",
+      "source": "FIAN International — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Nyeleni_Newsletter_Num_66_FR",
+      "context_seen": "Nyeleni_Newsletter_Num_66_FR",
+      "bib": {
+        "doc_date": "2026-12-17",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "failed_network"
+    },
+    {
+      "url": "https://www.fian.org/wp-content/uploads/2026/12/Nyeleni_Newsletter_Num_66_ES.pdf",
+      "filename": "Nyeleni_Newsletter_Num_66_ES.pdf",
+      "format": "pdf",
+      "source": "FIAN International — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Nyeleni_Newsletter_Num_66_ES",
+      "context_seen": "Nyeleni_Newsletter_Num_66_ES",
+      "bib": {
+        "doc_date": "2026-12-17",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "failed_network"
+    },
+    {
+      "url": "https://www.fian.org/wp-content/uploads/2026/12/Nyeleni_Newsletter_Num_66_EN.pdf",
+      "filename": "Nyeleni_Newsletter_Num_66_EN.pdf",
+      "format": "pdf",
+      "source": "FIAN International — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "Nyeleni_Newsletter_Num_66_EN",
+      "context_seen": "Nyeleni_Newsletter_Num_66_EN",
+      "bib": {
+        "doc_date": "2026-12-17",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "failed_network"
+    },
+    {
+      "url": "https://www.fian.org/wp-content/uploads/2026/12/PopularManual-FR-Dec13.pdf",
+      "filename": "PopularManual-FR-Dec13.pdf",
+      "format": "pdf",
+      "source": "FIAN International — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "PopularManual-FR-Dec13",
+      "context_seen": "PopularManual-FR-Dec13",
+      "bib": {
+        "doc_date": "2026-12-14",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "failed_network"
+    },
+    {
+      "url": "https://www.fian.org/wp-content/uploads/2026/12/PopularManual-ES-Dec13.pdf",
+      "filename": "PopularManual-ES-Dec13.pdf",
+      "format": "pdf",
+      "source": "FIAN International — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "PopularManual-ES-Dec13",
+      "context_seen": "PopularManual-ES-Dec13",
+      "bib": {
+        "doc_date": "2026-12-14",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "failed_network"
+    },
+    {
+      "url": "https://www.fian.org/wp-content/uploads/2026/12/PopularManual-EN-DEC13.pdf",
+      "filename": "PopularManual-EN-DEC13.pdf",
+      "format": "pdf",
+      "source": "FIAN International — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "PopularManual-EN-DEC13",
+      "context_seen": "PopularManual-EN-DEC13",
+      "bib": {
+        "doc_date": "2026-12-14",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "failed_network"
+    },
+    {
+      "url": "https://www.fian.org/wp-content/uploads/2026/12/ENG_Monitoring-the-Right-to-Food-in-Crisis-Situations_01-12.pdf",
+      "filename": "ENG_Monitoring-the-Right-to-Food-in-Crisis-Situations_01-12.pdf",
+      "format": "pdf",
+      "source": "FIAN International — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "ENG_Monitoring-the-Right-to-Food-in-Crisis-Situations_01-12",
+      "context_seen": "ENG_Monitoring-the-Right-to-Food-in-Crisis-Situations_01-12",
+      "bib": {
+        "doc_date": "2026-12-14",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "failed_network"
+    },
+    {
+      "url": "https://www.fian.org/wp-content/uploads/2026/12/FRA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+      "filename": "FRA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+      "format": "pdf",
+      "source": "FIAN International — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "FRA_Monitoring-the-Right-to-Food-in-Crisis-Situations",
+      "context_seen": "FRA_Monitoring-the-Right-to-Food-in-Crisis-Situations",
+      "bib": {
+        "doc_date": "2026-12-11",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "failed_network"
+    },
+    {
+      "url": "https://www.fian.org/wp-content/uploads/2026/12/SPA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+      "filename": "SPA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+      "format": "pdf",
+      "source": "FIAN International — publications (WP REST)",
+      "score": 8,
+      "raison": "auto_download (source fiable)",
+      "downloaded": false,
+      "saved_as": null,
+      "link_text": "SPA_Monitoring-the-Right-to-Food-in-Crisis-Situations",
+      "context_seen": "SPA_Monitoring-the-Right-to-Food-in-Crisis-Situations",
+      "bib": {
+        "doc_date": "2026-12-11",
+        "lang": "en",
+        "editeur": "",
+        "doi": "",
+        "isbn": "",
+        "hal_id": ""
+      },
+      "download_status": "failed_network"
+    }
+  ],
+  "interrupted": null,
+  "claude_session_limit_hit": false
+}

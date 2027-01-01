@@ -121,7 +121,7 @@ project_keywords:
 - Ernährungssouveränität
 - Agrarökologie
 - bäuerliche Landwirtschaft
-exported_at: '2026-12-31T10:35:14.910458+00:00'
+exported_at: '2027-01-01T10:55:38.471841+00:00'
 sources:
 - url: https://infokiosques.net/
   label: Infokiosques.net — nouveautés
@@ -477,9 +477,9 @@ sources:
   label: FIAN International — publications (WP REST)
   type: wp_rest
   fertility: 0.0
-  runs: 1
+  runs: 2
   docs_dl: 0
-  docs_seen: 103
+  docs_seen: 112
 - url: https://books.openedition.org/
   label: OpenEdition Books — catalogue (deep_html)
   type: deep_html
